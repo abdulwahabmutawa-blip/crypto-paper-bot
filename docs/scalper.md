@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-11-28T23:02:33+00:00 · runs 6961 · equity **$486.58** (-51.34%) · cash $175.87 · open 6/10 · round trips 2277
+updated 2026-11-28T23:18:12+00:00 · runs 6962 · equity **$486.84** (-51.32%) · cash $175.87 · open 6/10 · round trips 2277
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-11-28T14:39 | DODOUSDT | surge | 0.04201 | 0.04161 | -0.95% |
-| 2026-11-28T14:39 | TLMUSDT | bottom | 0.000919 | 0.000942 | +2.50% |
-| 2026-11-28T14:39 | HBARUSDT | bottom | 0.05271 | 0.05223 | -0.91% |
-| 2026-11-28T14:55 | PEPEUSDT | bottom | 3.4e-06 | 3.37e-06 | -0.88% |
-| 2026-11-28T18:55 | BCHUSDT | surge | 209.9 | 211.1 | +0.57% |
+| 2026-11-28T14:39 | DODOUSDT | surge | 0.04201 | 0.04168 | -0.79% |
+| 2026-11-28T14:39 | TLMUSDT | bottom | 0.000919 | 0.00094 | +2.29% |
+| 2026-11-28T14:39 | HBARUSDT | bottom | 0.05271 | 0.05229 | -0.80% |
+| 2026-11-28T14:55 | PEPEUSDT | bottom | 3.4e-06 | 3.38e-06 | -0.59% |
+| 2026-11-28T18:55 | BCHUSDT | surge | 209.9 | 211.6 | +0.81% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
