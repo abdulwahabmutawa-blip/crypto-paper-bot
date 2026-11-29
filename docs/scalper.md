@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-11-29T04:20:59+00:00 · runs 6982 · equity **$485.57** (-51.44%) · cash $43.95 · open 9/10 · round trips 2279
+updated 2026-11-29T04:36:38+00:00 · runs 6983 · equity **$485.55** (-51.44%) · cash $43.95 · open 9/10 · round trips 2279
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -39,10 +39,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-11-28T14:39 | DODOUSDT | surge | 0.04201 | 0.04167 | -0.81% |
 | 2026-11-28T14:39 | HBARUSDT | bottom | 0.05271 | 0.05168 | -1.95% |
 | 2026-11-28T14:55 | PEPEUSDT | bottom | 3.4e-06 | 3.34e-06 | -1.76% |
-| 2026-11-28T18:55 | BCHUSDT | surge | 209.9 | 211.2 | +0.62% |
-| 2026-11-29T01:22 | LINKUSDT | bottom | 9.013 | 9.133 | +1.33% |
+| 2026-11-28T18:55 | BCHUSDT | surge | 209.9 | 211.1 | +0.57% |
+| 2026-11-29T01:22 | LINKUSDT | bottom | 9.013 | 9.14 | +1.41% |
 | 2026-11-29T02:57 | KORUBUSDT | surge | 6.15 | 6.22 | +1.14% |
-| 2026-11-29T04:19 | SKHYBUSDT | surge | 120.53 | 120.48 | -0.04% |
-| 2026-11-29T04:19 | SOXLBUSDT | surge | 36.76 | 36.76 | +0.00% |
+| 2026-11-29T04:19 | SKHYBUSDT | surge | 120.53 | 120.45 | -0.07% |
+| 2026-11-29T04:19 | SOXLBUSDT | surge | 36.76 | 36.74 | -0.05% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
