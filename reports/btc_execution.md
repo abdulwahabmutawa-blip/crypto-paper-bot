@@ -1,6 +1,6 @@
 # BTC execution observations
 
-Updated: 2026-11-29T02:59:38.391+00:00
+Updated: 2026-11-29T03:15:27.462+00:00
 Quote status: ACCEPTED
 Decision: NO_TRADE — no strategy has qualified for a forward trading trial
 
