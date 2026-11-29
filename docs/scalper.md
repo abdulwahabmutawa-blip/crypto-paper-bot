@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-11-29T07:58:51+00:00 · runs 6996 · equity **$484.59** (-51.54%) · cash $-0.00 · open 10/10 · round trips 2283
+updated 2026-11-29T08:14:20+00:00 · runs 6997 · equity **$485.30** (-51.47%) · cash $0.00 · open 10/10 · round trips 2284
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.32%/trade · realized $-514.26 · worst day $-50.94 · trades/day 26.5
+- hit 48% (break-even 54%) · mean -0.32%/trade · realized $-513.06 · worst day $-50.94 · trades/day 26.6
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 1960 | 48% | -0.30% | 46% | 47% | 7% |
+| surge | 1961 | 48% | -0.30% | 46% | 47% | 7% |
 | bottom | 323 | 44% | -0.42% | 38% | 43% | 19% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-11-29T08:13 | NIGHTUSDT | surge | TARGET | 2.8 | +2.75% | $+1.21 |
 | 2026-11-29T07:42 | DODOUSDT | surge | STOP | 16.8 | -3.25% | $-1.48 |
 | 2026-11-29T07:11 | ESPUSDT | surge | STOP | 0.5 | -3.25% | $-1.49 |
 | 2026-11-29T06:24 | KORUBUSDT | surge | TARGET | 3.2 | +2.75% | $+1.23 |
@@ -30,20 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-11-28T15:43 | NIGHTUSDT | surge | STOP | 0.8 | -3.25% | $-1.48 |
 | 2026-11-28T15:43 | TSLABUSDT | surge | TIME | 24.0 | +1.17% | $+0.52 |
 | 2026-11-28T14:55 | OPGUSDT | surge | STOP | 0.0 | -3.25% | $-1.48 |
-| 2026-11-28T09:22 | NIGHTUSDT | surge | TARGET | 13.8 | +2.75% | $+1.22 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-11-28T14:39 | HBARUSDT | bottom | 0.05271 | 0.0517 | -1.92% |
+| 2026-11-28T14:39 | HBARUSDT | bottom | 0.05271 | 0.05167 | -1.97% |
 | 2026-11-28T14:55 | PEPEUSDT | bottom | 3.4e-06 | 3.36e-06 | -1.18% |
-| 2026-11-28T18:55 | BCHUSDT | surge | 209.9 | 208.5 | -0.67% |
-| 2026-11-29T04:19 | SKHYBUSDT | surge | 120.53 | 121.01 | +0.40% |
-| 2026-11-29T04:19 | SOXLBUSDT | surge | 36.76 | 36.83 | +0.19% |
-| 2026-11-29T05:06 | NIGHTUSDT | surge | 0.05679 | 0.05769 | +1.58% |
-| 2026-11-29T06:09 | LINKUSDT | surge | 9.287 | 9.267 | -0.22% |
-| 2026-11-29T07:11 | KORUBUSDT | surge | 6.28 | 6.25 | -0.48% |
-| 2026-11-29T07:42 | NVDABUSDT | surge | 150.32 | 149.96 | -0.24% |
+| 2026-11-28T18:55 | BCHUSDT | surge | 209.9 | 208 | -0.91% |
+| 2026-11-29T04:19 | SKHYBUSDT | surge | 120.53 | 121.1 | +0.47% |
+| 2026-11-29T04:19 | SOXLBUSDT | surge | 36.76 | 36.97 | +0.57% |
+| 2026-11-29T06:09 | LINKUSDT | surge | 9.287 | 9.273 | -0.15% |
+| 2026-11-29T07:11 | KORUBUSDT | surge | 6.28 | 6.26 | -0.32% |
+| 2026-11-29T07:42 | NVDABUSDT | surge | 150.32 | 149.92 | -0.27% |
+| 2026-11-29T08:13 | WIFUSDT | bottom | 0.1323 | 0.1324 | +0.08% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
