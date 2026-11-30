@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-11-30T15:28:10+00:00 · runs 7083 · equity **$495.66** (-50.43%) · cash $0.00 · open 10/10 · round trips 2322
+updated 2026-11-30T15:44:13+00:00 · runs 7084 · equity **$496.62** (-50.34%) · cash $0.00 · open 10/10 · round trips 2322
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-11-30T06:31 | TSLABUSDT | surge | 409.47 | 406.84 | -0.64% |
-| 2026-11-30T10:39 | 币安人生USDT | surge | 0.457 | 0.4541 | -0.63% |
-| 2026-11-30T11:11 | SKHYBUSDT | surge | 128.6 | 127.05 | -1.21% |
-| 2026-11-30T11:11 | MUBARAKUSDT | surge | 0.0233 | 0.02323 | -0.30% |
-| 2026-11-30T14:54 | ANTBUSDT | surge | 99.54 | 98.69 | -0.85% |
-| 2026-11-30T14:54 | SPCXBUSDT | surge | 135.64 | 136.12 | +0.35% |
-| 2026-11-30T14:54 | GOOGLBUSDT | surge | 283.38 | 286.24 | +1.01% |
-| 2026-11-30T15:10 | JSTUSDT | surge | 0.16398 | 0.16709 | +1.90% |
-| 2026-11-30T15:10 | FETUSDT | bottom | 0.1187 | 0.1178 | -0.76% |
+| 2026-11-30T06:31 | TSLABUSDT | surge | 409.47 | 408.03 | -0.35% |
+| 2026-11-30T10:39 | 币安人生USDT | surge | 0.457 | 0.4548 | -0.48% |
+| 2026-11-30T11:11 | SKHYBUSDT | surge | 128.6 | 127.47 | -0.88% |
+| 2026-11-30T11:11 | MUBARAKUSDT | surge | 0.0233 | 0.02321 | -0.39% |
+| 2026-11-30T14:54 | ANTBUSDT | surge | 99.54 | 98.85 | -0.69% |
+| 2026-11-30T14:54 | SPCXBUSDT | surge | 135.64 | 135.87 | +0.17% |
+| 2026-11-30T14:54 | GOOGLBUSDT | surge | 283.38 | 287.24 | +1.36% |
+| 2026-11-30T15:10 | JSTUSDT | surge | 0.16398 | 0.16824 | +2.60% |
+| 2026-11-30T15:10 | FETUSDT | bottom | 0.1187 | 0.1183 | -0.34% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
