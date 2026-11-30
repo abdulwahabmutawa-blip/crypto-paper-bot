@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-11-30T12:32:16+00:00 · runs 7072 · equity **$494.68** (-50.53%) · cash $0.00 · open 10/10 · round trips 2313
+updated 2026-11-30T12:48:07+00:00 · runs 7073 · equity **$493.98** (-50.60%) · cash $0.00 · open 10/10 · round trips 2313
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-11-29T14:41 | NBISBUSDT | surge | 91.37 | 91.95 | +0.63% |
-| 2026-11-29T14:58 | QQQBUSDT | surge | 656.42 | 657.12 | +0.11% |
-| 2026-11-30T01:30 | MUBUSDT | surge | 670.94 | 677.57 | +0.99% |
-| 2026-11-30T06:31 | TSLABUSDT | surge | 409.47 | 412.81 | +0.82% |
-| 2026-11-30T10:39 | ANTBUSDT | surge | 96.81 | 96.81 | +0.00% |
-| 2026-11-30T10:39 | 币安人生USDT | surge | 0.457 | 0.4568 | -0.04% |
-| 2026-11-30T11:11 | SKHYBUSDT | surge | 128.6 | 127.09 | -1.17% |
-| 2026-11-30T11:11 | SKYUSDT | surge | 0.04956 | 0.04923 | -0.67% |
-| 2026-11-30T11:11 | MUBARAKUSDT | surge | 0.0233 | 0.02318 | -0.52% |
+| 2026-11-29T14:41 | NBISBUSDT | surge | 91.37 | 90.86 | -0.56% |
+| 2026-11-29T14:58 | QQQBUSDT | surge | 656.42 | 656.28 | -0.02% |
+| 2026-11-30T01:30 | MUBUSDT | surge | 670.94 | 677.14 | +0.92% |
+| 2026-11-30T06:31 | TSLABUSDT | surge | 409.47 | 413.32 | +0.94% |
+| 2026-11-30T10:39 | ANTBUSDT | surge | 96.81 | 96.92 | +0.11% |
+| 2026-11-30T10:39 | 币安人生USDT | surge | 0.457 | 0.459 | +0.44% |
+| 2026-11-30T11:11 | SKHYBUSDT | surge | 128.6 | 126.54 | -1.60% |
+| 2026-11-30T11:11 | SKYUSDT | surge | 0.04956 | 0.04902 | -1.09% |
+| 2026-11-30T11:11 | MUBARAKUSDT | surge | 0.0233 | 0.02319 | -0.47% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
