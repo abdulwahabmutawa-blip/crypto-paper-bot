@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-01T17:26:35+00:00 · runs 7126 · equity **$505.06** (-49.49%) · cash $0.00 · open 10/10 · round trips 2336
+updated 2026-12-01T17:42:40+00:00 · runs 7127 · equity **$505.36** (-49.46%) · cash $0.00 · open 10/10 · round trips 2336
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-11-30T23:44 | EWYBUSDT | surge | 146.36 | 148.1 | +1.19% |
-| 2026-12-01T01:29 | NEOUSDT | surge | 1.588 | 1.561 | -1.70% |
-| 2026-12-01T02:38 | FILUSDT | surge | 0.5326 | 0.5265 | -1.15% |
-| 2026-12-01T02:55 | ORCAUSDT | surge | 1.262 | 1.241 | -1.66% |
-| 2026-12-01T12:19 | COINBUSDT | surge | 111.63 | 111.98 | +0.31% |
-| 2026-12-01T12:19 | STXUSDT | surge | 0.2777 | 0.2728 | -1.76% |
+| 2026-11-30T23:44 | EWYBUSDT | surge | 146.36 | 148.31 | +1.33% |
+| 2026-12-01T01:29 | NEOUSDT | surge | 1.588 | 1.565 | -1.45% |
+| 2026-12-01T02:38 | FILUSDT | surge | 0.5326 | 0.5271 | -1.03% |
+| 2026-12-01T02:55 | ORCAUSDT | surge | 1.262 | 1.244 | -1.43% |
+| 2026-12-01T12:19 | COINBUSDT | surge | 111.63 | 112.12 | +0.44% |
+| 2026-12-01T12:19 | STXUSDT | surge | 0.2777 | 0.2729 | -1.73% |
 | 2026-12-01T12:19 | GRAMUSDT | surge | 1 | 0.99 | -1.00% |
-| 2026-12-01T12:19 | INTCBUSDT | surge | 61 | 62.52 | +2.49% |
-| 2026-12-01T12:19 | NVDABUSDT | surge | 159.22 | 157.48 | -1.09% |
+| 2026-12-01T12:19 | INTCBUSDT | surge | 61 | 62.32 | +2.16% |
+| 2026-12-01T12:19 | NVDABUSDT | surge | 159.22 | 157.56 | -1.04% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
