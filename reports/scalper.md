@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-01T16:38:22+00:00 · runs 7123 · equity **$504.64** (-49.54%) · cash $0.00 · open 10/10 · round trips 2336
+updated 2026-12-01T16:54:26+00:00 · runs 7124 · equity **$505.92** (-49.41%) · cash $0.00 · open 10/10 · round trips 2336
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-11-30T23:44 | EWYBUSDT | surge | 146.36 | 148.58 | +1.52% |
-| 2026-12-01T01:29 | NEOUSDT | surge | 1.588 | 1.564 | -1.51% |
-| 2026-12-01T02:38 | FILUSDT | surge | 0.5326 | 0.5273 | -1.00% |
-| 2026-12-01T02:55 | ORCAUSDT | surge | 1.262 | 1.24 | -1.74% |
-| 2026-12-01T12:19 | COINBUSDT | surge | 111.63 | 111.44 | -0.17% |
-| 2026-12-01T12:19 | STXUSDT | surge | 0.2777 | 0.2746 | -1.12% |
-| 2026-12-01T12:19 | GRAMUSDT | surge | 1 | 0.991 | -0.90% |
-| 2026-12-01T12:19 | INTCBUSDT | surge | 61 | 61.63 | +1.03% |
-| 2026-12-01T12:19 | NVDABUSDT | surge | 159.22 | 156.99 | -1.40% |
+| 2026-12-01T01:29 | NEOUSDT | surge | 1.588 | 1.566 | -1.39% |
+| 2026-12-01T02:38 | FILUSDT | surge | 0.5326 | 0.5279 | -0.88% |
+| 2026-12-01T02:55 | ORCAUSDT | surge | 1.262 | 1.241 | -1.66% |
+| 2026-12-01T12:19 | COINBUSDT | surge | 111.63 | 112.48 | +0.76% |
+| 2026-12-01T12:19 | STXUSDT | surge | 0.2777 | 0.274 | -1.33% |
+| 2026-12-01T12:19 | GRAMUSDT | surge | 1 | 0.993 | -0.70% |
+| 2026-12-01T12:19 | INTCBUSDT | surge | 61 | 62.28 | +2.10% |
+| 2026-12-01T12:19 | NVDABUSDT | surge | 159.22 | 157.7 | -0.95% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
