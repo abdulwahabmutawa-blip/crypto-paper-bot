@@ -1,104 +1,104 @@
 {
-  "generated_utc": "2026-12-02T16:10:50+00:00",
+  "generated_utc": "2026-12-02T16:27:54+00:00",
   "created": "2026-07-16",
   "starting_cash": 1000.0,
-  "live_ts": "2026-12-02T16:10:00+00:00",
+  "live_ts": "2026-12-02T16:25:00+00:00",
   "current": {
     "date": "2026-12-02",
-    "value": 898.03,
-    "bench": 985.51,
+    "value": 897.55,
+    "bench": 983.83,
     "holding": "JPM"
   },
   "board": [
     {
       "sym": "MSFT",
-      "price": 472.64,
-      "line": "z -1.57",
+      "price": 470.64,
+      "line": "z -1.64",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 26.114827784312816
-    },
-    {
-      "sym": "KO",
-      "price": 95.28,
-      "line": "z -0.85",
-      "tag": "normal",
-      "on": false,
-      "pick": false,
-      "fill": 14.102318594954225
+      "fill": 27.28191813325096
     },
     {
       "sym": "JNJ",
-      "price": 270.08,
-      "line": "z -0.83",
+      "price": 270.91,
+      "line": "z -0.70",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 13.914456897197178
+      "fill": 11.584589752728357
+    },
+    {
+      "sym": "KO",
+      "price": 95.56,
+      "line": "z -0.65",
+      "tag": "normal",
+      "on": false,
+      "pick": false,
+      "fill": 10.779603144579394
     },
     {
       "sym": "NVDA",
-      "price": 152.09,
-      "line": "z -0.58",
+      "price": 151.32,
+      "line": "z -0.62",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 9.629086090668608
+      "fill": 10.341169951911812
     },
     {
       "sym": "UNH",
-      "price": 357.73,
-      "line": "z -0.54",
+      "price": 358.39,
+      "line": "z -0.52",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 9.067048413997348
+      "fill": 8.718811784497046
     },
     {
       "sym": "JPM",
-      "price": 327.37,
-      "line": "z -0.27",
+      "price": 327.2,
+      "line": "z -0.28",
       "tag": "HELD",
       "on": false,
       "pick": true,
-      "fill": 4.428471576651541
+      "fill": 4.659834254472388
     },
     {
       "sym": "WMT",
-      "price": 127.71,
-      "line": "z -0.19",
+      "price": 127.93,
+      "line": "z -0.10",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 3.2016610609862877
+      "fill": 1.6120963407705087
     },
     {
       "sym": "AAPL",
-      "price": 351.24,
-      "line": "z +0.02",
+      "price": 351.74,
+      "line": "z +0.13",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": -0.324305818901788
+      "fill": -2.088721815489498
+    },
+    {
+      "sym": "AMZN",
+      "price": 261.82,
+      "line": "z +0.25",
+      "tag": "normal",
+      "on": false,
+      "pick": false,
+      "fill": -4.215428621437121
     },
     {
       "sym": "PEP",
-      "price": 142.68,
-      "line": "z +0.07",
+      "price": 143.08,
+      "line": "z +0.29",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": -1.2127621110000286
-    },
-    {
-      "sym": "XOM",
-      "price": 164.46,
-      "line": "z +0.34",
-      "tag": "normal",
-      "on": false,
-      "pick": false,
-      "fill": -5.626521455270659
+      "fill": -4.789116507257683
     }
   ],
   "board_title": "16 mega-caps, most oversold first (z < -1.5 = buy zone)",
@@ -109,12 +109,6 @@
     "board_note": "Buys panic, sells relief: enter the most stretched mega-cap below -1.5 z, exit when it recovers to average."
   },
   "intraday": [
-    {
-      "ts": "2026-11-08T18:12:52+00:00",
-      "value": 1061.55,
-      "bench": 979.46,
-      "holding": "NVDA"
-    },
     {
       "ts": "2026-11-08T18:28:29+00:00",
       "value": 1061.55,
@@ -9108,6 +9102,12 @@
       "value": 898.03,
       "bench": 985.51,
       "holding": "JPM"
+    },
+    {
+      "ts": "2026-12-02T16:27:54+00:00",
+      "value": 897.55,
+      "bench": 983.83,
+      "holding": "JPM"
     }
   ],
   "trades": [
@@ -9893,8 +9893,8 @@
     },
     {
       "date": "2026-12-02",
-      "value": 898.03,
-      "bench": 985.51,
+      "value": 897.55,
+      "bench": 983.83,
       "holding": "JPM"
     }
   ],
@@ -9906,5 +9906,5 @@
   },
   "costs_paid": 20.6172,
   "frozen": null,
-  "thoughts": "I'm holding JPM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $318.25; it's now $327.37 (+2.9% since I got in). My safety net: if the price falls to $290.03 (12% below its recent high), I sell automatically \u2014 no exceptions. Closest challenger on my list is MSFT, but it would need to look clearly better before I switch \u2014 jumping between positions too often just burns money on trades."
+  "thoughts": "I'm holding JPM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $318.25; it's now $327.20 (+2.8% since I got in). My safety net: if the price falls to $290.03 (12% below its recent high), I sell automatically \u2014 no exceptions. Closest challenger on my list is MSFT, but it would need to look clearly better before I switch \u2014 jumping between positions too often just burns money on trades."
 }

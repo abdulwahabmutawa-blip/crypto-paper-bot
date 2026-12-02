@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-02T16:12:37+00:00 · runs 7147 · equity **$504.44** (-49.56%) · cash $0.00 · open 10/10 · round trips 2352
+updated 2026-12-02T16:29:41+00:00 · runs 7148 · equity **$501.64** (-49.84%) · cash $0.00 · open 10/10 · round trips 2352
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-02T11:54 | TRUMPUSDT | bottom | 0.782 | 0.788 | +0.77% |
-| 2026-12-02T11:54 | PORTALUSDT | bottom | 0.01232 | 0.01237 | +0.41% |
-| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.62 | +0.57% |
-| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 263.35 | -1.19% |
-| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.0005126 | -1.29% |
-| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02746 | +1.67% |
-| 2026-12-02T13:54 | ORDIUSDT | surge | 2.697 | 2.717 | +0.74% |
-| 2026-12-02T14:11 | FILUSDT | surge | 0.5421 | 0.5343 | -1.44% |
-| 2026-12-02T16:10 | YBUSDT | surge | 0.0716 | 0.0717 | +0.14% |
+| 2026-12-02T11:54 | TRUMPUSDT | bottom | 0.782 | 0.784 | +0.26% |
+| 2026-12-02T11:54 | PORTALUSDT | bottom | 0.01232 | 0.0124 | +0.65% |
+| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.46 | +0.19% |
+| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 262.04 | -1.68% |
+| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.0005119 | -1.42% |
+| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02693 | -0.30% |
+| 2026-12-02T13:54 | ORDIUSDT | surge | 2.697 | 2.687 | -0.37% |
+| 2026-12-02T14:11 | FILUSDT | surge | 0.5421 | 0.5294 | -2.34% |
+| 2026-12-02T16:10 | YBUSDT | surge | 0.0716 | 0.0712 | -0.56% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
