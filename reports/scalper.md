@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-02T14:12:54+00:00 · runs 7140 · equity **$506.55** (-49.35%) · cash $0.00 · open 10/10 · round trips 2351
+updated 2026-12-02T14:29:57+00:00 · runs 7141 · equity **$505.82** (-49.42%) · cash $0.00 · open 10/10 · round trips 2351
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-02T11:54 | TRUMPUSDT | bottom | 0.782 | 0.791 | +1.15% |
-| 2026-12-02T11:54 | PORTALUSDT | bottom | 0.01232 | 0.01253 | +1.70% |
-| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.46 | +0.19% |
-| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 265.94 | -0.22% |
-| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.0005166 | -0.52% |
-| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02686 | -0.56% |
-| 2026-12-02T13:54 | ORDIUSDT | surge | 2.697 | 2.705 | +0.30% |
-| 2026-12-02T13:54 | NEIROUSDT | surge | 5.11e-05 | 5.159e-05 | +0.96% |
-| 2026-12-02T14:11 | FILUSDT | surge | 0.5421 | 0.5346 | -1.38% |
+| 2026-12-02T11:54 | TRUMPUSDT | bottom | 0.782 | 0.79 | +1.02% |
+| 2026-12-02T11:54 | PORTALUSDT | bottom | 0.01232 | 0.01252 | +1.62% |
+| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.48 | +0.24% |
+| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 265.03 | -0.56% |
+| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.00052 | +0.13% |
+| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02662 | -1.44% |
+| 2026-12-02T13:54 | ORDIUSDT | surge | 2.697 | 2.695 | -0.07% |
+| 2026-12-02T13:54 | NEIROUSDT | surge | 5.11e-05 | 5.124e-05 | +0.27% |
+| 2026-12-02T14:11 | FILUSDT | surge | 0.5421 | 0.536 | -1.13% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
