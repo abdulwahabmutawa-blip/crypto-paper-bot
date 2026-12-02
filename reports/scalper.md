@@ -2,20 +2,22 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-02T13:38:47+00:00 · runs 7138 · equity **$505.10** (-49.49%) · cash $0.00 · open 10/10 · round trips 2348
+updated 2026-12-02T13:55:52+00:00 · runs 7139 · equity **$507.45** (-49.26%) · cash $0.00 · open 10/10 · round trips 2350
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-498.02 · worst day $-50.94 · trades/day 26.4
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-495.46 · worst day $-50.94 · trades/day 26.4
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2014 | 49% | -0.28% | 46% | 47% | 7% |
+| surge | 2016 | 49% | -0.28% | 46% | 47% | 7% |
 | bottom | 334 | 45% | -0.37% | 40% | 43% | 18% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-02T13:54 | YBUSDT | surge | TARGET | 0.0 | +2.75% | $+1.30 |
+| 2026-12-02T13:54 | REZUSDT | surge | TARGET | 1.2 | +2.75% | $+1.26 |
 | 2026-12-02T13:37 | YBUSDT | surge | TARGET | 1.0 | +2.75% | $+1.26 |
 | 2026-12-02T13:37 | SENTUSDT | surge | TARGET | 1.0 | +2.75% | $+1.26 |
 | 2026-12-02T12:28 | YBUSDT | surge | TARGET | 0.5 | +2.75% | $+1.26 |
@@ -29,21 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-02T11:02 | NEOUSDT | surge | STOP | 21.2 | -3.25% | $-1.54 |
 | 2026-12-02T11:02 | EWYBUSDT | surge | TIME | 24.0 | +0.92% | $+0.43 |
 | 2026-12-01T12:19 | ONGUSDT | surge | STOP | 6.0 | -3.25% | $-1.48 |
-| 2026-12-01T12:19 | NBISBUSDT | surge | TARGET | 10.2 | +2.75% | $+1.25 |
-| 2026-12-01T12:19 | MSTRBUSDT | surge | TARGET | 9.5 | +2.75% | $+1.29 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-02T11:54 | TRUMPUSDT | bottom | 0.782 | 0.792 | +1.28% |
-| 2026-12-02T11:54 | PORTALUSDT | bottom | 0.01232 | 0.01244 | +0.97% |
-| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.76 | +0.90% |
-| 2026-12-02T12:28 | PNUTUSDT | surge | 0.0297 | 0.0297 | +0.00% |
-| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 264.16 | -0.89% |
-| 2026-12-02T12:28 | REZUSDT | surge | 0.002819 | 0.002898 | +2.80% |
-| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.0005165 | -0.54% |
-| 2026-12-02T13:37 | YBUSDT | surge | 0.0708 | 0.0727 | +2.68% |
-| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02688 | -0.48% |
+| 2026-12-02T11:54 | PORTALUSDT | bottom | 0.01232 | 0.01247 | +1.22% |
+| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.81 | +1.01% |
+| 2026-12-02T12:28 | PNUTUSDT | surge | 0.0297 | 0.0302 | +1.68% |
+| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 265.32 | -0.45% |
+| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.0005197 | +0.08% |
+| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02693 | -0.30% |
+| 2026-12-02T13:54 | ORDIUSDT | surge | 2.697 | 2.725 | +1.04% |
+| 2026-12-02T13:54 | NEIROUSDT | surge | 5.11e-05 | 5.146e-05 | +0.70% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
