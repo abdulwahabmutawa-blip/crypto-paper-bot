@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-02T15:38:23+00:00 · runs 7145 · equity **$502.31** (-49.77%) · cash $46.35 · open 9/10 · round trips 2352
+updated 2026-12-02T15:55:32+00:00 · runs 7146 · equity **$502.33** (-49.77%) · cash $46.35 · open 9/10 · round trips 2352
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-02T11:54 | TRUMPUSDT | bottom | 0.782 | 0.786 | +0.51% |
+| 2026-12-02T11:54 | TRUMPUSDT | bottom | 0.782 | 0.785 | +0.38% |
 | 2026-12-02T11:54 | PORTALUSDT | bottom | 0.01232 | 0.01233 | +0.08% |
-| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.44 | +0.14% |
-| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 262.42 | -1.54% |
-| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.0005144 | -0.94% |
-| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02686 | -0.56% |
-| 2026-12-02T13:54 | ORDIUSDT | surge | 2.697 | 2.699 | +0.07% |
-| 2026-12-02T14:11 | FILUSDT | surge | 0.5421 | 0.5317 | -1.92% |
+| 2026-12-02T11:54 | LTCUSDT | bottom | 42.38 | 42.39 | +0.02% |
+| 2026-12-02T12:28 | AMZNBUSDT | surge | 266.52 | 262.95 | -1.34% |
+| 2026-12-02T12:45 | BOMEUSDT | surge | 0.0005193 | 0.00051 | -1.79% |
+| 2026-12-02T13:37 | SENTUSDT | surge | 0.02701 | 0.02712 | +0.41% |
+| 2026-12-02T13:54 | ORDIUSDT | surge | 2.697 | 2.705 | +0.30% |
+| 2026-12-02T14:11 | FILUSDT | surge | 0.5421 | 0.5302 | -2.20% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
