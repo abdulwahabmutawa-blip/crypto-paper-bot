@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-03T17:22:14+00:00 · runs 7165 · equity **$493.41** (-50.66%) · cash $407.24 · open 1/10 · round trips 2361
+updated 2026-12-03T17:38:23+00:00 · runs 7166 · equity **$493.41** (-50.66%) · cash $407.24 · open 1/10 · round trips 2361
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
