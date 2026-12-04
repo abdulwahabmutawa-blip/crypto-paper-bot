@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-04T12:46:17+00:00 · runs 7187 · equity **$497.93** (-50.21%) · cash $182.66 · open 6/10 · round trips 2363
+updated 2026-12-04T13:03:49+00:00 · runs 7188 · equity **$498.74** (-50.13%) · cash $182.66 · open 6/10 · round trips 2363
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-04T12:09 | QNTUSDT | bottom | 131.46 | 133.71 | +1.71% |
-| 2026-12-04T12:09 | SPCXBUSDT | bottom | 135.01 | 136.42 | +1.04% |
-| 2026-12-04T12:09 | SOXLBUSDT | bottom | 40.55 | 41.25 | +1.73% |
-| 2026-12-04T12:44 | FFUSDT | surge | 0.09273 | 0.09238 | -0.38% |
+| 2026-12-04T12:09 | QNTUSDT | bottom | 131.46 | 134.6 | +2.39% |
+| 2026-12-04T12:09 | SPCXBUSDT | bottom | 135.01 | 136.09 | +0.80% |
+| 2026-12-04T12:09 | SOXLBUSDT | bottom | 40.55 | 40.9 | +0.86% |
+| 2026-12-04T12:44 | FFUSDT | surge | 0.09273 | 0.09441 | +1.81% |
 | 2026-12-04T12:44 | SUSDT | surge | 0.02832 | 0.02843 | +0.39% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
