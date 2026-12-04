@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-04T17:49:09+00:00 · runs 7194 · equity **$492.67** (-50.73%) · cash $361.84 · open 2/10 · round trips 2368
+updated 2026-12-04T18:05:51+00:00 · runs 7195 · equity **$492.46** (-50.75%) · cash $406.29 · open 1/10 · round trips 2369
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.30%/trade · realized $-506.05 · worst day $-50.94 · trades/day 26.0
+- hit 48% (break-even 54%) · mean -0.30%/trade · realized $-507.54 · worst day $-50.94 · trades/day 26.0
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
 | surge | 2028 | 49% | -0.29% | 46% | 47% | 7% |
-| bottom | 340 | 45% | -0.37% | 40% | 43% | 18% |
+| bottom | 341 | 45% | -0.38% | 40% | 43% | 18% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-04T18:04 | HBARUSDT | bottom | STOP | 4.0 | -3.25% | $-1.49 |
 | 2026-12-04T17:13 | SUSDT | surge | STOP | 3.8 | -3.25% | $-1.48 |
 | 2026-12-04T17:13 | FFUSDT | surge | STOP | 2.0 | -3.25% | $-1.48 |
 | 2026-12-04T17:13 | SPCXBUSDT | bottom | STOP | 3.2 | -3.25% | $-1.47 |
@@ -30,12 +31,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-03T13:17 | BOMEUSDT | surge | STOP | 10.5 | -3.25% | $-1.49 |
 | 2026-12-03T13:17 | AMZNBUSDT | surge | STOP | 23.2 | -3.25% | $-1.49 |
 | 2026-12-03T13:17 | LTCUSDT | bottom | STOP | 17.5 | -3.25% | $-1.49 |
-| 2026-12-03T13:17 | PORTALUSDT | bottom | TARGET | 6.2 | +2.75% | $+1.26 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-04T13:54 | HBARUSDT | bottom | 0.04849 | 0.04714 | -2.78% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
