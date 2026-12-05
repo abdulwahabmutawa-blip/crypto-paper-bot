@@ -1,6 +1,6 @@
 # Small-wins lab — paper study (owner request 2026-09-04)
 
-updated 2026-12-05T22:18:19+00:00 · runs 7346 · open 162 · resolved 20000 · cost 0.25%/RT
+updated 2026-12-05T22:55:02+00:00 · runs 7347 · open 161 · resolved 20000 · cost 0.25%/RT
 
 PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst day > -3 units.
 
@@ -14,7 +14,7 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | calm_dip|t1.5|s1.5|h8 | 5 | 3 | 1.7 | 80% | 58% | +0.65% | 80% | 20% | 0% | -1.8% | watch |
 | calm_dip|t1|s1|h6 | 5 | 3 | 1.7 | 80% | 62% | +0.35% | 80% | 20% | 0% | -1.2% | watch |
 | calm_dip|t2|s2|h8 | 5 | 3 | 1.7 | 60% | 56% | +0.30% | 40% | 20% | 40% | -2.2% | watch |
-| btc_lag|t1.5|s1|h8 | 370 | 9 | 41.1 | 50% | 50% | +0.02% | 48% | 46% | 5% | -18.8% | watch |
+| btc_lag|t1.5|s1|h8 | 371 | 9 | 41.2 | 50% | 50% | +0.02% | 48% | 47% | 5% | -18.8% | fail |
 | ignition|t5|s3|h48 | 65 | 10 | 6.5 | 40% | 41% | -0.01% | 34% | 54% | 12% | -16.8% | fail |
 | calm_dip|t3|s4|h48 | 5 | 3 | 1.7 | 60% | 61% | -0.05% | 60% | 40% | 0% | -4.2% | fail |
 | btc_lag|t1.5|s1.5|h8 | 358 | 9 | 39.8 | 54% | 58% | -0.07% | 52% | 40% | 8% | -36.2% | fail |
@@ -53,7 +53,7 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | btc_lag|t4|s2|h24 | 295 | 10 | 29.5 | 31% | 38% | -0.34% | 30% | 64% | 6% | -76.5% | fail |
 | range_bottom|t3|s3|h24 | 354 | 10 | 35.4 | 47% | 54% | -0.34% | 42% | 45% | 13% | -113.9% | fail |
 | dip_large|t3|s3|h24 | 365 | 8 | 45.6 | 47% | 54% | -0.34% | 46% | 48% | 6% | -40.0% | fail |
-| range_bottom|t4|s2|h24 | 412 | 10 | 41.2 | 32% | 38% | -0.37% | 28% | 64% | 9% | -142.1% | fail |
+| range_bottom|t4|s2|h24 | 411 | 10 | 41.1 | 32% | 38% | -0.37% | 28% | 64% | 9% | -142.1% | fail |
 | dip_mid|t3|s3|h24 | 294 | 8 | 36.8 | 47% | 54% | -0.41% | 46% | 50% | 5% | -57.0% | fail |
 | momentum|t3|s2|h12 | 484 | 10 | 48.4 | 38% | 45% | -0.42% | 30% | 56% | 14% | -56.7% | fail |
 | momentum|t5|s3|h48 | 409 | 10 | 40.9 | 38% | 41% | -0.42% | 30% | 60% | 10% | -70.9% | fail |
