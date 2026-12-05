@@ -1,26 +1,25 @@
-# Fleet Status — 2026-12-04 UTC
+# Fleet Status — 2026-12-05 UTC
 
 | Bot | Holds | 24h change | Value |
 |---|---|---|---|
 | crypto (BTC tide gauge v4) | CASH | No trade | $1,027.21 |
-| meanrev | JPM | Fresh daily bar (12-03); no trade | $883.34 (vs $891.94) |
+| meanrev | JPM | No trade; daily mark fell | $871.53 (vs $880.40) |
 | sentiment (Watcher + sentinel_trader) | CASH | Unchanged, still R1-frozen since 10-12 | $726.83 |
-| scalper | 1/10 seats | 9 round trips closed (1 TARGET, 8 STOP); no new entries since | $493.41 (vs $503.20) |
-| Watcher (sentinel, no capital) | — | Grok risk scan still NOT refreshed (~45d stale) | n/a |
+| scalper | 1/10 seats | 8 round trips closed (4 TARGET, 4 STOP), 8 new entries opened | $492.46 (vs $493.41) |
+| Watcher (sentinel, no capital) | — | Grok risk scan still NOT refreshed (~46d stale) | n/a |
 
 ## Changed
-- **scalper**: 9 round trips closed in one batch at 13:17:14 UTC Dec 3 — 1 TARGET, 8 STOP. Net round-trip pnl −$10.84. Seats dropped 10/10 → 1/10 (only the stuck TVKUSDT remains open). No new entries since that batch close, through the last 6 cycles (up to 19:00 UTC Dec 3).
-- **meanrev**: fresh daily bar (12-03); value $891.94 → $883.34, still holding JPM, no trade.
+- **scalper**: back to normal cycling after yesterday's stall — 8 round trips closed (4 TARGET, 4 STOP, net −$0.95) and 8 fresh entries opened over the last 24h. Seats still only 1/10 filled (same stuck TVKUSDT).
+- **meanrev**: no trade, still holding JPM; daily mark $880.40 → $871.53 (benchmark also down, $984.38 → $969.90).
 - **crypto, sentiment**: no trades, no position changes.
-- A separate "oracle" subsystem (predict-only forecasting experiment, not part of the paper fleet) ran its own cycle at 01:28 UTC Dec 4 — not covered by this digest.
-- All fleet activity above happened by 19:00:36 UTC on 12-03; nothing has run since (see below).
+- Cycle cadence: 50 commits in 24h, roughly every 15–20 min, with two gaps — 198 min (13:59→17:16 UTC Dec 4) and 73 min (22:51→00:04 UTC Dec 4/5). No gap anywhere near yesterday's 10h stall.
 
 ## Needs a look
-- **scalper not refilling seats**: 9 of 10 seats closed at 13:17 UTC Dec 3, but zero new entries opened through the remaining cycles that day (last cycle 19:00 UTC) — 9 seats sat empty for ~6h of cycles. Possibly a signal-availability issue or a stuck gate; unconfirmed from the data alone.
-- **Cycle gap**: last `paper-trade-cycle` Actions run completed 2026-12-03 19:00:36 UTC; no new run has started as of this digest (2026-12-04 05:13 UTC) — a ~10.2h gap, within the same recurring multi-hour gap pattern flagged on prior days. All bot values above are last-known-as-of-19:00, not live.
-- **Watcher's Grok risk scan**: unchanged since 2026-10-20T16:09 UTC — now ~45 days stale (was ~43.5 days two days ago).
-- **scalper seat TVKUSDT**: still open since 2026-09-12 (~83 days), past the bot's 24h hold cap — known unresolved bug, unchanged.
-- **scalper equity** ($493.41) remains below the R1 hard-stop floor ($750); no retirement action taken (known open item, human call).
+- **scalper seat TVKUSDT**: still open since 2026-09-12 (~84 days), past the bot's 24h hold cap — known unresolved bug, unchanged.
+- **scalper 9 of 10 seats empty**: only 1 seat occupied despite active cycling; unconfirmed from data alone whether this is by design (risk-gated) or a fill issue.
+- **scalper equity** ($492.46) remains below the R1 hard-stop floor ($750); no retirement action taken (known open item, human call).
 - **sentiment** remains R1-frozen in CASH at $726.83 since 10-12; un-freeze or formal retirement still undecided.
-- `exit_auditor`'s `data/exit_audit.jsonl` has no new entries since 2026-09-10 — ~85 days stale.
+- **Watcher's Grok risk scan**: unchanged since 2026-10-20T16:09 UTC — now ~46 days stale.
+- `exit_auditor`'s `data/exit_audit.jsonl` has no new entries since 2026-09-10 — ~86 days stale.
+- Two cycle gaps noted above (198 min, 73 min) — within normal range but worth watching if they recur or grow.
 - **Scheduled-task roster mismatch (recurring)**: this digest's stored instructions describe a 9-bot fleet (trend, regime, congress, meanrev, commodity, allweather, hype, Hunter, Watcher) that doesn't match the actual roster. Per CLAUDE.md, the active paper fleet is 4 books — crypto, meanrev, sentiment, scalper — plus the non-capital Watcher; the others are retired/frozen archives.
