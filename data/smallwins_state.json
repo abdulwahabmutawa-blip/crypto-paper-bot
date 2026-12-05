@@ -2808,29 +2808,6 @@
    }
   },
   {
-   "symbol": "STRKUSDT",
-   "tactic": "momentum|t4|s2|h24",
-   "shape": "momentum",
-   "target": 0.04,
-   "stop": 0.02,
-   "max_h": 24,
-   "entry": 0.04872,
-   "entry_ms": 1796498999999,
-   "entry_ts": "2026-12-05T19:36:01+00:00",
-   "feat": {
-    "r1h": 0.01585,
-    "r4h": 0.03264,
-    "r24": 0.53449,
-    "v4h": 2.3444,
-    "tbs4h": 0.51688,
-    "rp24": 0.92932,
-    "rng24": 0.82686,
-    "btc1": -0.00392,
-    "btc4": 0.011,
-    "btc24": -0.11987
-   }
-  },
-  {
    "symbol": "PARTIUSDT",
    "tactic": "momentum|t1|s1|h6",
    "shape": "momentum",
@@ -3131,33 +3108,6 @@
   }
  ],
  "resolved": [
-  {
-   "symbol": "MANTRAUSDT",
-   "tactic": "dip_large|t3|s2|h12",
-   "shape": "dip_large",
-   "target": 0.03,
-   "stop": 0.02,
-   "max_h": 12,
-   "entry": 0.00265,
-   "entry_ms": 1795662899999,
-   "entry_ts": "2026-11-26T03:28:26+00:00",
-   "feat": {
-    "r1h": -0.1196,
-    "r4h": -0.19697,
-    "r24": 0.52299,
-    "v4h": 2.33011,
-    "tbs4h": 0.5022,
-    "rp24": 0.46766,
-    "rng24": 1.17544,
-    "btc1": -0.00277,
-    "btc4": 0.01021,
-    "btc24": 0.02256
-   },
-   "ret": -0.0225,
-   "how": "STOP",
-   "hours": 0.0,
-   "exit_ts": "2026-11-26T03:45:45+00:00"
-  },
   {
    "symbol": "BIGTIMEUSDT",
    "tactic": "dip_large|t1|s1|h6",
@@ -543130,8 +543080,35 @@
    "how": "STOP",
    "hours": 0.0,
    "exit_ts": "2026-12-05T20:56:23+00:00"
+  },
+  {
+   "symbol": "STRKUSDT",
+   "tactic": "momentum|t4|s2|h24",
+   "shape": "momentum",
+   "target": 0.04,
+   "stop": 0.02,
+   "max_h": 24,
+   "entry": 0.04872,
+   "entry_ms": 1796498999999,
+   "entry_ts": "2026-12-05T19:36:01+00:00",
+   "feat": {
+    "r1h": 0.01585,
+    "r4h": 0.03264,
+    "r24": 0.53449,
+    "v4h": 2.3444,
+    "tbs4h": 0.51688,
+    "rp24": 0.92932,
+    "rng24": 0.82686,
+    "btc1": -0.00392,
+    "btc4": 0.011,
+    "btc24": -0.11987
+   },
+   "ret": -0.0225,
+   "how": "STOP",
+   "hours": 1.25,
+   "exit_ts": "2026-12-05T21:12:31+00:00"
   }
  ],
- "runs": 7341,
- "updated": "2026-12-05T20:56:23+00:00"
+ "runs": 7342,
+ "updated": "2026-12-05T21:12:31+00:00"
 }
