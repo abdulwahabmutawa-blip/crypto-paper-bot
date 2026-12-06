@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-06T02:07:30+00:00 · runs 7289 · equity **$493.45** (-50.65%) · cash $45.14 · open 9/10 · round trips 2369
+updated 2026-12-06T02:23:35+00:00 · runs 7290 · equity **$493.00** (-50.70%) · cash $45.14 · open 9/10 · round trips 2369
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-05T23:08 | LINEAUSDT | surge | 0.001602 | 0.001585 | -1.06% |
-| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.256 | +0.43% |
-| 2026-12-06T00:45 | WUSDT | surge | 0.00702 | 0.00713 | +1.57% |
-| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.03949 | +0.56% |
-| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02448 | -0.57% |
-| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.03921 | -0.08% |
+| 2026-12-05T23:08 | LINEAUSDT | surge | 0.001602 | 0.001581 | -1.31% |
+| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2561 | +0.47% |
+| 2026-12-06T00:45 | WUSDT | surge | 0.00702 | 0.00712 | +1.42% |
+| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.03963 | +0.92% |
+| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02433 | -1.18% |
+| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.03905 | -0.48% |
 | 2026-12-06T01:17 | NIGHTUSDT | bottom | 0.04234 | 0.04291 | +1.35% |
 | 2026-12-06T01:50 | RWUSDUSDT | bottom | 1 | 1.0001 | +0.01% |
 
