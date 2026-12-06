@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-06T18:03:54+00:00 · runs 7335 · equity **$501.61** (-49.84%) · cash $0.00 · open 10/10 · round trips 2393
+updated 2026-12-06T18:21:36+00:00 · runs 7336 · equity **$500.74** (-49.93%) · cash $0.00 · open 10/10 · round trips 2393
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -38,12 +38,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-06T01:50 | RWUSDUSDT | bottom | 1 | 1 | +0.00% |
 | 2026-12-06T13:17 | SKHYBUSDT | surge | 133.65 | 135.37 | +1.29% |
-| 2026-12-06T13:17 | MUBUSDT | surge | 736.72 | 744.35 | +1.04% |
-| 2026-12-06T13:17 | BMNRBUSDT | surge | 12.12 | 12.13 | +0.08% |
-| 2026-12-06T13:17 | RENDERUSDT | surge | 1.07 | 1.068 | -0.19% |
-| 2026-12-06T13:35 | AAVEUSDT | surge | 83.13 | 83.32 | +0.23% |
-| 2026-12-06T14:46 | NVDABUSDT | surge | 142 | 140.54 | -1.03% |
-| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 659.32 | -0.07% |
-| 2026-12-06T17:44 | ESPUSDT | surge | 0.0938 | 0.09475 | +1.01% |
+| 2026-12-06T13:17 | MUBUSDT | surge | 736.72 | 743.73 | +0.95% |
+| 2026-12-06T13:17 | BMNRBUSDT | surge | 12.12 | 12.05 | -0.58% |
+| 2026-12-06T13:17 | RENDERUSDT | surge | 1.07 | 1.067 | -0.28% |
+| 2026-12-06T13:35 | AAVEUSDT | surge | 83.13 | 83.38 | +0.30% |
+| 2026-12-06T14:46 | NVDABUSDT | surge | 142 | 140.25 | -1.23% |
+| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 658.91 | -0.13% |
+| 2026-12-06T17:44 | ESPUSDT | surge | 0.0938 | 0.09394 | +0.15% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
