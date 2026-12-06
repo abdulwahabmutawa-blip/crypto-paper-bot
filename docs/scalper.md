@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-06T06:23:30+00:00 · runs 7305 · equity **$490.08** (-50.99%) · cash $43.42 · open 9/10 · round trips 2373
+updated 2026-12-06T06:41:12+00:00 · runs 7306 · equity **$490.40** (-50.96%) · cash $0.00 · open 10/10 · round trips 2373
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2578 | +1.14% |
-| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.03922 | -0.13% |
-| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02438 | -0.97% |
-| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.03816 | -2.75% |
-| 2026-12-06T01:17 | NIGHTUSDT | bottom | 0.04234 | 0.0425 | +0.38% |
+| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2581 | +1.26% |
+| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.03955 | +0.71% |
+| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02452 | -0.41% |
+| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.03813 | -2.83% |
+| 2026-12-06T01:17 | NIGHTUSDT | bottom | 0.04234 | 0.04259 | +0.59% |
 | 2026-12-06T01:50 | RWUSDUSDT | bottom | 1 | 1.0001 | +0.01% |
-| 2026-12-06T02:38 | APTUSDT | surge | 0.3289 | 0.3302 | +0.40% |
-| 2026-12-06T03:26 | MAGICUSDT | surge | 0.0684 | 0.0669 | -2.19% |
+| 2026-12-06T02:38 | APTUSDT | surge | 0.3289 | 0.3306 | +0.52% |
+| 2026-12-06T03:26 | MAGICUSDT | surge | 0.0684 | 0.0667 | -2.49% |
+| 2026-12-06T06:39 | SAHARAUSDT | surge | 0.00372 | 0.00369 | -0.81% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
