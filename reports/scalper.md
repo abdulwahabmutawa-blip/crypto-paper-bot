@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-06T03:27:53+00:00 · runs 7294 · equity **$496.72** (-50.33%) · cash $0.00 · open 10/10 · round trips 2370
+updated 2026-12-06T03:43:59+00:00 · runs 7295 · equity **$494.33** (-50.57%) · cash $0.00 · open 10/10 · round trips 2370
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-05T23:08 | LINEAUSDT | surge | 0.001602 | 0.001583 | -1.19% |
-| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2577 | +1.10% |
-| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.04028 | +2.57% |
-| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02481 | +0.77% |
-| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.03884 | -1.02% |
-| 2026-12-06T01:17 | NIGHTUSDT | bottom | 0.04234 | 0.04339 | +2.48% |
-| 2026-12-06T01:50 | RWUSDUSDT | bottom | 1 | 1.0001 | +0.01% |
-| 2026-12-06T02:38 | APTUSDT | surge | 0.3289 | 0.3359 | +2.13% |
-| 2026-12-06T03:26 | MAGICUSDT | surge | 0.0684 | 0.0683 | -0.15% |
+| 2026-12-05T23:08 | LINEAUSDT | surge | 0.001602 | 0.001571 | -1.94% |
+| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2579 | +1.18% |
+| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.03996 | +1.76% |
+| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02443 | -0.77% |
+| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.03856 | -1.73% |
+| 2026-12-06T01:17 | NIGHTUSDT | bottom | 0.04234 | 0.04312 | +1.84% |
+| 2026-12-06T01:50 | RWUSDUSDT | bottom | 1 | 1 | +0.00% |
+| 2026-12-06T02:38 | APTUSDT | surge | 0.3289 | 0.3344 | +1.67% |
+| 2026-12-06T03:26 | MAGICUSDT | surge | 0.0684 | 0.068 | -0.58% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
