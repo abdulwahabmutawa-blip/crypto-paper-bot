@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-06T08:27:16+00:00 · runs 7312 · equity **$493.73** (-50.63%) · cash $90.96 · open 8/10 · round trips 2376
+updated 2026-12-06T08:44:57+00:00 · runs 7313 · equity **$493.53** (-50.65%) · cash $90.96 · open 8/10 · round trips 2376
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2594 | +1.77% |
-| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02505 | +1.75% |
+| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2588 | +1.53% |
+| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02504 | +1.71% |
 | 2026-12-06T01:50 | RWUSDUSDT | bottom | 1 | 1.0001 | +0.01% |
-| 2026-12-06T02:38 | APTUSDT | surge | 0.3289 | 0.3335 | +1.40% |
-| 2026-12-06T03:26 | MAGICUSDT | surge | 0.0684 | 0.0676 | -1.17% |
-| 2026-12-06T06:39 | SAHARAUSDT | surge | 0.00372 | 0.00364 | -2.15% |
-| 2026-12-06T07:49 | RAYUSDT | surge | 1.1053 | 1.1051 | -0.02% |
+| 2026-12-06T02:38 | APTUSDT | surge | 0.3289 | 0.333 | +1.25% |
+| 2026-12-06T03:26 | MAGICUSDT | surge | 0.0684 | 0.068 | -0.58% |
+| 2026-12-06T06:39 | SAHARAUSDT | surge | 0.00372 | 0.00362 | -2.69% |
+| 2026-12-06T07:49 | RAYUSDT | surge | 1.1053 | 1.1041 | -0.11% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
