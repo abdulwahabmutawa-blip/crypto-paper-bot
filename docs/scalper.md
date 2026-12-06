@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-06T18:21:36+00:00 · runs 7336 · equity **$500.74** (-49.93%) · cash $0.00 · open 10/10 · round trips 2393
+updated 2026-12-06T18:39:19+00:00 · runs 7337 · equity **$501.47** (-49.85%) · cash $0.00 · open 10/10 · round trips 2393
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-06T01:50 | RWUSDUSDT | bottom | 1 | 1 | +0.00% |
-| 2026-12-06T13:17 | SKHYBUSDT | surge | 133.65 | 135.37 | +1.29% |
-| 2026-12-06T13:17 | MUBUSDT | surge | 736.72 | 743.73 | +0.95% |
+| 2026-12-06T13:17 | SKHYBUSDT | surge | 133.65 | 135.75 | +1.57% |
+| 2026-12-06T13:17 | MUBUSDT | surge | 736.72 | 749.4 | +1.72% |
 | 2026-12-06T13:17 | BMNRBUSDT | surge | 12.12 | 12.05 | -0.58% |
-| 2026-12-06T13:17 | RENDERUSDT | surge | 1.07 | 1.067 | -0.28% |
-| 2026-12-06T13:35 | AAVEUSDT | surge | 83.13 | 83.38 | +0.30% |
-| 2026-12-06T14:46 | NVDABUSDT | surge | 142 | 140.25 | -1.23% |
-| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 658.91 | -0.13% |
-| 2026-12-06T17:44 | ESPUSDT | surge | 0.0938 | 0.09394 | +0.15% |
+| 2026-12-06T13:17 | RENDERUSDT | surge | 1.07 | 1.066 | -0.37% |
+| 2026-12-06T13:35 | AAVEUSDT | surge | 83.13 | 83.39 | +0.31% |
+| 2026-12-06T14:46 | NVDABUSDT | surge | 142 | 141.2 | -0.56% |
+| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 659.24 | -0.08% |
+| 2026-12-06T17:44 | ESPUSDT | surge | 0.0938 | 0.09382 | +0.02% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
