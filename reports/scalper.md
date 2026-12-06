@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-06T01:19:14+00:00 · runs 7286 · equity **$492.66** (-50.73%) · cash $90.29 · open 8/10 · round trips 2369
+updated 2026-12-06T01:35:20+00:00 · runs 7287 · equity **$493.55** (-50.64%) · cash $90.29 · open 8/10 · round trips 2369
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-05T23:08 | LINEAUSDT | surge | 0.001602 | 0.001576 | -1.62% |
-| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2557 | +0.31% |
-| 2026-12-06T00:45 | WUSDT | surge | 0.00702 | 0.00707 | +0.71% |
-| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.03946 | +0.48% |
-| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02465 | +0.12% |
-| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.0393 | +0.15% |
-| 2026-12-06T01:17 | NIGHTUSDT | bottom | 0.04234 | 0.04246 | +0.28% |
+| 2026-12-05T23:08 | LINEAUSDT | surge | 0.001602 | 0.001595 | -0.44% |
+| 2026-12-05T23:08 | TRXUSDT | bottom | 0.2549 | 0.2559 | +0.39% |
+| 2026-12-06T00:45 | WUSDT | surge | 0.00702 | 0.00708 | +0.85% |
+| 2026-12-06T00:45 | PYTHUSDT | surge | 0.03927 | 0.03937 | +0.25% |
+| 2026-12-06T01:17 | SUSDT | surge | 0.02462 | 0.02461 | -0.04% |
+| 2026-12-06T01:17 | MEGAUSDT | surge | 0.03924 | 0.03954 | +0.76% |
+| 2026-12-06T01:17 | NIGHTUSDT | bottom | 0.04234 | 0.04261 | +0.64% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
