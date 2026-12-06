@@ -7064,29 +7064,6 @@
   },
   {
    "symbol": "NIGHTUSDT",
-   "tactic": "range_bottom|t1|s1|h6",
-   "shape": "range_bottom",
-   "target": 0.01,
-   "stop": 0.01,
-   "max_h": 6,
-   "entry": 0.04277,
-   "entry_ms": 1796530499999,
-   "entry_ts": "2026-12-06T04:16:26+00:00",
-   "feat": {
-    "r1h": -0.00373,
-    "r4h": -0.00835,
-    "r24": -0.05355,
-    "v4h": 0.62461,
-    "tbs4h": 0.40589,
-    "rp24": 0.12268,
-    "rng24": 0.12776,
-    "btc1": -0.00455,
-    "btc4": 0.02219,
-    "btc24": -0.01403
-   }
-  },
-  {
-   "symbol": "NIGHTUSDT",
    "tactic": "range_bottom|t1.5|s1.5|h8",
    "shape": "range_bottom",
    "target": 0.015,
@@ -8352,33 +8329,6 @@
   }
  ],
  "resolved": [
-  {
-   "symbol": "LISTAUSDT",
-   "tactic": "dip_mid|t1|s1|h6",
-   "shape": "dip_mid",
-   "target": 0.01,
-   "stop": 0.01,
-   "max_h": 6,
-   "entry": 0.0927,
-   "entry_ms": 1795680899999,
-   "entry_ts": "2026-11-26T08:27:39+00:00",
-   "feat": {
-    "r1h": -0.04825,
-    "r4h": -0.11966,
-    "r24": -0.07669,
-    "v4h": 0.68897,
-    "tbs4h": 0.48594,
-    "rp24": 0.02388,
-    "rng24": 0.36453,
-    "btc1": 0.00171,
-    "btc4": -0.00589,
-    "btc24": 0.02762
-   },
-   "ret": 0.0075,
-   "how": "TARGET",
-   "hours": 0.0,
-   "exit_ts": "2026-11-26T08:44:53+00:00"
-  },
   {
    "symbol": "LISTAUSDT",
    "tactic": "dip_mid|t1.5|s1.5|h8",
@@ -548351,8 +548301,35 @@
    "how": "STOP",
    "hours": 0.0,
    "exit_ts": "2026-12-06T05:48:17+00:00"
+  },
+  {
+   "symbol": "NIGHTUSDT",
+   "tactic": "range_bottom|t1|s1|h6",
+   "shape": "range_bottom",
+   "target": 0.01,
+   "stop": 0.01,
+   "max_h": 6,
+   "entry": 0.04277,
+   "entry_ms": 1796530499999,
+   "entry_ts": "2026-12-06T04:16:26+00:00",
+   "feat": {
+    "r1h": -0.00373,
+    "r4h": -0.00835,
+    "r24": -0.05355,
+    "v4h": 0.62461,
+    "tbs4h": 0.40589,
+    "rp24": 0.12268,
+    "rng24": 0.12776,
+    "btc1": -0.00455,
+    "btc4": 0.02219,
+    "btc24": -0.01403
+   },
+   "ret": 0.0075,
+   "how": "TARGET",
+   "hours": 1.5,
+   "exit_ts": "2026-12-06T06:05:59+00:00"
   }
  ],
- "runs": 7373,
- "updated": "2026-12-06T05:48:17+00:00"
+ "runs": 7374,
+ "updated": "2026-12-06T06:05:59+00:00"
 }
