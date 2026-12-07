@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-07T12:13:36+00:00 · runs 7380 · equity **$493.68** (-50.63%) · cash $0.00 · open 10/10 · round trips 2415
+updated 2026-12-07T12:31:44+00:00 · runs 7381 · equity **$492.93** (-50.71%) · cash $0.00 · open 10/10 · round trips 2415
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 650.25 | -1.44% |
-| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.0985 | +0.51% |
-| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004283 | +0.97% |
-| 2026-12-07T12:11 | SPCXBUSDT | surge | 136.25 | 134.05 | -1.61% |
-| 2026-12-07T12:11 | SOMIUSDT | surge | 0.1405 | 0.1401 | -0.28% |
-| 2026-12-07T12:11 | INITUSDT | surge | 0.1129 | 0.11246 | -0.39% |
-| 2026-12-07T12:11 | CHIPUSDT | surge | 0.02034 | 0.02023 | -0.54% |
-| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1217 | -1.14% |
-| 2026-12-07T12:11 | METUSDT | surge | 0.1684 | 0.165 | -2.02% |
+| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 648.94 | -1.64% |
+| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.0983 | +0.31% |
+| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004254 | +0.28% |
+| 2026-12-07T12:11 | SPCXBUSDT | surge | 136.25 | 134.16 | -1.53% |
+| 2026-12-07T12:11 | SOMIUSDT | surge | 0.1405 | 0.1394 | -0.78% |
+| 2026-12-07T12:11 | INITUSDT | surge | 0.1129 | 0.1121 | -0.71% |
+| 2026-12-07T12:11 | CHIPUSDT | surge | 0.02034 | 0.02022 | -0.59% |
+| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1222 | -0.73% |
+| 2026-12-07T12:11 | METUSDT | surge | 0.1684 | 0.1647 | -2.20% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
