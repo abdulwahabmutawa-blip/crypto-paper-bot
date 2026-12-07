@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-07T13:23:21+00:00 · runs 7384 · equity **$487.62** (-51.24%) · cash $0.00 · open 10/10 · round trips 2418
+updated 2026-12-07T13:40:36+00:00 · runs 7385 · equity **$488.46** (-51.15%) · cash $0.00 · open 10/10 · round trips 2418
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 648.29 | -1.74% |
-| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.0966 | -1.43% |
-| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004208 | -0.80% |
-| 2026-12-07T12:11 | INITUSDT | surge | 0.1129 | 0.11115 | -1.55% |
-| 2026-12-07T12:11 | CHIPUSDT | surge | 0.02034 | 0.02004 | -1.47% |
-| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1225 | -0.49% |
-| 2026-12-07T12:47 | NVDABUSDT | bottom | 131.02 | 131.14 | +0.09% |
-| 2026-12-07T12:47 | HYPEUSDT | bottom | 60.52 | 59.14 | -2.28% |
-| 2026-12-07T13:21 | INJUSDT | bottom | 5.168 | 5.172 | +0.08% |
+| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 647.19 | -1.91% |
+| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.0971 | -0.92% |
+| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004214 | -0.66% |
+| 2026-12-07T12:11 | INITUSDT | surge | 0.1129 | 0.11083 | -1.83% |
+| 2026-12-07T12:11 | CHIPUSDT | surge | 0.02034 | 0.02026 | -0.39% |
+| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1234 | +0.24% |
+| 2026-12-07T12:47 | NVDABUSDT | bottom | 131.02 | 131.34 | +0.24% |
+| 2026-12-07T12:47 | HYPEUSDT | bottom | 60.52 | 58.84 | -2.78% |
+| 2026-12-07T13:21 | INJUSDT | bottom | 5.168 | 5.181 | +0.25% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
