@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-07T05:51:23+00:00 · runs 7369 · equity **$497.75** (-50.23%) · cash $0.00 · open 10/10 · round trips 2408
+updated 2026-12-07T06:08:29+00:00 · runs 7370 · equity **$497.17** (-50.28%) · cash $0.00 · open 10/10 · round trips 2408
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-06T13:17 | RENDERUSDT | surge | 1.07 | 1.075 | +0.47% |
-| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 650.05 | -1.47% |
-| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.0986 | +0.61% |
-| 2026-12-07T00:17 | WUSDT | surge | 0.00801 | 0.00799 | -0.25% |
-| 2026-12-07T01:26 | SPCXBUSDT | bottom | 131.14 | 131.25 | +0.08% |
-| 2026-12-07T02:18 | ONEUSDT | surge | 0.000893 | 0.000884 | -1.01% |
-| 2026-12-07T02:18 | ZKUSDT | bottom | 0.00597 | 0.00598 | +0.17% |
-| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004213 | -0.68% |
-| 2026-12-07T05:49 | SOXSBUSDT | surge | 49.99 | 50.11 | +0.24% |
+| 2026-12-06T13:17 | RENDERUSDT | surge | 1.07 | 1.082 | +1.12% |
+| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 649.96 | -1.49% |
+| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.0984 | +0.41% |
+| 2026-12-07T00:17 | WUSDT | surge | 0.00801 | 0.00797 | -0.50% |
+| 2026-12-07T01:26 | SPCXBUSDT | bottom | 131.14 | 131.17 | +0.02% |
+| 2026-12-07T02:18 | ONEUSDT | surge | 0.000893 | 0.00088 | -1.46% |
+| 2026-12-07T02:18 | ZKUSDT | bottom | 0.00597 | 0.00596 | -0.17% |
+| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004189 | -1.25% |
+| 2026-12-07T05:49 | SOXSBUSDT | surge | 49.99 | 50.09 | +0.20% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
