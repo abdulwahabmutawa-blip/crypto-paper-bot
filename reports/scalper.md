@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-07T12:48:53+00:00 · runs 7382 · equity **$489.96** (-51.00%) · cash $0.00 · open 10/10 · round trips 2417
+updated 2026-12-07T13:06:08+00:00 · runs 7383 · equity **$488.38** (-51.16%) · cash $0.00 · open 10/10 · round trips 2417
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 648.34 | -1.73% |
-| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.098 | +0.00% |
-| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004227 | -0.35% |
-| 2026-12-07T12:11 | SOMIUSDT | surge | 0.1405 | 0.1374 | -2.21% |
-| 2026-12-07T12:11 | INITUSDT | surge | 0.1129 | 0.11227 | -0.56% |
-| 2026-12-07T12:11 | CHIPUSDT | surge | 0.02034 | 0.02007 | -1.33% |
-| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1217 | -1.14% |
-| 2026-12-07T12:47 | NVDABUSDT | bottom | 131.02 | 130.82 | -0.15% |
-| 2026-12-07T12:47 | HYPEUSDT | bottom | 60.52 | 60.41 | -0.18% |
+| 2026-12-06T14:46 | QQQBUSDT | surge | 659.76 | 648.72 | -1.67% |
+| 2026-12-06T21:25 | ALLOUSDT | surge | 0.098 | 0.0975 | -0.51% |
+| 2026-12-07T02:35 | BOMEUSDT | surge | 0.0004242 | 0.0004226 | -0.38% |
+| 2026-12-07T12:11 | SOMIUSDT | surge | 0.1405 | 0.1359 | -3.27% |
+| 2026-12-07T12:11 | INITUSDT | surge | 0.1129 | 0.11181 | -0.97% |
+| 2026-12-07T12:11 | CHIPUSDT | surge | 0.02034 | 0.02008 | -1.28% |
+| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1223 | -0.65% |
+| 2026-12-07T12:47 | NVDABUSDT | bottom | 131.02 | 130.79 | -0.18% |
+| 2026-12-07T12:47 | HYPEUSDT | bottom | 60.52 | 59.13 | -2.30% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
