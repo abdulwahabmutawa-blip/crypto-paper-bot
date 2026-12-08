@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-08T16:15:37+00:00 · runs 7429 · equity **$490.10** (-50.99%) · cash $89.50 · open 8/10 · round trips 2457
+updated 2026-12-08T16:33:18+00:00 · runs 7430 · equity **$489.92** (-51.01%) · cash $89.50 · open 8/10 · round trips 2457
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,11 +37,11 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-08T04:45 | KITEUSDT | surge | 0.0979 | 0.0971 | -0.82% |
-| 2026-12-08T05:19 | EWYBUSDT | surge | 147.46 | 144.78 | -1.82% |
-| 2026-12-08T06:11 | SKHYBUSDT | surge | 129.28 | 126.07 | -2.48% |
-| 2026-12-08T13:33 | OPGUSDT | surge | 0.1332 | 0.1329 | -0.23% |
-| 2026-12-08T13:33 | AAVEUSDT | surge | 92.86 | 90.94 | -2.07% |
-| 2026-12-08T13:52 | NILUSDT | surge | 0.03781 | 0.03707 | -1.96% |
-| 2026-12-08T15:02 | RAREUSDT | surge | 0.01068 | 0.01053 | -1.40% |
+| 2026-12-08T05:19 | EWYBUSDT | surge | 147.46 | 145.09 | -1.61% |
+| 2026-12-08T06:11 | SKHYBUSDT | surge | 129.28 | 126.39 | -2.24% |
+| 2026-12-08T13:33 | OPGUSDT | surge | 0.1332 | 0.1327 | -0.38% |
+| 2026-12-08T13:33 | AAVEUSDT | surge | 92.86 | 90.36 | -2.69% |
+| 2026-12-08T13:52 | NILUSDT | surge | 0.03781 | 0.03678 | -2.72% |
+| 2026-12-08T15:02 | RAREUSDT | surge | 0.01068 | 0.01061 | -0.66% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
