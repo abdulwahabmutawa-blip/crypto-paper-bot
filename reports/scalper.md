@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-08T03:54:45+00:00 · runs 7405 · equity **$491.35** (-50.87%) · cash $136.84 · open 7/10 · round trips 2442
+updated 2026-12-08T04:12:07+00:00 · runs 7406 · equity **$490.92** (-50.91%) · cash $45.61 · open 9/10 · round trips 2442
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,11 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1232 | +0.08% |
-| 2026-12-07T14:47 | HBARUSDT | bottom | 0.04944 | 0.04848 | -1.94% |
-| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 58.61 | +0.22% |
-| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02631 | +0.73% |
-| 2026-12-08T03:35 | WINUSDT | surge | 4.74e-05 | 4.702e-05 | -0.80% |
-| 2026-12-08T03:52 | SENTUSDT | surge | 0.02305 | 0.02283 | -0.95% |
+| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1224 | -0.57% |
+| 2026-12-07T14:47 | HBARUSDT | bottom | 0.04944 | 0.04849 | -1.92% |
+| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 58.51 | +0.05% |
+| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02623 | +0.42% |
+| 2026-12-08T03:35 | WINUSDT | surge | 4.74e-05 | 4.717e-05 | -0.49% |
+| 2026-12-08T03:52 | SENTUSDT | surge | 0.02305 | 0.02275 | -1.30% |
+| 2026-12-08T04:10 | PORTALUSDT | surge | 0.01174 | 0.01179 | +0.43% |
+| 2026-12-08T04:10 | APEUSDT | surge | 0.0412 | 0.0411 | -0.24% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
