@@ -1,0 +1,98 @@
+{
+ "annulment_alarm": 0.08,
+ "annulment_rate": 0.0042,
+ "annulment_target": 0.04,
+ "brier_baseline": 0.131229,
+ "brier_forecaster": 0.131229,
+ "cluster_rho": 0.1042,
+ "comparators": {
+  "age_v1": {
+   "brier": 0.125911,
+   "n": 29000,
+   "n_eff": 763.2,
+   "paired_d_90ci": [
+    -0.00075883,
+    0.00100338
+   ],
+   "paired_mean_d_vs_baseline": 0.00012227,
+   "verdict": "indistinguishable from baseline"
+  },
+  "liq_band_v1": {
+   "brier": 0.125485,
+   "n": 28702,
+   "n_eff": 745.9,
+   "paired_d_90ci": [
+    -0.00059089,
+    0.00053457
+   ],
+   "paired_mean_d_vs_baseline": -2.816e-05,
+   "verdict": "indistinguishable from baseline"
+  },
+  "liqtier_v1": {
+   "brier": 0.126126,
+   "n": 29000,
+   "n_eff": 763.2,
+   "paired_d_90ci": [
+    -0.00054446,
+    0.0003604
+   ],
+   "paired_mean_d_vs_baseline": -9.203e-05,
+   "verdict": "indistinguishable from baseline"
+  },
+  "momo_v1": {
+   "brier": 0.12627,
+   "n": 29000,
+   "n_eff": 763.2,
+   "paired_d_90ci": [
+    -0.00091132,
+    0.00043954
+   ],
+   "paired_mean_d_vs_baseline": -0.00023589,
+   "verdict": "indistinguishable from baseline"
+  },
+  "momo_v2": {
+   "brier": 0.125625,
+   "n": 28702,
+   "n_eff": 745.9,
+   "paired_d_90ci": [
+    -0.00187424,
+    0.00153833
+   ],
+   "paired_mean_d_vs_baseline": -0.00016796,
+   "verdict": "indistinguishable from baseline"
+  },
+  "ownrate_v1": {
+   "brier": 0.132749,
+   "n": 29000,
+   "n_eff": 763.2,
+   "paired_d_90ci": [
+    -0.01045176,
+    -0.00297929
+   ],
+   "paired_mean_d_vs_baseline": -0.00671553,
+   "verdict": "worse than baseline"
+  }
+ },
+ "forecaster_id": "baserate_v1",
+ "generated_utc": "2026-12-08T11:09:44+00:00",
+ "generation_id": "gen-000-baserate",
+ "mean_group_size": 359.17,
+ "n_annulled": 126,
+ "n_eff": 787.6,
+ "n_eff_required_for_claim": 100,
+ "n_predictions_written": 40720,
+ "n_required_for_target": null,
+ "n_required_note": "nominal paired n; multiply by (1+(m-1)*rho) for the clustered reality",
+ "n_resolution_records": 30300,
+ "n_scored": 30174,
+ "observed_event_rate": 0.15291,
+ "paired_d_90ci": [
+  0.0,
+  0.0
+ ],
+ "paired_mean_d": 0.0,
+ "paired_sd_d": 0.0,
+ "status": "scored",
+ "target_delta_bss_0.02": 0.00262458,
+ "verdict": "indistinguishable from baseline"
+}
