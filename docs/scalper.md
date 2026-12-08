@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-08T05:38:58+00:00 · runs 7411 · equity **$491.86** (-50.81%) · cash $0.00 · open 10/10 · round trips 2445
+updated 2026-12-08T05:56:17+00:00 · runs 7412 · equity **$494.82** (-50.52%) · cash $0.00 · open 10/10 · round trips 2445
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1224 | -0.57% |
-| 2026-12-07T14:47 | HBARUSDT | bottom | 0.04944 | 0.04893 | -1.03% |
-| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 59.42 | +1.61% |
-| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02609 | -0.11% |
-| 2026-12-08T03:52 | SENTUSDT | surge | 0.02305 | 0.02296 | -0.39% |
-| 2026-12-08T04:45 | INITUSDT | surge | 0.12525 | 0.12423 | -0.81% |
-| 2026-12-08T04:45 | KITEUSDT | surge | 0.0979 | 0.0967 | -1.23% |
-| 2026-12-08T05:19 | EWYBUSDT | surge | 147.46 | 147.31 | -0.10% |
-| 2026-12-08T05:37 | KAITOUSDT | surge | 0.1283 | 0.1269 | -1.09% |
+| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1229 | -0.16% |
+| 2026-12-07T14:47 | HBARUSDT | bottom | 0.04944 | 0.04916 | -0.57% |
+| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 59.69 | +2.07% |
+| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02637 | +0.96% |
+| 2026-12-08T03:52 | SENTUSDT | surge | 0.02305 | 0.02311 | +0.26% |
+| 2026-12-08T04:45 | INITUSDT | surge | 0.12525 | 0.12764 | +1.91% |
+| 2026-12-08T04:45 | KITEUSDT | surge | 0.0979 | 0.0971 | -0.82% |
+| 2026-12-08T05:19 | EWYBUSDT | surge | 147.46 | 147.58 | +0.08% |
+| 2026-12-08T05:37 | KAITOUSDT | surge | 0.1283 | 0.1271 | -0.94% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
