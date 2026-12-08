@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-08T03:37:21+00:00 · runs 7404 · equity **$491.43** (-50.86%) · cash $136.48 · open 7/10 · round trips 2441
+updated 2026-12-08T03:54:45+00:00 · runs 7405 · equity **$491.35** (-50.87%) · cash $136.84 · open 7/10 · round trips 2442
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-508.71 · worst day $-50.94 · trades/day 26.0
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-507.48 · worst day $-50.94 · trades/day 26.0
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2088 | 49% | -0.28% | 46% | 47% | 7% |
+| surge | 2089 | 49% | -0.28% | 46% | 47% | 7% |
 | bottom | 353 | 46% | -0.33% | 41% | 42% | 17% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-08T03:52 | INITUSDT | surge | TARGET | 1.2 | +2.75% | $+1.23 |
 | 2026-12-08T03:35 | WINUSDT | surge | TARGET | 0.8 | +2.75% | $+1.23 |
 | 2026-12-08T03:18 | HEIUSDT | surge | STOP | 11.0 | -3.25% | $-1.52 |
 | 2026-12-08T03:00 | EDENUSDT | surge | TARGET | 0.0 | +2.75% | $+1.23 |
@@ -30,17 +31,16 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-07T16:31 | SOPHUSDT | surge | STOP | 0.5 | -3.25% | $-1.48 |
 | 2026-12-07T16:14 | LINEAUSDT | surge | TARGET | 0.2 | +2.75% | $+1.25 |
 | 2026-12-07T15:56 | COINBUSDT | surge | TARGET | 0.5 | +2.75% | $+1.25 |
-| 2026-12-07T15:56 | QNTUSDT | bottom | TARGET | 0.8 | +2.75% | $+1.19 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1228 | -0.24% |
+| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1232 | +0.08% |
 | 2026-12-07T14:47 | HBARUSDT | bottom | 0.04944 | 0.04848 | -1.94% |
-| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 58.43 | -0.09% |
-| 2026-12-08T02:25 | INITUSDT | surge | 0.11983 | 0.12296 | +2.61% |
-| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02624 | +0.46% |
-| 2026-12-08T03:35 | WINUSDT | surge | 4.74e-05 | 4.714e-05 | -0.55% |
+| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 58.61 | +0.22% |
+| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02631 | +0.73% |
+| 2026-12-08T03:35 | WINUSDT | surge | 4.74e-05 | 4.702e-05 | -0.80% |
+| 2026-12-08T03:52 | SENTUSDT | surge | 0.02305 | 0.02283 | -0.95% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
