@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-08T06:48:16+00:00 · runs 7415 · equity **$494.09** (-50.59%) · cash $0.00 · open 10/10 · round trips 2446
+updated 2026-12-08T07:05:37+00:00 · runs 7416 · equity **$494.19** (-50.58%) · cash $0.00 · open 10/10 · round trips 2446
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.1228 | -0.24% |
-| 2026-12-07T14:47 | HBARUSDT | bottom | 0.04944 | 0.04898 | -0.93% |
-| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 59.27 | +1.35% |
-| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02589 | -0.88% |
-| 2026-12-08T03:52 | SENTUSDT | surge | 0.02305 | 0.02326 | +0.91% |
-| 2026-12-08T04:45 | KITEUSDT | surge | 0.0979 | 0.0969 | -1.02% |
-| 2026-12-08T05:19 | EWYBUSDT | surge | 147.46 | 147.76 | +0.20% |
-| 2026-12-08T05:37 | KAITOUSDT | surge | 0.1283 | 0.1264 | -1.48% |
-| 2026-12-08T06:11 | SKHYBUSDT | surge | 129.28 | 129.86 | +0.45% |
+| 2026-12-07T12:11 | XLMUSDT | surge | 0.1231 | 0.123 | -0.08% |
+| 2026-12-07T14:47 | HBARUSDT | bottom | 0.04944 | 0.04896 | -0.97% |
+| 2026-12-07T17:22 | HYPEUSDT | bottom | 58.48 | 59.47 | +1.69% |
+| 2026-12-08T02:25 | MUBARAKUSDT | bottom | 0.02612 | 0.02565 | -1.80% |
+| 2026-12-08T03:52 | SENTUSDT | surge | 0.02305 | 0.02346 | +1.78% |
+| 2026-12-08T04:45 | KITEUSDT | surge | 0.0979 | 0.0966 | -1.33% |
+| 2026-12-08T05:19 | EWYBUSDT | surge | 147.46 | 147.87 | +0.28% |
+| 2026-12-08T05:37 | KAITOUSDT | surge | 0.1283 | 0.1263 | -1.56% |
+| 2026-12-08T06:11 | SKHYBUSDT | surge | 129.28 | 130 | +0.56% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
