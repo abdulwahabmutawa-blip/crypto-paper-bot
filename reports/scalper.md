@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-09T15:22:28+00:00 · runs 7473 · equity **$494.07** (-50.59%) · cash $0.00 · open 10/10 · round trips 2477
+updated 2026-12-09T15:40:06+00:00 · runs 7474 · equity **$495.17** (-50.48%) · cash $0.00 · open 10/10 · round trips 2477
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-08T16:48 | TAOUSDT | bottom | 151.1 | 154.3 | +2.12% |
-| 2026-12-08T18:35 | AMZNBUSDT | surge | 260.51 | 259.32 | -0.46% |
-| 2026-12-09T12:24 | WLFIUSDT | surge | 0.0075 | 0.0075 | +0.00% |
+| 2026-12-08T18:35 | AMZNBUSDT | surge | 260.51 | 258.95 | -0.60% |
+| 2026-12-09T12:24 | WLFIUSDT | surge | 0.0075 | 0.0076 | +1.33% |
 | 2026-12-09T12:59 | BNCBUSDT | surge | 2.71 | 2.75 | +1.48% |
-| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 463.59 | +1.71% |
+| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 465.95 | +2.23% |
 | 2026-12-09T13:34 | BTTCUSDT | surge | 3.4e-07 | 3.4e-07 | +0.00% |
-| 2026-12-09T14:45 | IOTAUSDT | surge | 0.0275 | 0.027 | -1.82% |
-| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 149.69 | -0.17% |
-| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.0375 | -0.61% |
+| 2026-12-09T14:45 | IOTAUSDT | surge | 0.0275 | 0.0272 | -1.09% |
+| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 149.6 | -0.23% |
+| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03753 | -0.53% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
