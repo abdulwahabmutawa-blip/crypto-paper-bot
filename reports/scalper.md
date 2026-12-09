@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-09T15:57:48+00:00 · runs 7475 · equity **$494.04** (-50.60%) · cash $0.00 · open 10/10 · round trips 2477
+updated 2026-12-09T16:15:34+00:00 · runs 7476 · equity **$494.52** (-50.55%) · cash $0.00 · open 10/10 · round trips 2477
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-08T16:48 | TAOUSDT | bottom | 151.1 | 153.5 | +1.59% |
-| 2026-12-08T18:35 | AMZNBUSDT | surge | 260.51 | 259.34 | -0.45% |
-| 2026-12-09T12:24 | WLFIUSDT | surge | 0.0075 | 0.0076 | +1.33% |
-| 2026-12-09T12:59 | BNCBUSDT | surge | 2.71 | 2.73 | +0.74% |
-| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 464.09 | +1.82% |
+| 2026-12-08T18:35 | AMZNBUSDT | surge | 260.51 | 259.76 | -0.29% |
+| 2026-12-09T12:24 | WLFIUSDT | surge | 0.0075 | 0.0077 | +2.67% |
+| 2026-12-09T12:59 | BNCBUSDT | surge | 2.71 | 2.72 | +0.37% |
+| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 464.86 | +1.99% |
 | 2026-12-09T13:34 | BTTCUSDT | surge | 3.4e-07 | 3.4e-07 | +0.00% |
-| 2026-12-09T14:45 | IOTAUSDT | surge | 0.0275 | 0.027 | -1.82% |
-| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 149.89 | -0.04% |
-| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03739 | -0.90% |
+| 2026-12-09T14:45 | IOTAUSDT | surge | 0.0275 | 0.0272 | -1.09% |
+| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 149.54 | -0.27% |
+| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03715 | -1.54% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
