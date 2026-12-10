@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-10T05:53:47+00:00 · runs 7491 · equity **$489.56** (-51.04%) · cash $0.00 · open 10/10 · round trips 2486
+updated 2026-12-10T06:11:30+00:00 · runs 7492 · equity **$489.30** (-51.07%) · cash $0.00 · open 10/10 · round trips 2486
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 448.56 | -1.59% |
-| 2026-12-09T13:34 | BTTCUSDT | surge | 3.4e-07 | 3.5e-07 | +2.94% |
-| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 148.43 | -1.01% |
-| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03742 | -0.82% |
-| 2026-12-09T16:31 | SPCXBUSDT | surge | 138.33 | 137.43 | -0.65% |
-| 2026-12-10T02:53 | KITEUSDT | surge | 0.1132 | 0.1133 | +0.09% |
+| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 449.54 | -1.37% |
+| 2026-12-09T13:34 | BTTCUSDT | surge | 3.4e-07 | 3.4e-07 | +0.00% |
+| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 148.47 | -0.99% |
+| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03724 | -1.30% |
+| 2026-12-09T16:31 | SPCXBUSDT | surge | 138.33 | 137.29 | -0.75% |
+| 2026-12-10T02:53 | KITEUSDT | surge | 0.1132 | 0.1142 | +0.88% |
 | 2026-12-10T02:53 | RWUSDUSDT | bottom | 0.9999 | 1 | +0.01% |
-| 2026-12-10T03:47 | EULUSDT | surge | 0.743 | 0.748 | +0.67% |
-| 2026-12-10T05:51 | CKBUSDT | surge | 0.001436 | 0.001421 | -1.04% |
+| 2026-12-10T03:47 | EULUSDT | surge | 0.743 | 0.751 | +1.08% |
+| 2026-12-10T05:51 | CKBUSDT | surge | 0.001436 | 0.001444 | +0.56% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
