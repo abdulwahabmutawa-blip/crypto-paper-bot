@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-10T06:47:04+00:00 · runs 7494 · equity **$491.17** (-50.88%) · cash $46.16 · open 9/10 · round trips 2487
+updated 2026-12-10T07:04:47+00:00 · runs 7495 · equity **$491.61** (-50.84%) · cash $0.00 · open 10/10 · round trips 2487
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 451 | -1.05% |
+| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 452.1 | -0.81% |
 | 2026-12-09T13:34 | BTTCUSDT | surge | 3.4e-07 | 3.5e-07 | +2.94% |
-| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 148.47 | -0.99% |
-| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03705 | -1.80% |
-| 2026-12-09T16:31 | SPCXBUSDT | surge | 138.33 | 137.75 | -0.42% |
-| 2026-12-10T02:53 | KITEUSDT | surge | 0.1132 | 0.1139 | +0.62% |
+| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 148.8 | -0.77% |
+| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03691 | -2.17% |
+| 2026-12-09T16:31 | SPCXBUSDT | surge | 138.33 | 138.4 | +0.05% |
+| 2026-12-10T02:53 | KITEUSDT | surge | 0.1132 | 0.1146 | +1.24% |
 | 2026-12-10T02:53 | RWUSDUSDT | bottom | 0.9999 | 1.0001 | +0.02% |
 | 2026-12-10T03:47 | EULUSDT | surge | 0.743 | 0.744 | +0.13% |
+| 2026-12-10T07:02 | CHIPUSDT | surge | 0.02182 | 0.02178 | -0.18% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
