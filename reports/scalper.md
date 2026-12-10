@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-10T08:15:39+00:00 · runs 7499 · equity **$489.68** (-51.03%) · cash $0.00 · open 10/10 · round trips 2487
+updated 2026-12-10T08:33:19+00:00 · runs 7500 · equity **$489.87** (-51.01%) · cash $0.00 · open 10/10 · round trips 2487
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 447.27 | -1.87% |
+| 2026-12-09T12:59 | BNBUSDT | surge | 455.79 | 447.56 | -1.81% |
 | 2026-12-09T13:34 | BTTCUSDT | surge | 3.4e-07 | 3.5e-07 | +2.94% |
-| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 148.08 | -1.25% |
-| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03689 | -2.23% |
-| 2026-12-09T16:31 | SPCXBUSDT | surge | 138.33 | 138.28 | -0.04% |
-| 2026-12-10T02:53 | KITEUSDT | surge | 0.1132 | 0.1135 | +0.27% |
-| 2026-12-10T02:53 | RWUSDUSDT | bottom | 0.9999 | 1 | +0.01% |
-| 2026-12-10T03:47 | EULUSDT | surge | 0.743 | 0.746 | +0.40% |
-| 2026-12-10T07:02 | CHIPUSDT | surge | 0.02182 | 0.02138 | -2.02% |
+| 2026-12-09T15:20 | EWYBUSDT | surge | 149.95 | 147.79 | -1.44% |
+| 2026-12-09T15:20 | DODOUSDT | surge | 0.03773 | 0.03704 | -1.83% |
+| 2026-12-09T16:31 | SPCXBUSDT | surge | 138.33 | 137.9 | -0.31% |
+| 2026-12-10T02:53 | KITEUSDT | surge | 0.1132 | 0.1137 | +0.44% |
+| 2026-12-10T02:53 | RWUSDUSDT | bottom | 0.9999 | 1.0001 | +0.02% |
+| 2026-12-10T03:47 | EULUSDT | surge | 0.743 | 0.741 | -0.27% |
+| 2026-12-10T07:02 | CHIPUSDT | surge | 0.02182 | 0.02157 | -1.15% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
