@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-11T13:15:57+00:00 · runs 7538 · equity **$494.23** (-50.58%) · cash $183.78 · open 6/10 · round trips 2500
+updated 2026-12-11T13:32:20+00:00 · runs 7539 · equity **$494.38** (-50.56%) · cash $183.78 · open 6/10 · round trips 2500
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-11T09:57 | ONGUSDT | surge | 0.05327 | 0.05356 | +0.54% |
-| 2026-12-11T09:57 | JSTUSDT | surge | 0.14573 | 0.14664 | +0.62% |
-| 2026-12-11T09:57 | LUNCUSDT | surge | 3.902e-05 | 3.881e-05 | -0.54% |
-| 2026-12-11T09:57 | CKBUSDT | bottom | 0.001292 | 0.001287 | -0.39% |
-| 2026-12-11T09:57 | SAPIENUSDT | bottom | 0.0327 | 0.03316 | +1.41% |
+| 2026-12-11T09:57 | ONGUSDT | surge | 0.05327 | 0.05327 | +0.00% |
+| 2026-12-11T09:57 | JSTUSDT | surge | 0.14573 | 0.14717 | +0.99% |
+| 2026-12-11T09:57 | LUNCUSDT | surge | 3.902e-05 | 3.893e-05 | -0.23% |
+| 2026-12-11T09:57 | CKBUSDT | bottom | 0.001292 | 0.001296 | +0.31% |
+| 2026-12-11T09:57 | SAPIENUSDT | bottom | 0.0327 | 0.033 | +0.92% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
