@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-12T21:04:56+00:00 · runs 7579 · equity **$488.45** (-51.15%) · cash $222.74 · open 5/10 · round trips 2526
+updated 2026-12-12T21:21:49+00:00 · runs 7580 · equity **$486.79** (-51.32%) · cash $178.19 · open 6/10 · round trips 2526
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,9 +36,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.0854 | +0.59% |
-| 2026-12-12T20:12 | SENTUSDT | surge | 0.02694 | 0.02673 | -0.78% |
-| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01234 | -0.24% |
-| 2026-12-12T21:03 | BABYUSDT | bottom | 0.00522 | 0.00522 | +0.00% |
+| 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.085 | +0.12% |
+| 2026-12-12T20:12 | SENTUSDT | surge | 0.02694 | 0.02665 | -1.08% |
+| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01232 | -0.40% |
+| 2026-12-12T21:03 | BABYUSDT | bottom | 0.00522 | 0.00524 | +0.38% |
+| 2026-12-12T21:20 | VANAUSDT | surge | 0.661 | 0.64 | -3.18% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
