@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-12T03:32:12+00:00 · runs 7547 · equity **$498.31** (-50.17%) · cash $137.90 · open 7/10 · round trips 2505
+updated 2026-12-12T03:48:31+00:00 · runs 7548 · equity **$498.86** (-50.11%) · cash $137.90 · open 7/10 · round trips 2505
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,11 +36,11 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-11T09:57 | LUNCUSDT | surge | 3.902e-05 | 3.876e-05 | -0.67% |
-| 2026-12-12T02:40 | AVAXUSDT | surge | 5.728 | 5.772 | +0.77% |
-| 2026-12-12T02:40 | XPLUSDT | surge | 0.02549 | 0.02591 | +1.65% |
+| 2026-12-11T09:57 | LUNCUSDT | surge | 3.902e-05 | 3.886e-05 | -0.41% |
+| 2026-12-12T02:40 | AVAXUSDT | surge | 5.728 | 5.782 | +0.94% |
+| 2026-12-12T02:40 | XPLUSDT | surge | 0.02549 | 0.02597 | +1.88% |
 | 2026-12-12T02:40 | BREVUSDT | bottom | 0.0505 | 0.051 | +0.99% |
-| 2026-12-12T02:40 | BLURUSDT | bottom | 0.00345 | 0.00345 | +0.00% |
-| 2026-12-12T03:14 | AAVEUSDT | bottom | 87.39 | 87.54 | +0.17% |
+| 2026-12-12T02:40 | BLURUSDT | bottom | 0.00345 | 0.00346 | +0.29% |
+| 2026-12-12T03:14 | AAVEUSDT | bottom | 87.39 | 87.75 | +0.41% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
