@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-12T19:07:07+00:00 · runs 7572 · equity **$490.00** (-51.00%) · cash $178.70 · open 6/10 · round trips 2520
+updated 2026-12-12T19:23:57+00:00 · runs 7573 · equity **$489.73** (-51.03%) · cash $178.70 · open 6/10 · round trips 2520
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-12T03:14 | AAVEUSDT | bottom | 87.39 | 88.79 | +1.60% |
+| 2026-12-12T03:14 | AAVEUSDT | bottom | 87.39 | 89.38 | +2.28% |
 | 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.0849 | +0.00% |
-| 2026-12-12T17:23 | ALGOUSDT | bottom | 0.0966 | 0.0953 | -1.35% |
-| 2026-12-12T17:40 | WINUSDT | surge | 6.328e-05 | 6.423e-05 | +1.50% |
-| 2026-12-12T19:05 | ALLOUSDT | surge | 0.142 | 0.1416 | -0.28% |
+| 2026-12-12T17:23 | ALGOUSDT | bottom | 0.0966 | 0.0954 | -1.24% |
+| 2026-12-12T17:40 | WINUSDT | surge | 6.328e-05 | 6.463e-05 | +2.13% |
+| 2026-12-12T19:05 | ALLOUSDT | surge | 0.142 | 0.1387 | -2.32% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
