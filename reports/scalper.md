@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-12T20:48:06+00:00 · runs 7578 · equity **$488.68** (-51.13%) · cash $223.98 · open 5/10 · round trips 2525
+updated 2026-12-12T21:04:56+00:00 · runs 7579 · equity **$488.45** (-51.15%) · cash $222.74 · open 5/10 · round trips 2526
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-509.89 · worst day $-50.94 · trades/day 25.8
+- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-511.34 · worst day $-50.94 · trades/day 25.8
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
 | surge | 2155 | 49% | -0.28% | 46% | 47% | 7% |
-| bottom | 370 | 46% | -0.30% | 41% | 42% | 17% |
+| bottom | 371 | 46% | -0.31% | 41% | 42% | 17% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-12T21:03 | ALGOUSDT | bottom | STOP | 3.5 | -3.25% | $-1.45 |
 | 2026-12-12T20:46 | INITUSDT | surge | STOP | 0.5 | -3.25% | $-1.48 |
 | 2026-12-12T20:29 | ALLOUSDT | surge | STOP | 1.0 | -3.25% | $-1.45 |
 | 2026-12-12T20:12 | QNTUSDT | surge | TARGET | 0.2 | +2.75% | $+1.23 |
@@ -30,15 +31,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-12T17:23 | ENAUSDT | surge | STOP | 4.8 | -3.25% | $-1.50 |
 | 2026-12-12T17:23 | LUNCUSDT | surge | TIME | 24.0 | -0.99% | $-0.44 |
 | 2026-12-12T08:23 | ARBUSDT | surge | STOP | 2.8 | -3.25% | $-1.51 |
-| 2026-12-12T08:07 | BREVUSDT | bottom | TARGET | 5.2 | +2.75% | $+1.25 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.0853 | +0.47% |
-| 2026-12-12T17:23 | ALGOUSDT | bottom | 0.0966 | 0.0938 | -2.90% |
-| 2026-12-12T20:12 | SENTUSDT | surge | 0.02694 | 0.02678 | -0.59% |
-| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01235 | -0.16% |
+| 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.0854 | +0.59% |
+| 2026-12-12T20:12 | SENTUSDT | surge | 0.02694 | 0.02673 | -0.78% |
+| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01234 | -0.24% |
+| 2026-12-12T21:03 | BABYUSDT | bottom | 0.00522 | 0.00522 | +0.00% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
