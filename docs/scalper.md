@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-12T17:25:00+00:00 · runs 7566 · equity **$491.38** (-50.86%) · cash $223.81 · open 5/10 · round trips 2518
+updated 2026-12-12T17:42:35+00:00 · runs 7567 · equity **$491.76** (-50.82%) · cash $224.84 · open 5/10 · round trips 2519
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-510.45 · worst day $-50.94 · trades/day 25.7
+- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-509.22 · worst day $-50.94 · trades/day 25.7
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2149 | 49% | -0.28% | 46% | 47% | 7% |
+| surge | 2150 | 49% | -0.28% | 46% | 47% | 7% |
 | bottom | 369 | 46% | -0.31% | 41% | 42% | 17% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-12T17:40 | GIGGLEUSDT | surge | TARGET | 0.0 | +2.75% | $+1.23 |
 | 2026-12-12T17:23 | STRKUSDT | bottom | STOP | 2.2 | -3.25% | $-1.52 |
 | 2026-12-12T17:23 | SKYUSDT | surge | STOP | 3.5 | -3.25% | $-1.50 |
 | 2026-12-12T17:23 | SPKUSDT | surge | STOP | 2.2 | -3.25% | $-1.50 |
@@ -30,15 +31,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-12T05:08 | AVAXUSDT | surge | TARGET | 2.2 | +2.75% | $+1.25 |
 | 2026-12-12T04:03 | XPLUSDT | surge | TARGET | 1.2 | +2.75% | $+1.25 |
 | 2026-12-12T03:14 | JSTUSDT | surge | TARGET | 17.2 | +2.75% | $+1.23 |
-| 2026-12-12T02:57 | PORTALUSDT | bottom | TARGET | 0.0 | +2.75% | $+1.25 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-12T03:14 | AAVEUSDT | bottom | 87.39 | 88.78 | +1.59% |
-| 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.0857 | +0.94% |
-| 2026-12-12T17:23 | GIGGLEUSDT | surge | 20.46 | 20.86 | +1.96% |
-| 2026-12-12T17:23 | ALGOUSDT | bottom | 0.0966 | 0.0962 | -0.41% |
+| 2026-12-12T03:14 | AAVEUSDT | bottom | 87.39 | 88.62 | +1.41% |
+| 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.086 | +1.30% |
+| 2026-12-12T17:23 | ALGOUSDT | bottom | 0.0966 | 0.0961 | -0.52% |
+| 2026-12-12T17:40 | WINUSDT | surge | 6.328e-05 | 6.327e-05 | -0.02% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
