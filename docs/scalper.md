@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-13T07:18:09+00:00 · runs 7588 · equity **$482.80** (-51.72%) · cash $0.00 · open 10/10 · round trips 2531
+updated 2026-12-13T07:34:50+00:00 · runs 7589 · equity **$482.78** (-51.72%) · cash $0.00 · open 10/10 · round trips 2532
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-515.94 · worst day $-50.94 · trades/day 25.6
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-515.79 · worst day $-50.94 · trades/day 25.6
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
 | surge | 2159 | 49% | -0.28% | 46% | 47% | 7% |
-| bottom | 372 | 46% | -0.31% | 41% | 42% | 17% |
+| bottom | 373 | 46% | -0.31% | 41% | 42% | 17% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-13T07:33 | FETUSDT | bottom | TIME | 24.0 | +0.34% | $+0.15 |
 | 2026-12-13T06:59 | SKYUSDT | surge | TARGET | 6.5 | +2.75% | $+1.22 |
 | 2026-12-13T06:59 | ZROUSDT | surge | STOP | 1.5 | -3.25% | $-1.44 |
 | 2026-12-13T06:59 | BABYUSDT | bottom | STOP | 5.0 | -3.25% | $-1.45 |
@@ -30,20 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-12T19:05 | GIGGLEUSDT | surge | STOP | 0.2 | -3.25% | $-1.46 |
 | 2026-12-12T17:40 | GIGGLEUSDT | surge | TARGET | 0.0 | +2.75% | $+1.23 |
 | 2026-12-12T17:23 | STRKUSDT | bottom | STOP | 2.2 | -3.25% | $-1.52 |
-| 2026-12-12T17:23 | SKYUSDT | surge | STOP | 3.5 | -3.25% | $-1.50 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-12T07:18 | FETUSDT | bottom | 0.0849 | 0.0852 | +0.35% |
-| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01236 | -0.08% |
-| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 4.019 | -0.10% |
-| 2026-12-13T06:59 | ETHFIUSDT | surge | 0.3715 | 0.3662 | -1.43% |
-| 2026-12-13T06:59 | HYPEUSDT | surge | 61.9 | 61.98 | +0.13% |
-| 2026-12-13T06:59 | SOXLBUSDT | surge | 35.26 | 35.27 | +0.03% |
-| 2026-12-13T06:59 | KORUBUSDT | surge | 6.89 | 6.9 | +0.15% |
-| 2026-12-13T06:59 | MUBARAKUSDT | surge | 0.02808 | 0.02762 | -1.64% |
-| 2026-12-13T06:59 | TRUMPUSDT | surge | 0.76 | 0.758 | -0.26% |
+| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01234 | -0.24% |
+| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 4.029 | +0.15% |
+| 2026-12-13T06:59 | ETHFIUSDT | surge | 0.3715 | 0.3672 | -1.16% |
+| 2026-12-13T06:59 | HYPEUSDT | surge | 61.9 | 61.99 | +0.15% |
+| 2026-12-13T06:59 | SOXLBUSDT | surge | 35.26 | 35.42 | +0.45% |
+| 2026-12-13T06:59 | KORUBUSDT | surge | 6.89 | 6.94 | +0.73% |
+| 2026-12-13T06:59 | MUBARAKUSDT | surge | 0.02808 | 0.02748 | -2.14% |
+| 2026-12-13T06:59 | TRUMPUSDT | surge | 0.76 | 0.756 | -0.53% |
+| 2026-12-13T07:33 | EULUSDT | surge | 0.764 | 0.759 | -0.65% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
