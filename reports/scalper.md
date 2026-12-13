@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-13T11:28:45+00:00 · runs 7603 · equity **$475.65** (-52.44%) · cash $0.00 · open 10/10 · round trips 2535
+updated 2026-12-13T11:45:30+00:00 · runs 7604 · equity **$474.76** (-52.52%) · cash $0.00 · open 10/10 · round trips 2536
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-520.09 · worst day $-50.94 · trades/day 25.6
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-521.48 · worst day $-50.94 · trades/day 25.6
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2162 | 49% | -0.29% | 46% | 47% | 7% |
+| surge | 2163 | 48% | -0.29% | 46% | 47% | 7% |
 | bottom | 373 | 46% | -0.31% | 41% | 42% | 17% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-13T11:43 | PUMPUSDT | surge | STOP | 3.2 | -3.25% | $-1.39 |
 | 2026-12-13T10:53 | ETHFIUSDT | surge | STOP | 3.8 | -3.25% | $-1.43 |
 | 2026-12-13T09:13 | MUBARAKUSDT | surge | STOP | 2.0 | -3.25% | $-1.43 |
 | 2026-12-13T08:23 | EULUSDT | surge | STOP | 0.5 | -3.25% | $-1.44 |
@@ -30,20 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-12T20:29 | ALLOUSDT | surge | STOP | 1.0 | -3.25% | $-1.45 |
 | 2026-12-12T20:12 | QNTUSDT | surge | TARGET | 0.2 | +2.75% | $+1.23 |
 | 2026-12-12T20:12 | AAVEUSDT | bottom | TARGET | 16.8 | +2.75% | $+1.26 |
-| 2026-12-12T19:56 | WINUSDT | surge | TARGET | 2.0 | +2.75% | $+1.24 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01234 | -0.24% |
-| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 3.953 | -1.74% |
+| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01228 | -0.73% |
+| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 3.944 | -1.96% |
 | 2026-12-13T06:59 | HYPEUSDT | surge | 61.9 | 60.88 | -1.65% |
-| 2026-12-13T06:59 | SOXLBUSDT | surge | 35.26 | 34.69 | -1.62% |
-| 2026-12-13T06:59 | KORUBUSDT | surge | 6.89 | 6.85 | -0.58% |
-| 2026-12-13T06:59 | TRUMPUSDT | surge | 0.76 | 0.746 | -1.84% |
-| 2026-12-13T08:23 | PUMPUSDT | surge | 0.002488 | 0.002427 | -2.45% |
+| 2026-12-13T06:59 | SOXLBUSDT | surge | 35.26 | 34.6 | -1.87% |
+| 2026-12-13T06:59 | KORUBUSDT | surge | 6.89 | 6.83 | -0.87% |
+| 2026-12-13T06:59 | TRUMPUSDT | surge | 0.76 | 0.742 | -2.37% |
 | 2026-12-13T09:13 | BTTCUSDT | surge | 3.8e-07 | 3.8e-07 | +0.00% |
-| 2026-12-13T10:53 | FILUSDT | surge | 0.4067 | 0.4083 | +0.39% |
+| 2026-12-13T10:53 | FILUSDT | surge | 0.4067 | 0.4086 | +0.47% |
+| 2026-12-13T11:43 | JUVUSDT | bottom | 0.194 | 0.195 | +0.52% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
