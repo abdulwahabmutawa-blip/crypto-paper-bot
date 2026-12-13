@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-13T09:32:03+00:00 · runs 7596 · equity **$477.81** (-52.22%) · cash $0.00 · open 10/10 · round trips 2534
+updated 2026-12-13T09:48:43+00:00 · runs 7597 · equity **$477.99** (-52.20%) · cash $0.00 · open 10/10 · round trips 2534
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01222 | -1.21% |
-| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 3.987 | -0.89% |
-| 2026-12-13T06:59 | ETHFIUSDT | surge | 0.3715 | 0.3632 | -2.23% |
-| 2026-12-13T06:59 | HYPEUSDT | surge | 61.9 | 60.99 | -1.47% |
-| 2026-12-13T06:59 | SOXLBUSDT | surge | 35.26 | 35.25 | -0.03% |
-| 2026-12-13T06:59 | KORUBUSDT | surge | 6.89 | 6.92 | +0.44% |
+| 2026-12-12T20:12 | BIOUSDT | bottom | 0.01237 | 0.01226 | -0.89% |
+| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 4 | -0.57% |
+| 2026-12-13T06:59 | ETHFIUSDT | surge | 0.3715 | 0.3625 | -2.42% |
+| 2026-12-13T06:59 | HYPEUSDT | surge | 61.9 | 60.94 | -1.55% |
+| 2026-12-13T06:59 | SOXLBUSDT | surge | 35.26 | 35.21 | -0.14% |
+| 2026-12-13T06:59 | KORUBUSDT | surge | 6.89 | 6.93 | +0.58% |
 | 2026-12-13T06:59 | TRUMPUSDT | surge | 0.76 | 0.752 | -1.05% |
 | 2026-12-13T08:23 | PUMPUSDT | surge | 0.002488 | 0.002449 | -1.57% |
 | 2026-12-13T09:13 | BTTCUSDT | surge | 3.8e-07 | 3.8e-07 | +0.00% |
