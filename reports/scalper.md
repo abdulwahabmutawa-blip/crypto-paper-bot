@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-14T10:34:59+00:00 · runs 7631 · equity **$473.58** (-52.64%) · cash $43.28 · open 9/10 · round trips 2551
+updated 2026-12-14T10:51:19+00:00 · runs 7632 · equity **$475.28** (-52.47%) · cash $43.28 · open 9/10 · round trips 2551
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-13T10:53 | FILUSDT | surge | 0.4067 | 0.4024 | -1.06% |
+| 2026-12-13T10:53 | FILUSDT | surge | 0.4067 | 0.4027 | -0.98% |
 | 2026-12-13T22:45 | RWUSDUSDT | bottom | 1.0001 | 1.0001 | +0.00% |
-| 2026-12-14T02:15 | SOXSBUSDT | surge | 49.32 | 49.99 | +1.36% |
-| 2026-12-14T10:16 | TRUMPUSDT | surge | 0.824 | 0.821 | -0.36% |
-| 2026-12-14T10:16 | WLFIUSDT | surge | 0.0068 | 0.0067 | -1.47% |
-| 2026-12-14T10:16 | EWYBUSDT | bottom | 141.2 | 140.64 | -0.40% |
-| 2026-12-14T10:16 | CRCLBUSDT | bottom | 44.73 | 44.58 | -0.34% |
-| 2026-12-14T10:33 | SQQQBUSDT | surge | 47.82 | 47.68 | -0.29% |
+| 2026-12-14T02:15 | SOXSBUSDT | surge | 49.32 | 49.7 | +0.77% |
+| 2026-12-14T10:16 | TRUMPUSDT | surge | 0.824 | 0.842 | +2.18% |
+| 2026-12-14T10:16 | WLFIUSDT | surge | 0.0068 | 0.0068 | +0.00% |
+| 2026-12-14T10:16 | EWYBUSDT | bottom | 141.2 | 141.04 | -0.11% |
+| 2026-12-14T10:16 | CRCLBUSDT | bottom | 44.73 | 44.7 | -0.07% |
+| 2026-12-14T10:33 | SQQQBUSDT | surge | 47.82 | 47.61 | -0.44% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
