@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-14T11:40:27+00:00 · runs 7635 · equity **$475.36** (-52.46%) · cash $87.15 · open 8/10 · round trips 2554
+updated 2026-12-14T11:56:49+00:00 · runs 7636 · equity **$475.49** (-52.45%) · cash $87.15 · open 8/10 · round trips 2554
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,11 +37,11 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-13T22:45 | RWUSDUSDT | bottom | 1.0001 | 1.0001 | +0.00% |
-| 2026-12-14T02:15 | SOXSBUSDT | surge | 49.32 | 48.84 | -0.97% |
-| 2026-12-14T10:16 | EWYBUSDT | bottom | 141.2 | 141.54 | +0.24% |
-| 2026-12-14T10:16 | CRCLBUSDT | bottom | 44.73 | 44.65 | -0.18% |
-| 2026-12-14T10:33 | SQQQBUSDT | surge | 47.82 | 47.14 | -1.42% |
+| 2026-12-14T02:15 | SOXSBUSDT | surge | 49.32 | 48.62 | -1.42% |
+| 2026-12-14T10:16 | EWYBUSDT | bottom | 141.2 | 141.68 | +0.34% |
+| 2026-12-14T10:16 | CRCLBUSDT | bottom | 44.73 | 44.77 | +0.09% |
+| 2026-12-14T10:33 | SQQQBUSDT | surge | 47.82 | 47.08 | -1.55% |
 | 2026-12-14T11:22 | WLFIUSDT | surge | 0.0069 | 0.0069 | +0.00% |
-| 2026-12-14T11:39 | HYPEUSDT | surge | 62.03 | 61.79 | -0.39% |
+| 2026-12-14T11:39 | HYPEUSDT | surge | 62.03 | 62.09 | +0.10% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
