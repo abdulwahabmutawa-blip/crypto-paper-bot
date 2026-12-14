@@ -1,6 +1,6 @@
 # Small-wins lab — paper study (owner request 2026-09-04)
 
-updated 2026-12-14T12:31:13+00:00 · runs 7708 · open 444 · resolved 20000 · cost 0.25%/RT
+updated 2026-12-14T12:47:33+00:00 · runs 7709 · open 462 · resolved 20000 · cost 0.25%/RT
 
 PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst day > -3 units.
 
@@ -28,10 +28,10 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | btc_lag|t1|s1|h6 | 501 | 8 | 62.6 | 50% | 62% | -0.21% | 49% | 45% | 6% | -32.9% | fail |
 | dip_mid|t1.5|s1|h8 | 408 | 8 | 51.0 | 41% | 50% | -0.22% | 41% | 59% | 0% | -18.8% | fail |
 | btc_lag|t2|s2|h8 | 436 | 8 | 54.5 | 49% | 56% | -0.24% | 43% | 42% | 15% | -42.8% | fail |
-| range_bottom|t1.5|s1.5|h8 | 587 | 11 | 53.4 | 49% | 58% | -0.24% | 46% | 45% | 9% | -77.0% | fail |
-| range_bottom|t1|s1|h6 | 813 | 11 | 73.9 | 49% | 62% | -0.25% | 48% | 48% | 4% | -71.7% | fail |
+| range_bottom|t1.5|s1.5|h8 | 586 | 11 | 53.3 | 48% | 58% | -0.24% | 46% | 45% | 9% | -77.0% | fail |
+| range_bottom|t1|s1|h6 | 815 | 11 | 74.1 | 49% | 62% | -0.25% | 48% | 48% | 4% | -71.7% | fail |
 | range_bottom|t1.5|s1|h8 | 703 | 11 | 63.9 | 39% | 50% | -0.25% | 38% | 57% | 5% | -79.2% | fail |
-| range_bottom|t2|s2|h8 | 487 | 11 | 44.3 | 47% | 56% | -0.26% | 39% | 40% | 22% | -59.6% | fail |
+| range_bottom|t2|s2|h8 | 486 | 11 | 44.2 | 47% | 56% | -0.27% | 38% | 40% | 22% | -59.6% | fail |
 | momentum|t5|s3|h48 | 318 | 11 | 28.9 | 37% | 41% | -0.30% | 35% | 60% | 5% | -136.5% | fail |
 | dip_mid|t1|s1|h6 | 419 | 8 | 52.4 | 46% | 62% | -0.32% | 46% | 54% | 0% | -29.3% | fail |
 | btc_lag|t3|s3|h24 | 363 | 8 | 45.4 | 47% | 54% | -0.35% | 45% | 48% | 6% | -58.5% | fail |
