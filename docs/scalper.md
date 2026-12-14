@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-14T02:49:56+00:00 · runs 7623 · equity **$475.76** (-52.42%) · cash $0.00 · open 10/10 · round trips 2544
+updated 2026-12-14T03:06:21+00:00 · runs 7624 · equity **$475.49** (-52.45%) · cash $0.00 · open 10/10 · round trips 2544
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 4.013 | -0.25% |
-| 2026-12-13T06:59 | HYPEUSDT | surge | 61.9 | 61.24 | -1.07% |
+| 2026-12-13T06:59 | UNIUSDT | surge | 4.023 | 4.002 | -0.52% |
+| 2026-12-13T06:59 | HYPEUSDT | surge | 61.9 | 60.82 | -1.74% |
 | 2026-12-13T09:13 | BTTCUSDT | surge | 3.8e-07 | 3.8e-07 | +0.00% |
-| 2026-12-13T10:53 | FILUSDT | surge | 0.4067 | 0.408 | +0.32% |
-| 2026-12-13T22:45 | SPKUSDT | surge | 0.013534 | 0.013768 | +1.73% |
+| 2026-12-13T10:53 | FILUSDT | surge | 0.4067 | 0.4066 | -0.02% |
+| 2026-12-13T22:45 | SPKUSDT | surge | 0.013534 | 0.013849 | +2.33% |
 | 2026-12-13T22:45 | RWUSDUSDT | bottom | 1.0001 | 1.0002 | +0.01% |
-| 2026-12-14T02:15 | SOXSBUSDT | surge | 49.32 | 48.54 | -1.58% |
-| 2026-12-14T02:15 | BARDUSDT | bottom | 0.0734 | 0.0746 | +1.63% |
-| 2026-12-14T02:48 | TIAUSDT | surge | 0.2462 | 0.2451 | -0.45% |
+| 2026-12-14T02:15 | SOXSBUSDT | surge | 49.32 | 49.15 | -0.34% |
+| 2026-12-14T02:15 | BARDUSDT | bottom | 0.0734 | 0.0743 | +1.23% |
+| 2026-12-14T02:48 | TIAUSDT | surge | 0.2462 | 0.2433 | -1.18% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
