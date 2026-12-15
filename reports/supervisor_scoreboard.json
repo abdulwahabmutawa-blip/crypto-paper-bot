@@ -1,22 +1,22 @@
 {
-  "updated_utc": "2026-12-14T09:30:00+00:00",
-  "run_note": "Run 12-14 ~09:20Z. R1: scalper 474.27, sentiment 726.83, hypecrypto 739.48 (frozen). No SIM-INTEGRITY ALERT: 9/9 new scalper entries inside Binance 1m candle. STALE LOOP: last cycle 04:29Z (~4.8h), last gh run 02:16Z; ~6.9h run gap and growing. 12-07..12-14 gaps 521-643 min repeat.",
+  "updated_utc": "2026-12-15T08:45:00+00:00",
+  "run_note": "Run 12-15 ~08:30Z. R1: scalper 463.46, sentiment 726.83 (frozen), hypecrypto 739.48 (retired). No SIM-INTEGRITY ALERT: 10/10 new scalper entries in Binance 1m candle, 23/23 exits verified in cited 15m candle. CRON GAP: no cycle 12-14 16:04Z -> 12-15 07:53Z (949 min), worst yet; paper-trade-cycle run starts 21.6h apart (12-14 10:15Z, 12-15 07:49Z). All active bots fresh at 08:23Z.",
   "fleet_snapshot": {
-    "as_of": "2026-12-14 09:20Z",
+    "as_of": "2026-12-15 08:24Z",
     "active_paper_bots": 4,
     "baseline_usd": 4000,
     "active_bots": {
       "crypto": 1027.21,
-      "meanrev": 830.93,
+      "meanrev": 806.71,
       "sentiment": 726.83,
-      "scalper": 474.27
+      "scalper": 463.46
     },
-    "total_value_usd": 3059.24,
-    "total_pnl_usd": -940.76,
-    "total_pnl_pct": -23.5
+    "total_value_usd": 3024.21,
+    "total_pnl_usd": -975.79,
+    "total_pnl_pct": -24.4
   },
-  "total_judgments": 383,
-  "judgments_closed": 382,
+  "total_judgments": 389,
+  "judgments_closed": 387,
   "judgments_open": 2,
   "open_ids": [
     "2026-12-09-meanrev-1",
@@ -196,57 +196,42 @@
     }
   ],
   "loop_health": {
-    "window": "2026-12-07T12:11Z -> 2026-12-14T02:16Z (30 runs, all success)",
-    "cycle_commits_window": 87,
-    "largest_gap_window_min": 643,
-    "largest_gap_window": "2026-12-11T15:57Z -> 12-12T02:39Z",
+    "window": "2026-12-14T08:00Z -> 2026-12-15T08:26Z",
+    "failed_runs": [],
     "cron_gap": true,
-    "cron_gaps": [
+    "largest_gap_min": 949,
+    "largest_gap": "2026-12-14T16:04Z -> 2026-12-15T07:53Z (only a 05:14Z 'Claude status' commit inside)",
+    "other_gaps": [
       {
-        "start": "2026-12-07T12:11Z",
-        "end": "2026-12-07T22:18Z",
-        "min": 607
-      },
-      {
-        "start": "2026-12-09T18:12Z",
-        "end": "2026-12-10T02:52Z",
-        "min": 521
-      },
-      {
-        "start": "2026-12-11T15:57Z",
-        "end": "2026-12-12T02:39Z",
-        "min": 643
-      },
-      {
-        "start": "2026-12-13T13:37Z",
-        "end": "2026-12-13T22:45Z",
-        "min": 548
+        "start": "2026-12-14T05:14Z",
+        "end": "2026-12-14T10:19Z",
+        "min": 305
       }
     ],
-    "failed_runs": [],
-    "cadence_note": "paper-trade-cycle runs are ~5.6h loops; after each ends the next scheduled run starts late. Gaps between the last four runs: 236, 34, 97 min. Inside a run, cycles are <=17.3 min apart. All 30 listed runs success. The 236-min gap spanned the US open (09:30 ET) to 12:47 ET on 11-17, so equity bots had no cycle for half the session. The lottery/carry loop has committed nothing since 2026-11-12T11:41Z."
+    "note": "paper-trade-cycle runs last ~5.8h then the next start waits on cron; gaps keep growing (521-643 min last week, 949 now). External trigger escalation is the owner's call."
   },
   "kill_criteria_flags": {
     "R1_breach_below_750": [
-      "scalper 474.27 (-52.6%), no code freeze, still trading; owner decides",
-      "sentiment 726.83, self-frozen since 10-12; owner decides",
+      "scalper 463.46 (-53.7%), no code freeze, still trading; owner decides",
+      "sentiment 726.83, self-frozen since 10-12",
       "hypecrypto 739.48 retired 09-04"
     ],
     "below_800": [
-      "scalper 474.27",
+      "scalper 463.46",
       "sentiment 726.83"
     ],
     "below_900_drawdown_flag": [
-      "scalper 474.27",
+      "scalper 463.46",
       "sentiment 726.83",
-      "meanrev 830.93"
+      "meanrev 806.71 (6.71 above the 800 line)"
     ],
-    "R4_dead_money": "none: crypto in cash 4 trading days (bench falling); meanrev in NVDA since 11-16",
+    "R4_dead_money": "none: crypto in cash ~23 trading days but BTC bench falling",
     "probation": "none newly assigned"
   },
   "win_rate_scored_pct": 58.8,
   "open_judgment_interim": {
-    "2026-12-09-meanrev-1": "JPM 311.53 -> 302.90 (12-11 close); close-at-ref alpha about +23.67 if scored now",
-    "2026-12-09-scalper-1": "equity 487.29 -> 474.27; skip-entries alpha about +13.02 if scored now"
-  }
+    "2026-12-09-meanrev-1": "JPM 311.53 -> 294.09 (12-14 close); close-at-ref alpha about +47.84 if scored now (2.7432 units)",
+    "2026-12-09-scalper-1": "equity 487.29 -> 463.46; skip-entries alpha about +23.83 if scored now"
+  },
+  "ledger_reconciliation_note": "12-15: counts now recomputed from judgments.jsonl (prior run said 382 closed + 2 open of 383, which cannot all hold; file had 381 closed). File-sum of closed alpha is -141.34 vs stored cumulative_alpha_usd -175.68; stored figure kept unchanged pending owner reconciliation."
 }
