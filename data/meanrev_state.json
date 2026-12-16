@@ -1,9 +1,9 @@
 {
   "created": "2026-07-16",
   "starting_cash": 1000.0,
-  "holding": "CASH",
-  "units": 0.0,
-  "cash": 791.7547133580174,
+  "holding": "XOM",
+  "units": 5.413602932264721,
+  "cash": 0.0,
   "bench_units": 1.3319835726361926,
   "trades": [
     {
@@ -292,6 +292,16 @@
       "units": 0,
       "value": 791.75,
       "reason": "TRAILING STOP \u2014 fell 12% from high-water $329.58"
+    },
+    {
+      "date": "2026-12-16",
+      "action": "BUY",
+      "ticker": "XOM",
+      "price": 146.07000732,
+      "units": 5.4136,
+      "value": 790.77,
+      "fee": 0.99,
+      "reason": "Most oversold mega-cap (z < -1.5) \u2014 buying the dip"
     }
   ],
   "history": [
@@ -940,18 +950,12 @@
     },
     {
       "date": "2026-12-16",
-      "value": 791.75,
-      "bench": 917.15,
-      "holding": "CASH"
+      "value": 790.77,
+      "bench": 920.27,
+      "holding": "XOM"
     }
   ],
   "intraday": [
-    {
-      "ts": "2026-11-16T19:26:54+00:00",
-      "value": 984.72,
-      "bench": 985.61,
-      "holding": "NVDA"
-    },
     {
       "ts": "2026-11-16T19:42:58+00:00",
       "value": 979.74,
@@ -9945,14 +9949,21 @@
       "value": 791.75,
       "bench": 917.15,
       "holding": "CASH"
+    },
+    {
+      "ts": "2026-12-16T15:13:06+00:00",
+      "value": 790.77,
+      "bench": 920.27,
+      "holding": "XOM"
     }
   ],
-  "last_updated_utc": "2026-12-16T14:55:22+00:00",
+  "last_updated_utc": "2026-12-16T15:13:06+00:00",
   "feed_delayed": false,
   "data_asof": "2026-12-16",
-  "costs_paid": 21.6081,
+  "costs_paid": 22.5978,
   "stopped": {
     "ticker": "JPM",
     "date": "2026-12-16"
-  }
+  },
+  "hwm": 146.07000732421875
 }

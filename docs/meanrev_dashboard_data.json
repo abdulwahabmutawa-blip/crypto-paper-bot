@@ -1,104 +1,104 @@
 {
-  "generated_utc": "2026-12-16T14:55:22+00:00",
+  "generated_utc": "2026-12-16T15:13:06+00:00",
   "created": "2026-07-16",
   "starting_cash": 1000.0,
-  "live_ts": "2026-12-16T14:55:00+00:00",
+  "live_ts": "2026-12-16T15:10:00+00:00",
   "current": {
     "date": "2026-12-16",
-    "value": 791.75,
-    "bench": 917.15,
-    "holding": "CASH"
+    "value": 790.77,
+    "bench": 920.27,
+    "holding": "XOM"
   },
   "board": [
     {
+      "sym": "XOM",
+      "price": 146.07,
+      "line": "z -2.36",
+      "tag": "HELD",
+      "on": true,
+      "pick": true,
+      "fill": 39.3387197758644
+    },
+    {
       "sym": "KO",
-      "price": 91.89,
+      "price": 91.9,
       "line": "z -2.34",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 39.01527884980197
-    },
-    {
-      "sym": "AAPL",
-      "price": 325.0,
-      "line": "z -2.32",
-      "tag": "oversold",
-      "on": true,
-      "pick": false,
-      "fill": 38.68138130122058
+      "fill": 38.9415557452148
     },
     {
       "sym": "CVX",
-      "price": 191.25,
+      "price": 190.55,
+      "line": "z -2.30",
+      "tag": "oversold",
+      "on": true,
+      "pick": false,
+      "fill": 38.27360570047363
+    },
+    {
+      "sym": "AAPL",
+      "price": 326.27,
       "line": "z -2.23",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 37.18974521349163
-    },
-    {
-      "sym": "JPM",
-      "price": 288.99,
-      "line": "z -2.12",
-      "tag": "HELD",
-      "on": true,
-      "pick": true,
-      "fill": 35.28145619154831
+      "fill": 37.12783549542085
     },
     {
       "sym": "HD",
-      "price": 326.83,
-      "line": "z -2.04",
+      "price": 325.89,
+      "line": "z -2.10",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 33.920677847798196
+      "fill": 35.07832548763066
     },
     {
-      "sym": "JNJ",
-      "price": 253.18,
-      "line": "z -2.01",
+      "sym": "JPM",
+      "price": 289.73,
+      "line": "z -2.07",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 33.53185174365367
+      "fill": 34.497084890081325
     },
     {
       "sym": "WMT",
-      "price": 120.02,
-      "line": "z -1.89",
+      "price": 119.61,
+      "line": "z -1.98",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 31.555699662432602
+      "fill": 33.03647721260669
+    },
+    {
+      "sym": "JNJ",
+      "price": 254.14,
+      "line": "z -1.90",
+      "tag": "oversold",
+      "on": true,
+      "pick": false,
+      "fill": 31.677978122828392
     },
     {
       "sym": "MSFT",
-      "price": 419.3,
-      "line": "z -1.81",
+      "price": 421.8,
+      "line": "z -1.74",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 30.13816118658294
+      "fill": 28.921852286644796
     },
     {
       "sym": "GOOGL",
-      "price": 261.07,
-      "line": "z -1.59",
+      "price": 261.83,
+      "line": "z -1.54",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 26.570815693222578
-    },
-    {
-      "sym": "AMZN",
-      "price": 246.77,
-      "line": "z -1.42",
-      "tag": "normal",
-      "on": false,
-      "pick": false,
-      "fill": 23.682731048573594
+      "fill": 25.635229273778144
     }
   ],
   "board_title": "16 mega-caps, most oversold first (z < -1.5 = buy zone)",
@@ -109,12 +109,6 @@
     "board_note": "Buys panic, sells relief: enter the most stretched mega-cap below -1.5 z, exit when it recovers to average."
   },
   "intraday": [
-    {
-      "ts": "2026-11-16T19:26:54+00:00",
-      "value": 984.72,
-      "bench": 985.61,
-      "holding": "NVDA"
-    },
     {
       "ts": "2026-11-16T19:42:58+00:00",
       "value": 979.74,
@@ -9108,19 +9102,15 @@
       "value": 791.75,
       "bench": 917.15,
       "holding": "CASH"
+    },
+    {
+      "ts": "2026-12-16T15:13:06+00:00",
+      "value": 790.77,
+      "bench": 920.27,
+      "holding": "XOM"
     }
   ],
   "trades": [
-    {
-      "date": "2026-09-03",
-      "action": "BUY",
-      "ticker": "HD",
-      "price": 318.95498657,
-      "units": 4.0446,
-      "value": 1290.05,
-      "fee": 1.61,
-      "reason": "Most oversold mega-cap (z < -1.5) \u2014 buying the dip"
-    },
     {
       "date": "2026-10-01",
       "action": "SELL",
@@ -9304,6 +9294,16 @@
       "units": 0,
       "value": 791.75,
       "reason": "TRAILING STOP \u2014 fell 12% from high-water $329.58"
+    },
+    {
+      "date": "2026-12-16",
+      "action": "BUY",
+      "ticker": "XOM",
+      "price": 146.07000732,
+      "units": 5.4136,
+      "value": 790.77,
+      "fee": 0.99,
+      "reason": "Most oversold mega-cap (z < -1.5) \u2014 buying the dip"
     }
   ],
   "history": [
@@ -9952,9 +9952,9 @@
     },
     {
       "date": "2026-12-16",
-      "value": 791.75,
-      "bench": 917.15,
-      "holding": "CASH"
+      "value": 790.77,
+      "bench": 920.27,
+      "holding": "XOM"
     }
   ],
   "strategy": {
@@ -9963,7 +9963,7 @@
     "backtest_cagr": "+13.9%/yr since 2010 \u00b7 +9.7%/yr 2024+",
     "backtest_maxdd": "-57% (2010 era) \u00b7 verdict MIXED \u2014 this live run decides"
   },
-  "costs_paid": 21.6081,
+  "costs_paid": 22.5978,
   "frozen": null,
-  "thoughts": "I'm sitting in cash right now. Bounce harvested / nothing oversold \u2014 waiting in cash. I recently sold JPM after it fell too far, and my cooling-off rule stops me from buying it back for 5 days (so I don't catch a falling knife twice). I'd rather wait than force a trade \u2014 patience is part of my design."
+  "thoughts": "I'm holding XOM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $146.07; it's now $146.07 (+0.0% since I got in). My safety net: if the price falls to $128.54 (12% below its recent high), I sell automatically \u2014 no exceptions. Closest challenger on my list is KO, but it would need to look clearly better before I switch \u2014 jumping between positions too often just burns money on trades."
 }
