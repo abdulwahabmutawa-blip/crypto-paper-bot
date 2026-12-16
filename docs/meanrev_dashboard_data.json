@@ -1,104 +1,104 @@
 {
-  "generated_utc": "2026-12-16T15:30:15+00:00",
+  "generated_utc": "2026-12-16T15:47:21+00:00",
   "created": "2026-07-16",
   "starting_cash": 1000.0,
-  "live_ts": "2026-12-16T15:30:00+00:00",
+  "live_ts": "2026-12-16T15:45:00+00:00",
   "current": {
     "date": "2026-12-16",
-    "value": 791.44,
-    "bench": 920.29,
+    "value": 790.39,
+    "bench": 919.89,
     "holding": "XOM"
   },
   "board": [
     {
       "sym": "XOM",
-      "price": 146.2,
-      "line": "z -2.34",
+      "price": 146.0,
+      "line": "z -2.37",
       "tag": "HELD",
       "on": true,
       "pick": true,
-      "fill": 39.07658900699051
-    },
-    {
-      "sym": "CVX",
-      "price": 190.93,
-      "line": "z -2.26",
-      "tag": "oversold",
-      "on": true,
-      "pick": false,
-      "fill": 37.68983529487344
+      "fill": 39.48451463930187
     },
     {
       "sym": "AAPL",
-      "price": 325.89,
-      "line": "z -2.26",
+      "price": 324.62,
+      "line": "z -2.35",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 37.60137398104006
+      "fill": 39.134170771629435
     },
     {
-      "sym": "KO",
-      "price": 92.37,
-      "line": "z -2.12",
+      "sym": "CVX",
+      "price": 191.12,
+      "line": "z -2.24",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 35.26812367106473
+      "fill": 37.40165582674403
     },
     {
       "sym": "JPM",
-      "price": 290.13,
+      "price": 289.91,
+      "line": "z -2.06",
+      "tag": "oversold",
+      "on": true,
+      "pick": false,
+      "fill": 34.29698898646218
+    },
+    {
+      "sym": "HD",
+      "price": 326.76,
       "line": "z -2.04",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 34.05762762693294
+      "fill": 34.00233401876868
     },
     {
-      "sym": "HD",
-      "price": 327.33,
-      "line": "z -2.00",
+      "sym": "KO",
+      "price": 92.64,
+      "line": "z -1.98",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 33.28032754628369
+      "fill": 32.92407079034522
     },
     {
       "sym": "WMT",
-      "price": 119.65,
-      "line": "z -1.97",
+      "price": 119.78,
+      "line": "z -1.95",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 32.87657117280195
-    },
-    {
-      "sym": "JNJ",
-      "price": 254.72,
-      "line": "z -1.83",
-      "tag": "oversold",
-      "on": true,
-      "pick": false,
-      "fill": 30.510488995966828
+      "fill": 32.42899053500153
     },
     {
       "sym": "MSFT",
-      "price": 420.13,
-      "line": "z -1.78",
+      "price": 419.92,
+      "line": "z -1.79",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 29.737848852030297
+      "fill": 29.83945674288982
+    },
+    {
+      "sym": "JNJ",
+      "price": 255.51,
+      "line": "z -1.73",
+      "tag": "oversold",
+      "on": true,
+      "pick": false,
+      "fill": 28.869865968702374
     },
     {
       "sym": "GOOGL",
-      "price": 261.61,
-      "line": "z -1.55",
+      "price": 260.29,
+      "line": "z -1.65",
       "tag": "oversold",
       "on": true,
       "pick": false,
-      "fill": 25.913836746301737
+      "fill": 27.514490882681176
     }
   ],
   "board_title": "16 mega-caps, most oversold first (z < -1.5 = buy zone)",
@@ -109,12 +109,6 @@
     "board_note": "Buys panic, sells relief: enter the most stretched mega-cap below -1.5 z, exit when it recovers to average."
   },
   "intraday": [
-    {
-      "ts": "2026-11-16T19:59:05+00:00",
-      "value": 984.47,
-      "bench": 986.36,
-      "holding": "NVDA"
-    },
     {
       "ts": "2026-11-16T20:15:15+00:00",
       "value": 979.77,
@@ -9108,6 +9102,12 @@
       "value": 791.44,
       "bench": 920.29,
       "holding": "XOM"
+    },
+    {
+      "ts": "2026-12-16T15:47:21+00:00",
+      "value": 790.39,
+      "bench": 919.89,
+      "holding": "XOM"
     }
   ],
   "trades": [
@@ -9952,8 +9952,8 @@
     },
     {
       "date": "2026-12-16",
-      "value": 791.44,
-      "bench": 920.29,
+      "value": 790.39,
+      "bench": 919.89,
       "holding": "XOM"
     }
   ],
@@ -9965,5 +9965,5 @@
   },
   "costs_paid": 22.5978,
   "frozen": null,
-  "thoughts": "I'm holding XOM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $146.07; it's now $146.20 (+0.1% since I got in). My safety net: if the price falls to $128.65 (12% below its recent high), I sell automatically \u2014 no exceptions. Closest challenger on my list is CVX, but it would need to look clearly better before I switch \u2014 jumping between positions too often just burns money on trades."
+  "thoughts": "I'm holding XOM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $146.07; it's now $146.00 (-0.0% since I got in). My safety net: if the price falls to $128.65 (12% below its recent high), I sell automatically \u2014 no exceptions. Closest challenger on my list is AAPL, but it would need to look clearly better before I switch \u2014 jumping between positions too often just burns money on trades."
 }
