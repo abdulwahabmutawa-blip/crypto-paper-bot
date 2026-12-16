@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-16T16:06:19+00:00 · runs 7699 · equity **$452.82** (-54.72%) · cash $285.12 · open 3/10 · round trips 2589
+updated 2026-12-16T16:23:29+00:00 · runs 7700 · equity **$452.53** (-54.75%) · cash $324.79 · open 2/10 · round trips 2590
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.31%/trade · realized $-546.71 · worst day $-50.94 · trades/day 25.4
+- hit 48% (break-even 54%) · mean -0.31%/trade · realized $-548.04 · worst day $-50.94 · trades/day 25.4
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2201 | 48% | -0.31% | 46% | 47% | 8% |
+| surge | 2202 | 48% | -0.31% | 46% | 47% | 8% |
 | bottom | 388 | 46% | -0.32% | 41% | 42% | 17% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-16T16:21 | SPCXBUSDT | surge | STOP | 11.8 | -3.25% | $-1.33 |
 | 2026-12-16T15:30 | XLMUSDT | bottom | STOP | 11.2 | -3.25% | $-1.33 |
 | 2026-12-16T14:55 | PROMUSDT | surge | TARGET | 1.8 | +2.75% | $+1.13 |
 | 2026-12-16T14:55 | TRUMPUSDT | surge | TARGET | 3.0 | +2.75% | $+1.10 |
@@ -30,13 +31,11 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-16T04:49 | MEMEUSDT | bottom | TARGET | 0.2 | +2.75% | $+1.13 |
 | 2026-12-16T04:49 | APEUSDT | surge | TARGET | 1.0 | +2.75% | $+1.14 |
 | 2026-12-16T03:58 | ARKUSDT | bottom | STOP | 0.0 | -3.25% | $-1.34 |
-| 2026-12-16T03:40 | MIRAUSDT | bottom | STOP | 0.2 | -3.25% | $-1.36 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-16T04:15 | SPCXBUSDT | surge | 149.86 | 146.71 | -2.10% |
-| 2026-12-16T04:15 | DRAMBUSDT | surge | 39.6 | 39.97 | +0.93% |
+| 2026-12-16T04:15 | DRAMBUSDT | surge | 39.6 | 40.15 | +1.39% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
