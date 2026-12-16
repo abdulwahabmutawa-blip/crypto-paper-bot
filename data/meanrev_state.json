@@ -1,9 +1,9 @@
 {
   "created": "2026-07-16",
   "starting_cash": 1000.0,
-  "holding": "JPM",
-  "units": 2.7431595287153643,
-  "cash": 0.0,
+  "holding": "CASH",
+  "units": 0.0,
+  "cash": 791.7547133580174,
   "bench_units": 1.3319835726361926,
   "trades": [
     {
@@ -273,6 +273,25 @@
       "value": 873.01,
       "fee": 1.09,
       "reason": "Most oversold mega-cap (z < -1.5) \u2014 buying the dip"
+    },
+    {
+      "date": "2026-12-16",
+      "action": "SELL",
+      "ticker": "JPM",
+      "price": 288.98999023,
+      "units": 2.7432,
+      "value": 792.75,
+      "fee": 0.99,
+      "reason": "TRAILING STOP \u2014 fell 12% from high-water $329.58"
+    },
+    {
+      "date": "2026-12-16",
+      "action": "TO CASH",
+      "ticker": "\u2014",
+      "price": 0,
+      "units": 0,
+      "value": 791.75,
+      "reason": "TRAILING STOP \u2014 fell 12% from high-water $329.58"
     }
   ],
   "history": [
@@ -918,15 +937,15 @@
       "value": 796.72,
       "bench": 917.11,
       "holding": "JPM"
+    },
+    {
+      "date": "2026-12-16",
+      "value": 791.75,
+      "bench": 917.15,
+      "holding": "CASH"
     }
   ],
   "intraday": [
-    {
-      "ts": "2026-11-16T19:10:48+00:00",
-      "value": 982.4,
-      "bench": 986.85,
-      "holding": "NVDA"
-    },
     {
       "ts": "2026-11-16T19:26:54+00:00",
       "value": 984.72,
@@ -9920,15 +9939,20 @@
       "value": 796.72,
       "bench": 917.11,
       "holding": "JPM"
+    },
+    {
+      "ts": "2026-12-16T14:55:22+00:00",
+      "value": 791.75,
+      "bench": 917.15,
+      "holding": "CASH"
     }
   ],
-  "last_updated_utc": "2026-12-16T09:23:33+00:00",
+  "last_updated_utc": "2026-12-16T14:55:22+00:00",
   "feed_delayed": false,
-  "data_asof": "2026-12-15",
-  "costs_paid": 20.6172,
+  "data_asof": "2026-12-16",
+  "costs_paid": 21.6081,
   "stopped": {
-    "ticker": "NVDA",
-    "date": "2026-11-20"
-  },
-  "hwm": 329.57501220703125
+    "ticker": "JPM",
+    "date": "2026-12-16"
+  }
 }
