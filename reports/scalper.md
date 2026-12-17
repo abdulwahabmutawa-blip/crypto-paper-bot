@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-17T10:11:36+00:00 · runs 7757 · equity **$460.48** (-53.95%) · cash $0.00 · open 10/10 · round trips 2596
+updated 2026-12-17T10:27:51+00:00 · runs 7758 · equity **$460.45** (-53.96%) · cash $0.00 · open 10/10 · round trips 2596
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-16T22:36 | CBRSBUSDT | surge | 127.96 | 128.38 | +0.33% |
-| 2026-12-16T22:36 | AVGOBUSDT | surge | 365.38 | 368.29 | +0.80% |
-| 2026-12-16T22:36 | GOOGLBUSDT | surge | 267.16 | 272.4 | +1.96% |
-| 2026-12-16T22:36 | DRAMBUSDT | surge | 41.79 | 42.26 | +1.12% |
-| 2026-12-16T22:36 | SKHYBUSDT | surge | 129.63 | 130.44 | +0.62% |
-| 2026-12-16T22:36 | INTCBUSDT | surge | 54.19 | 55.47 | +2.36% |
-| 2026-12-17T06:54 | AAVEUSDT | surge | 93.03 | 92.63 | -0.43% |
+| 2026-12-16T22:36 | CBRSBUSDT | surge | 127.96 | 128.65 | +0.54% |
+| 2026-12-16T22:36 | AVGOBUSDT | surge | 365.38 | 367.38 | +0.55% |
+| 2026-12-16T22:36 | GOOGLBUSDT | surge | 267.16 | 272.57 | +2.03% |
+| 2026-12-16T22:36 | DRAMBUSDT | surge | 41.79 | 42.29 | +1.20% |
+| 2026-12-16T22:36 | SKHYBUSDT | surge | 129.63 | 130.45 | +0.63% |
+| 2026-12-16T22:36 | INTCBUSDT | surge | 54.19 | 55.54 | +2.49% |
+| 2026-12-17T06:54 | AAVEUSDT | surge | 93.03 | 92.35 | -0.73% |
 | 2026-12-17T09:48 | MMTUSDT | surge | 0.1172 | 0.1162 | -0.85% |
 | 2026-12-17T09:48 | WLFIUSDT | surge | 0.0064 | 0.0063 | -1.56% |
 
