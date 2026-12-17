@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-17T23:01:11+00:00 · runs 7802 · equity **$464.36** (-53.56%) · cash $0.00 · open 10/10 · round trips 2610
+updated 2026-12-17T23:18:39+00:00 · runs 7803 · equity **$463.62** (-53.64%) · cash $0.00 · open 10/10 · round trips 2610
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-17T06:54 | AAVEUSDT | surge | 93.03 | 93.47 | +0.47% |
-| 2026-12-17T15:03 | WLFIUSDT | surge | 0.0066 | 0.0065 | -1.52% |
-| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 374.85 | -1.50% |
+| 2026-12-17T06:54 | AAVEUSDT | surge | 93.03 | 93.01 | -0.02% |
+| 2026-12-17T15:03 | WLFIUSDT | surge | 0.0066 | 0.0066 | +0.00% |
+| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 374.39 | -1.62% |
 | 2026-12-17T15:03 | AVNTUSDT | surge | 0.056 | 0.0559 | -0.18% |
-| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 50.66 | -0.06% |
-| 2026-12-17T18:27 | NBISBUSDT | surge | 101.67 | 99.76 | -1.88% |
-| 2026-12-17T21:07 | EIGENUSDT | surge | 0.0735 | 0.0728 | -0.95% |
-| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3556 | -0.84% |
-| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.618 | -0.37% |
+| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 50.3 | -0.77% |
+| 2026-12-17T18:27 | NBISBUSDT | surge | 101.67 | 98.41 | -3.21% |
+| 2026-12-17T21:07 | EIGENUSDT | surge | 0.0735 | 0.0725 | -1.36% |
+| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3547 | -1.09% |
+| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.619 | -0.31% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
