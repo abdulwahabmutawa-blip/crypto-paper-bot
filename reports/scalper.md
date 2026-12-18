@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-18T11:30:40+00:00 · runs 7847 · equity **$460.64** (-53.94%) · cash $0.00 · open 10/10 · round trips 2619
+updated 2026-12-18T11:46:57+00:00 · runs 7848 · equity **$460.58** (-53.94%) · cash $0.00 · open 10/10 · round trips 2619
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 374.23 | -1.66% |
-| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 50.61 | -0.16% |
-| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3586 | +0.00% |
-| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.585 | -2.40% |
+| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 374.21 | -1.67% |
+| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 50.76 | +0.14% |
+| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3599 | +0.36% |
+| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.587 | -2.28% |
 | 2026-12-17T23:51 | RWUSDUSDT | bottom | 1.0001 | 1.0001 | +0.00% |
-| 2026-12-18T00:43 | AVNTUSDT | surge | 0.0564 | 0.0559 | -0.89% |
-| 2026-12-18T04:17 | STXUSDT | surge | 0.1848 | 0.1868 | +1.08% |
+| 2026-12-18T00:43 | AVNTUSDT | surge | 0.0564 | 0.0557 | -1.24% |
+| 2026-12-18T04:17 | STXUSDT | surge | 0.1848 | 0.1858 | +0.54% |
 | 2026-12-18T07:12 | BNBUSDT | bottom | 431.4 | 433.4 | +0.46% |
 | 2026-12-18T09:01 | WLFIUSDT | surge | 0.0067 | 0.0065 | -2.99% |
 
