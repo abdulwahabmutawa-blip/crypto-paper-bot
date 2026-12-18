@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-18T12:19:33+00:00 · runs 7850 · equity **$461.56** (-53.84%) · cash $0.00 · open 10/10 · round trips 2619
+updated 2026-12-18T12:35:51+00:00 · runs 7851 · equity **$460.86** (-53.91%) · cash $0.00 · open 10/10 · round trips 2619
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 375.94 | -1.21% |
-| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 51.01 | +0.63% |
-| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3587 | +0.03% |
-| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.595 | -1.79% |
+| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 375.77 | -1.26% |
+| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 50.91 | +0.43% |
+| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3574 | -0.33% |
+| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.59 | -2.09% |
 | 2026-12-17T23:51 | RWUSDUSDT | bottom | 1.0001 | 1.0001 | +0.00% |
-| 2026-12-18T00:43 | AVNTUSDT | surge | 0.0564 | 0.0558 | -1.06% |
-| 2026-12-18T04:17 | STXUSDT | surge | 0.1848 | 0.187 | +1.19% |
-| 2026-12-18T07:12 | BNBUSDT | bottom | 431.4 | 434.9 | +0.81% |
+| 2026-12-18T00:43 | AVNTUSDT | surge | 0.0564 | 0.0557 | -1.24% |
+| 2026-12-18T04:17 | STXUSDT | surge | 0.1848 | 0.1864 | +0.87% |
+| 2026-12-18T07:12 | BNBUSDT | bottom | 431.4 | 433.9 | +0.58% |
 | 2026-12-18T09:01 | WLFIUSDT | surge | 0.0067 | 0.0065 | -2.99% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
