@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-18T02:12:26+00:00 · runs 7813 · equity **$462.01** (-53.80%) · cash $0.00 · open 10/10 · round trips 2615
+updated 2026-12-18T02:29:46+00:00 · runs 7814 · equity **$461.21** (-53.88%) · cash $0.00 · open 10/10 · round trips 2615
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-17T06:54 | AAVEUSDT | surge | 93.03 | 92.25 | -0.84% |
-| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 373.9 | -1.75% |
-| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 50.09 | -1.18% |
-| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3539 | -1.31% |
-| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.623 | -0.06% |
-| 2026-12-17T23:34 | ONEUSDT | surge | 0.000899 | 0.000896 | -0.33% |
+| 2026-12-17T06:54 | AAVEUSDT | surge | 93.03 | 91.95 | -1.16% |
+| 2026-12-17T15:03 | TSLABUSDT | surge | 380.56 | 373.34 | -1.90% |
+| 2026-12-17T16:59 | TQQQBUSDT | surge | 50.69 | 49.98 | -1.40% |
+| 2026-12-17T21:25 | AEROUSDT | surge | 0.3586 | 0.3534 | -1.45% |
+| 2026-12-17T22:06 | OGUSDT | surge | 1.624 | 1.62 | -0.25% |
+| 2026-12-17T23:34 | ONEUSDT | surge | 0.000899 | 0.000892 | -0.78% |
 | 2026-12-17T23:51 | RWUSDUSDT | bottom | 1.0001 | 1.0002 | +0.01% |
-| 2026-12-18T00:43 | AVNTUSDT | surge | 0.0564 | 0.0559 | -0.89% |
-| 2026-12-18T00:43 | BANKUSDT | surge | 0.0125 | 0.0123 | -1.60% |
+| 2026-12-18T00:43 | AVNTUSDT | surge | 0.0564 | 0.0561 | -0.53% |
+| 2026-12-18T00:43 | BANKUSDT | surge | 0.0125 | 0.0122 | -2.40% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
