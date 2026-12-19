@@ -1,6 +1,6 @@
 # Small-wins lab — paper study (owner request 2026-09-04)
 
-updated 2026-12-19T02:05:47+00:00 · runs 7970 · open 706 · resolved 20000 · cost 0.25%/RT
+updated 2026-12-19T02:10:42+00:00 · runs 7971 · open 706 · resolved 20000 · cost 0.25%/RT
 
 PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst day > -3 units.
 
