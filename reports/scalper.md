@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-19T11:10:47+00:00 · runs 7933 · equity **$470.12** (-52.99%) · cash $0.00 · open 10/10 · round trips 2631
+updated 2026-12-19T11:28:18+00:00 · runs 7934 · equity **$470.11** (-52.99%) · cash $0.00 · open 10/10 · round trips 2631
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-18T15:23 | TSLABUSDT | surge | 388.85 | 394.74 | +1.51% |
+| 2026-12-18T15:23 | TSLABUSDT | surge | 388.85 | 394.54 | +1.46% |
 | 2026-12-18T16:13 | SPYBUSDT | surge | 725.19 | 729.44 | +0.59% |
-| 2026-12-18T16:47 | NBISBUSDT | surge | 105.28 | 106.12 | +0.80% |
+| 2026-12-18T16:47 | NBISBUSDT | surge | 105.28 | 106.17 | +0.85% |
 | 2026-12-18T21:58 | QNTBUSDT | surge | 67.62 | 67.26 | -0.53% |
 | 2026-12-18T22:15 | CRWVBUSDT | surge | 55.99 | 56.25 | +0.46% |
-| 2026-12-19T00:00 | ANTBUSDT | surge | 153.2 | 153.6 | +0.26% |
-| 2026-12-19T00:52 | SPCXBUSDT | surge | 154.71 | 156.4 | +1.09% |
+| 2026-12-19T00:00 | ANTBUSDT | surge | 153.2 | 153.53 | +0.22% |
+| 2026-12-19T00:52 | SPCXBUSDT | surge | 154.71 | 156.45 | +1.12% |
 | 2026-12-19T07:33 | NIGHTUSDT | surge | 0.03945 | 0.03943 | -0.05% |
 | 2026-12-19T09:58 | WLFIUSDT | surge | 0.0071 | 0.0071 | +0.00% |
 
