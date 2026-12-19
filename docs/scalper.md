@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-19T23:02:05+00:00 · runs 7976 · equity **$470.70** (-52.93%) · cash $0.00 · open 10/10 · round trips 2648
+updated 2026-12-19T23:18:36+00:00 · runs 7977 · equity **$470.33** (-52.97%) · cash $0.00 · open 10/10 · round trips 2648
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-19T00:00 | ANTBUSDT | surge | 153.2 | 154.51 | +0.86% |
-| 2026-12-19T00:52 | SPCXBUSDT | surge | 154.71 | 156.01 | +0.84% |
-| 2026-12-19T17:02 | VETUSDT | surge | 0.004498 | 0.004516 | +0.40% |
-| 2026-12-19T17:19 | MORPHOUSDT | surge | 1.732 | 1.708 | -1.39% |
-| 2026-12-19T21:21 | PENDLEUSDT | surge | 0.96 | 0.964 | +0.42% |
-| 2026-12-19T22:11 | PYTHUSDT | surge | 0.04596 | 0.04532 | -1.39% |
-| 2026-12-19T22:11 | SHELLUSDT | surge | 0.03227 | 0.03236 | +0.28% |
-| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 124.26 | -0.05% |
-| 2026-12-19T23:00 | XPLUSDT | surge | 0.02636 | 0.02636 | +0.00% |
+| 2026-12-19T00:00 | ANTBUSDT | surge | 153.2 | 154.39 | +0.78% |
+| 2026-12-19T00:52 | SPCXBUSDT | surge | 154.71 | 156.09 | +0.89% |
+| 2026-12-19T17:02 | VETUSDT | surge | 0.004498 | 0.004532 | +0.76% |
+| 2026-12-19T17:19 | MORPHOUSDT | surge | 1.732 | 1.713 | -1.10% |
+| 2026-12-19T21:21 | PENDLEUSDT | surge | 0.96 | 0.957 | -0.31% |
+| 2026-12-19T22:11 | PYTHUSDT | surge | 0.04596 | 0.04558 | -0.83% |
+| 2026-12-19T22:11 | SHELLUSDT | surge | 0.03227 | 0.03218 | -0.28% |
+| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 124.09 | -0.19% |
+| 2026-12-19T23:00 | XPLUSDT | surge | 0.02636 | 0.0262 | -0.61% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
