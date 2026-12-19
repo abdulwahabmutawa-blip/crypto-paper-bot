@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-19T00:52:14+00:00",
+  "generated_utc": "2026-12-19T01:09:35+00:00",
   "created": "2026-07-16",
   "starting_cash": 1000.0,
   "live_ts": "2026-12-18T20:55:00+00:00",
@@ -13,92 +13,92 @@
     {
       "sym": "JNJ",
       "price": 254.11,
-      "line": "z -1.43",
-      "tag": "normal",
-      "on": false,
+      "line": "z -1.64",
+      "tag": "oversold",
+      "on": true,
       "pick": false,
-      "fill": 23.89722504074291
+      "fill": 27.34516548555715
     },
     {
       "sym": "HD",
       "price": 332.34,
-      "line": "z -1.39",
+      "line": "z -1.45",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 23.08603788674743
+      "fill": 24.235913549414654
     },
     {
       "sym": "KO",
       "price": 93.39,
-      "line": "z -1.19",
+      "line": "z -1.38",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 19.791746527332712
+      "fill": 23.05133964132758
     },
     {
       "sym": "WMT",
       "price": 121.78,
-      "line": "z -1.07",
+      "line": "z -1.22",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 17.865929227774217
-    },
-    {
-      "sym": "MRK",
-      "price": 136.13,
-      "line": "z -0.97",
-      "tag": "normal",
-      "on": false,
-      "pick": false,
-      "fill": 16.201143015989654
+      "fill": 20.369592638507857
     },
     {
       "sym": "CVX",
       "price": 200.65,
-      "line": "z -0.81",
+      "line": "z -0.92",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 13.469521690221034
+      "fill": 15.28575845499766
     },
     {
       "sym": "AAPL",
       "price": 338.03,
-      "line": "z -0.69",
+      "line": "z -0.86",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 11.555987320278572
+      "fill": 14.325731564177364
+    },
+    {
+      "sym": "MRK",
+      "price": 136.13,
+      "line": "z -0.78",
+      "tag": "normal",
+      "on": false,
+      "pick": false,
+      "fill": 12.954888861740438
     },
     {
       "sym": "XOM",
       "price": 154.23,
-      "line": "z -0.64",
+      "line": "z -0.76",
       "tag": "HELD",
       "on": false,
       "pick": true,
-      "fill": 10.608351450236015
+      "fill": 12.621752748168177
     },
     {
       "sym": "JPM",
       "price": 304.25,
-      "line": "z -0.62",
+      "line": "z -0.72",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 10.412117491614003
+      "fill": 11.991742508262595
     },
     {
       "sym": "MSFT",
       "price": 452.74,
-      "line": "z -0.40",
+      "line": "z -0.51",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 6.648789457253041
+      "fill": 8.444103172573914
     }
   ],
   "board_title": "16 mega-caps, most oversold first (z < -1.5 = buy zone)",
@@ -109,12 +109,6 @@
     "board_note": "Buys panic, sells relief: enter the most stretched mega-cap below -1.5 z, exit when it recovers to average."
   },
   "intraday": [
-    {
-      "ts": "2026-11-18T21:27:48+00:00",
-      "value": 950.14,
-      "bench": 972.78,
-      "holding": "NVDA"
-    },
     {
       "ts": "2026-11-18T21:43:48+00:00",
       "value": 950.14,
@@ -9108,6 +9102,12 @@
       "value": 834.94,
       "bench": 968.76,
       "holding": "XOM"
+    },
+    {
+      "ts": "2026-12-19T01:09:35+00:00",
+      "value": 834.94,
+      "bench": 968.76,
+      "holding": "XOM"
     }
   ],
   "trades": [
@@ -9977,5 +9977,5 @@
   },
   "costs_paid": 22.5978,
   "frozen": null,
-  "thoughts": "I'm holding XOM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $146.07; it's now $154.23 (+5.6% since I got in). My safety net: if the price falls to $135.72 (12% below its recent high), I sell automatically \u2014 no exceptions."
+  "thoughts": "I'm holding XOM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $146.07; it's now $154.23 (+5.6% since I got in). My safety net: if the price falls to $135.72 (12% below its recent high), I sell automatically \u2014 no exceptions. Closest challenger on my list is JNJ, but it would need to look clearly better before I switch \u2014 jumping between positions too often just burns money on trades."
 }
