@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-20T13:45:08+00:00 · runs 8033 · equity **$469.84** (-53.02%) · cash $0.00 · open 10/10 · round trips 2668
+updated 2026-12-20T14:01:47+00:00 · runs 8034 · equity **$465.02** (-53.50%) · cash $0.00 · open 10/10 · round trips 2668
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 126.01 | +1.36% |
-| 2026-12-20T00:23 | INJUSDT | surge | 5.151 | 5.192 | +0.80% |
-| 2026-12-20T01:00 | LDOUSDT | surge | 0.2265 | 0.2252 | -0.57% |
-| 2026-12-20T03:27 | TRXUSDT | bottom | 0.2816 | 0.2814 | -0.07% |
-| 2026-12-20T09:54 | BEAMXUSDT | surge | 0.00363 | 0.003539 | -2.51% |
-| 2026-12-20T11:13 | ALGOUSDT | surge | 0.1109 | 0.1081 | -2.52% |
-| 2026-12-20T11:13 | STRKUSDT | surge | 0.04988 | 0.05041 | +1.06% |
-| 2026-12-20T13:43 | 牛来USDT | surge | 0.03589 | 0.03571 | -0.50% |
-| 2026-12-20T13:43 | MARSCOINUSDT | surge | 0.0447 | 0.0442 | -1.12% |
+| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 123.52 | -0.64% |
+| 2026-12-20T00:23 | INJUSDT | surge | 5.151 | 5.091 | -1.16% |
+| 2026-12-20T01:00 | LDOUSDT | surge | 0.2265 | 0.2212 | -2.34% |
+| 2026-12-20T03:27 | TRXUSDT | bottom | 0.2816 | 0.2807 | -0.32% |
+| 2026-12-20T09:54 | BEAMXUSDT | surge | 0.00363 | 0.00353 | -2.75% |
+| 2026-12-20T11:13 | ALGOUSDT | surge | 0.1109 | 0.1073 | -3.25% |
+| 2026-12-20T11:13 | STRKUSDT | surge | 0.04988 | 0.04983 | -0.10% |
+| 2026-12-20T13:43 | 牛来USDT | surge | 0.03589 | 0.03541 | -1.34% |
+| 2026-12-20T13:43 | MARSCOINUSDT | surge | 0.0447 | 0.0432 | -3.36% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
