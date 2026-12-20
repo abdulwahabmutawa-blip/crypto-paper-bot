@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-20T02:56:27+00:00 · runs 7991 · equity **$466.31** (-53.37%) · cash $-0.00 · open 10/10 · round trips 2655
+updated 2026-12-20T03:12:46+00:00 · runs 7992 · equity **$465.14** (-53.49%) · cash $-0.00 · open 10/10 · round trips 2655
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-19T17:19 | MORPHOUSDT | surge | 1.732 | 1.719 | -0.75% |
-| 2026-12-19T21:21 | PENDLEUSDT | surge | 0.96 | 0.938 | -2.29% |
+| 2026-12-19T21:21 | PENDLEUSDT | surge | 0.96 | 0.932 | -2.92% |
 | 2026-12-19T22:11 | SHELLUSDT | surge | 0.03227 | 0.03152 | -2.32% |
-| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 122.73 | -1.28% |
-| 2026-12-19T23:00 | XPLUSDT | surge | 0.02636 | 0.02602 | -1.29% |
-| 2026-12-20T00:23 | INJUSDT | surge | 5.151 | 5.052 | -1.92% |
-| 2026-12-20T01:00 | LDOUSDT | surge | 0.2265 | 0.2253 | -0.53% |
-| 2026-12-20T02:38 | BARDUSDT | surge | 0.0936 | 0.0919 | -1.82% |
-| 2026-12-20T02:38 | EGLDUSDT | surge | 2.642 | 2.614 | -1.06% |
+| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 122.28 | -1.64% |
+| 2026-12-19T23:00 | XPLUSDT | surge | 0.02636 | 0.0258 | -2.12% |
+| 2026-12-20T00:23 | INJUSDT | surge | 5.151 | 5.03 | -2.35% |
+| 2026-12-20T01:00 | LDOUSDT | surge | 0.2265 | 0.2236 | -1.28% |
+| 2026-12-20T02:38 | BARDUSDT | surge | 0.0936 | 0.0927 | -0.96% |
+| 2026-12-20T02:38 | EGLDUSDT | surge | 2.642 | 2.599 | -1.63% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
