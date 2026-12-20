@@ -2,20 +2,22 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-20T02:23:45+00:00 · runs 7989 · equity **$468.68** (-53.13%) · cash $0.00 · open 10/10 · round trips 2653
+updated 2026-12-20T02:40:05+00:00 · runs 7990 · equity **$467.37** (-53.26%) · cash $0.00 · open 10/10 · round trips 2655
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-525.06 · worst day $-50.94 · trades/day 25.0
+- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-528.01 · worst day $-50.94 · trades/day 25.0
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2263 | 49% | -0.28% | 46% | 46% | 8% |
+| surge | 2265 | 49% | -0.28% | 46% | 46% | 8% |
 | bottom | 390 | 46% | -0.31% | 41% | 42% | 17% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-20T02:38 | VETUSDT | surge | STOP | 0.5 | -3.25% | $-1.50 |
+| 2026-12-20T02:38 | PYTHUSDT | surge | STOP | 4.2 | -3.25% | $-1.45 |
 | 2026-12-20T01:49 | VETUSDT | surge | TARGET | 0.5 | +2.75% | $+1.23 |
 | 2026-12-20T01:00 | BARDUSDT | surge | TARGET | 0.0 | +2.75% | $+1.24 |
 | 2026-12-20T01:00 | SPCXBUSDT | surge | TIME | 24.0 | +0.83% | $+0.36 |
@@ -29,21 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-19T21:21 | ENAUSDT | surge | TARGET | 2.0 | +2.75% | $+1.18 |
 | 2026-12-19T21:21 | MAGICUSDT | surge | STOP | 6.5 | -3.25% | $-1.26 |
 | 2026-12-19T19:02 | MUBARAKUSDT | surge | STOP | 3.2 | -3.25% | $-1.44 |
-| 2026-12-19T17:19 | WLFIUSDT | surge | STOP | 0.2 | -3.25% | $-1.34 |
-| 2026-12-19T17:02 | NBISBUSDT | surge | TIME | 24.0 | +0.56% | $+0.24 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-19T17:19 | MORPHOUSDT | surge | 1.732 | 1.723 | -0.52% |
+| 2026-12-19T17:19 | MORPHOUSDT | surge | 1.732 | 1.718 | -0.81% |
 | 2026-12-19T21:21 | PENDLEUSDT | surge | 0.96 | 0.942 | -1.88% |
-| 2026-12-19T22:11 | PYTHUSDT | surge | 0.04596 | 0.04462 | -2.92% |
-| 2026-12-19T22:11 | SHELLUSDT | surge | 0.03227 | 0.03175 | -1.61% |
-| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 122.54 | -1.43% |
-| 2026-12-19T23:00 | XPLUSDT | surge | 0.02636 | 0.026 | -1.37% |
-| 2026-12-20T00:23 | INJUSDT | surge | 5.151 | 5.064 | -1.69% |
-| 2026-12-20T01:00 | LDOUSDT | surge | 0.2265 | 0.2258 | -0.31% |
-| 2026-12-20T01:49 | VETUSDT | surge | 0.004702 | 0.004577 | -2.66% |
+| 2026-12-19T22:11 | SHELLUSDT | surge | 0.03227 | 0.03161 | -2.05% |
+| 2026-12-19T22:44 | QNTUSDT | surge | 124.32 | 122.73 | -1.28% |
+| 2026-12-19T23:00 | XPLUSDT | surge | 0.02636 | 0.02603 | -1.25% |
+| 2026-12-20T00:23 | INJUSDT | surge | 5.151 | 5.049 | -1.98% |
+| 2026-12-20T01:00 | LDOUSDT | surge | 0.2265 | 0.2252 | -0.57% |
+| 2026-12-20T02:38 | BARDUSDT | surge | 0.0936 | 0.0927 | -0.96% |
+| 2026-12-20T02:38 | EGLDUSDT | surge | 2.642 | 2.64 | -0.08% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
