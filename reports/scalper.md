@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-21T03:15:26+00:00 · runs 8084 · equity **$457.00** (-54.30%) · cash $0.00 · open 10/10 · round trips 2682
+updated 2026-12-21T03:31:09+00:00 · runs 8085 · equity **$457.17** (-54.28%) · cash $0.00 · open 10/10 · round trips 2683
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-542.24 · worst day $-50.94 · trades/day 25.1
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-542.59 · worst day $-50.94 · trades/day 25.1
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
 | surge | 2289 | 48% | -0.29% | 46% | 47% | 8% |
-| bottom | 393 | 46% | -0.30% | 41% | 42% | 17% |
+| bottom | 394 | 46% | -0.31% | 41% | 42% | 18% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-21T03:30 | TRXUSDT | bottom | TIME | 24.0 | -0.89% | $-0.35 |
 | 2026-12-21T03:14 | SOXSBUSDT | surge | STOP | 4.0 | -3.25% | $-1.28 |
 | 2026-12-21T01:40 | 牛来USDT | surge | STOP | 3.2 | -3.25% | $-1.33 |
 | 2026-12-20T22:56 | QNTUSDT | surge | TIME | 24.0 | -2.45% | $-0.99 |
@@ -30,20 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-20T14:16 | ALGOUSDT | surge | STOP | 3.0 | -3.25% | $-1.41 |
 | 2026-12-20T14:16 | BEAMXUSDT | surge | STOP | 4.2 | -3.25% | $-1.39 |
 | 2026-12-20T14:16 | LDOUSDT | surge | STOP | 13.0 | -3.25% | $-1.46 |
-| 2026-12-20T13:43 | LTCUSDT | bottom | TARGET | 9.0 | +2.75% | $+1.20 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-20T03:27 | TRXUSDT | bottom | 0.2816 | 0.2797 | -0.67% |
-| 2026-12-20T14:16 | ETCUSDT | surge | 5.08 | 4.96 | -2.36% |
-| 2026-12-20T14:16 | NVDABUSDT | bottom | 139.5 | 140.79 | +0.92% |
-| 2026-12-20T15:57 | LTCUSDT | surge | 43.8 | 42.79 | -2.31% |
+| 2026-12-20T14:16 | ETCUSDT | surge | 5.08 | 4.97 | -2.17% |
+| 2026-12-20T14:16 | NVDABUSDT | bottom | 139.5 | 140.63 | +0.81% |
+| 2026-12-20T15:57 | LTCUSDT | surge | 43.8 | 42.72 | -2.47% |
 | 2026-12-20T15:57 | TAOUSDT | bottom | 170.7 | 169.1 | -0.94% |
-| 2026-12-20T16:14 | ALLOUSDT | surge | 0.1855 | 0.1891 | +1.94% |
-| 2026-12-20T17:38 | NIGHTUSDT | surge | 0.04097 | 0.041 | +0.07% |
-| 2026-12-21T02:27 | GOOGLBUSDT | surge | 289.14 | 291.02 | +0.65% |
-| 2026-12-21T03:14 | NBISBUSDT | surge | 106.9 | 107.95 | +0.98% |
+| 2026-12-20T16:14 | ALLOUSDT | surge | 0.1855 | 0.1893 | +2.05% |
+| 2026-12-20T17:38 | NIGHTUSDT | surge | 0.04097 | 0.04112 | +0.37% |
+| 2026-12-21T02:27 | GOOGLBUSDT | surge | 289.14 | 291.12 | +0.68% |
+| 2026-12-21T03:14 | NBISBUSDT | surge | 106.9 | 108.22 | +1.23% |
+| 2026-12-21T03:30 | EWYBUSDT | surge | 126.8 | 126.81 | +0.01% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
