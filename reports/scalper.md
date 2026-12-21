@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-21T12:31:19+00:00 · runs 8119 · equity **$458.14** (-54.19%) · cash $81.17 · open 8/10 · round trips 2690
+updated 2026-12-21T12:48:28+00:00 · runs 8120 · equity **$458.19** (-54.18%) · cash $81.17 · open 8/10 · round trips 2690
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-20T15:57 | TAOUSDT | bottom | 170.7 | 168.7 | -1.17% |
-| 2026-12-21T02:27 | GOOGLBUSDT | surge | 289.14 | 293.13 | +1.38% |
-| 2026-12-21T03:30 | EWYBUSDT | surge | 126.8 | 127.67 | +0.69% |
-| 2026-12-21T06:49 | ORCLBUSDT | surge | 124.1 | 124.84 | +0.60% |
-| 2026-12-21T07:06 | MUBUSDT | surge | 814.85 | 805.76 | -1.12% |
-| 2026-12-21T07:23 | MINIMAXBUSDT | surge | 32.05 | 32.17 | +0.37% |
-| 2026-12-21T07:57 | KORUBUSDT | surge | 6.82 | 6.82 | +0.00% |
+| 2026-12-20T15:57 | TAOUSDT | bottom | 170.7 | 167.9 | -1.64% |
+| 2026-12-21T02:27 | GOOGLBUSDT | surge | 289.14 | 292.96 | +1.32% |
+| 2026-12-21T03:30 | EWYBUSDT | surge | 126.8 | 127.68 | +0.69% |
+| 2026-12-21T06:49 | ORCLBUSDT | surge | 124.1 | 124.94 | +0.68% |
+| 2026-12-21T07:06 | MUBUSDT | surge | 814.85 | 805.5 | -1.15% |
+| 2026-12-21T07:23 | MINIMAXBUSDT | surge | 32.05 | 32.26 | +0.66% |
+| 2026-12-21T07:57 | KORUBUSDT | surge | 6.82 | 6.84 | +0.29% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
