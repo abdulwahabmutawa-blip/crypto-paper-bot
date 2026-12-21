@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-21T17:55:47+00:00 · runs 8139 · equity **$451.94** (-54.81%) · cash $244.05 · open 4/10 · round trips 2694
+updated 2026-12-21T18:11:40+00:00 · runs 8140 · equity **$451.61** (-54.84%) · cash $244.05 · open 4/10 · round trips 2694
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,8 +36,8 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-21T02:27 | GOOGLBUSDT | surge | 289.14 | 290.84 | +0.59% |
-| 2026-12-21T03:30 | EWYBUSDT | surge | 126.8 | 126.83 | +0.02% |
-| 2026-12-21T06:49 | ORCLBUSDT | surge | 124.1 | 122.2 | -1.53% |
+| 2026-12-21T02:27 | GOOGLBUSDT | surge | 289.14 | 290.21 | +0.37% |
+| 2026-12-21T03:30 | EWYBUSDT | surge | 126.8 | 126.69 | -0.09% |
+| 2026-12-21T06:49 | ORCLBUSDT | surge | 124.1 | 121.64 | -1.98% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
