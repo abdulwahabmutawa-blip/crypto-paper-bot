@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-22T03:56:59+00:00 · runs 8172 · equity **$450.14** (-54.99%) · cash $158.89 · open 6/10 · round trips 2697
+updated 2026-12-22T04:13:43+00:00 · runs 8173 · equity **$450.72** (-54.93%) · cash $79.45 · open 8/10 · round trips 2697
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-21T06:49 | ORCLBUSDT | surge | 124.1 | 120.72 | -2.72% |
-| 2026-12-22T00:51 | ZKUSDT | bottom | 0.00587 | 0.00594 | +1.19% |
-| 2026-12-22T00:51 | TRXUSDT | bottom | 0.2771 | 0.2782 | +0.40% |
-| 2026-12-22T00:51 | NBISBUSDT | bottom | 99.43 | 98.8 | -0.63% |
-| 2026-12-22T03:21 | BCHUSDT | surge | 183.5 | 184.1 | +0.33% |
+| 2026-12-21T06:49 | ORCLBUSDT | surge | 124.1 | 120.1 | -3.22% |
+| 2026-12-22T00:51 | ZKUSDT | bottom | 0.00587 | 0.00593 | +1.02% |
+| 2026-12-22T00:51 | TRXUSDT | bottom | 0.2771 | 0.2785 | +0.51% |
+| 2026-12-22T00:51 | NBISBUSDT | bottom | 99.43 | 98.21 | -1.23% |
+| 2026-12-22T03:21 | BCHUSDT | surge | 183.5 | 182 | -0.82% |
+| 2026-12-22T04:12 | BMTUSDT | surge | 0.01431 | 0.01485 | +3.77% |
+| 2026-12-22T04:12 | GTCUSDT | surge | 0.09794 | 0.09802 | +0.08% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
