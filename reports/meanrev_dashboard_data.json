@@ -1,104 +1,104 @@
 {
-  "generated_utc": "2026-12-22T14:28:43+00:00",
+  "generated_utc": "2026-12-22T14:45:25+00:00",
   "created": "2026-07-16",
   "starting_cash": 1000.0,
-  "live_ts": "2026-12-21T20:55:00+00:00",
+  "live_ts": "2026-12-22T14:45:00+00:00",
   "current": {
-    "date": "2026-12-21",
-    "value": 844.03,
-    "bench": 974.4,
-    "holding": "XOM"
+    "date": "2026-12-22",
+    "value": 857.88,
+    "bench": 969.06,
+    "holding": "CASH"
   },
   "board": [
     {
       "sym": "HD",
-      "price": 327.56,
-      "line": "z -1.70",
-      "tag": "oversold",
-      "on": true,
-      "pick": false,
-      "fill": 28.36382504208465
-    },
-    {
-      "sym": "KO",
-      "price": 92.77,
+      "price": 328.84,
       "line": "z -1.43",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 23.9017254345071
+      "fill": 23.772398504674698
+    },
+    {
+      "sym": "KO",
+      "price": 93.36,
+      "line": "z -0.95",
+      "tag": "normal",
+      "on": false,
+      "pick": false,
+      "fill": 15.847746121428782
     },
     {
       "sym": "JNJ",
-      "price": 254.37,
-      "line": "z -1.25",
+      "price": 256.81,
+      "line": "z -0.85",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 20.89239769464057
-    },
-    {
-      "sym": "MRK",
-      "price": 136.07,
-      "line": "z -1.14",
-      "tag": "normal",
-      "on": false,
-      "pick": false,
-      "fill": 19.012623148257042
+      "fill": 14.17170272576441
     },
     {
       "sym": "WMT",
-      "price": 121.6,
-      "line": "z -1.02",
+      "price": 122.6,
+      "line": "z -0.69",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 16.92306364174785
+      "fill": 11.505037954692833
     },
     {
-      "sym": "PEP",
-      "price": 136.81,
-      "line": "z -0.62",
+      "sym": "MRK",
+      "price": 138.16,
+      "line": "z -0.49",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 10.278259328414174
+      "fill": 8.21618533281921
     },
     {
       "sym": "JPM",
-      "price": 305.92,
+      "price": 305.36,
       "line": "z -0.45",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 7.459034660551332
+      "fill": 7.469941144173442
     },
     {
-      "sym": "CVX",
-      "price": 204.26,
-      "line": "z -0.31",
+      "sym": "NVDA",
+      "price": 135.31,
+      "line": "z -0.28",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 5.126110898792043
+      "fill": 4.687164833790441
+    },
+    {
+      "sym": "UNH",
+      "price": 347.82,
+      "line": "z -0.20",
+      "tag": "normal",
+      "on": false,
+      "pick": false,
+      "fill": 3.3966003158757703
     },
     {
       "sym": "AAPL",
-      "price": 341.91,
-      "line": "z -0.30",
+      "price": 343.11,
+      "line": "z -0.15",
       "tag": "normal",
       "on": false,
       "pick": false,
-      "fill": 4.9535616302535415
+      "fill": 2.45356670466136
     },
     {
-      "sym": "XOM",
-      "price": 155.91,
-      "line": "z -0.30",
-      "tag": "HELD",
+      "sym": "PEP",
+      "price": 138.1,
+      "line": "z -0.07",
+      "tag": "normal",
       "on": false,
-      "pick": true,
-      "fill": 4.922847946488254
+      "pick": false,
+      "fill": 1.2218565589599404
     }
   ],
   "board_title": "16 mega-caps, most oversold first (z < -1.5 = buy zone)",
@@ -109,12 +109,6 @@
     "board_note": "Buys panic, sells relief: enter the most stretched mega-cap below -1.5 z, exit when it recovers to average."
   },
   "intraday": [
-    {
-      "ts": "2026-11-21T08:47:48+00:00",
-      "value": 851.86,
-      "bench": 920.28,
-      "holding": "JPM"
-    },
     {
       "ts": "2026-11-21T09:04:50+00:00",
       "value": 851.86,
@@ -9108,28 +9102,15 @@
       "value": 844.03,
       "bench": 974.4,
       "holding": "XOM"
+    },
+    {
+      "ts": "2026-12-22T14:45:25+00:00",
+      "value": 857.88,
+      "bench": 969.06,
+      "holding": "CASH"
     }
   ],
   "trades": [
-    {
-      "date": "2026-10-01",
-      "action": "SELL",
-      "ticker": "HD",
-      "price": 280.56500244,
-      "units": 4.0446,
-      "value": 1134.78,
-      "fee": 1.42,
-      "reason": "TRAILING STOP \u2014 fell 12% from high-water $321.58"
-    },
-    {
-      "date": "2026-10-01",
-      "action": "TO CASH",
-      "ticker": "\u2014",
-      "price": 0,
-      "units": 0,
-      "value": 1133.36,
-      "reason": "TRAILING STOP \u2014 fell 12% from high-water $321.58"
-    },
     {
       "date": "2026-10-01",
       "action": "BUY",
@@ -9304,6 +9285,25 @@
       "value": 790.77,
       "fee": 0.99,
       "reason": "Most oversold mega-cap (z < -1.5) \u2014 buying the dip"
+    },
+    {
+      "date": "2026-12-22",
+      "action": "SELL",
+      "ticker": "XOM",
+      "price": 158.66499329,
+      "units": 5.4136,
+      "value": 858.95,
+      "fee": 1.07,
+      "reason": "Signal flip"
+    },
+    {
+      "date": "2026-12-22",
+      "action": "TO CASH",
+      "ticker": "\u2014",
+      "price": 0,
+      "units": 0,
+      "value": 857.88,
+      "reason": "Bounce harvested / nothing oversold \u2014 waiting in cash"
     }
   ],
   "history": [
@@ -9973,6 +9973,12 @@
       "value": 844.03,
       "bench": 974.4,
       "holding": "XOM"
+    },
+    {
+      "date": "2026-12-22",
+      "value": 857.88,
+      "bench": 969.06,
+      "holding": "CASH"
     }
   ],
   "strategy": {
@@ -9981,7 +9987,7 @@
     "backtest_cagr": "+13.9%/yr since 2010 \u00b7 +9.7%/yr 2024+",
     "backtest_maxdd": "-57% (2010 era) \u00b7 verdict MIXED \u2014 this live run decides"
   },
-  "costs_paid": 22.5978,
+  "costs_paid": 23.6715,
   "frozen": null,
-  "thoughts": "I'm holding XOM. Most oversold mega-cap (z < -1.5) \u2014 buying the dip. I bought at $146.07; it's now $155.91 (+6.7% since I got in). My safety net: if the price falls to $137.46 (12% below its recent high), I sell automatically \u2014 no exceptions. Closest challenger on my list is HD, but it would need to look clearly better before I switch \u2014 jumping between positions too often just burns money on trades."
+  "thoughts": "I'm sitting in cash right now. Bounce harvested / nothing oversold \u2014 waiting in cash. I recently sold JPM after it fell too far, and my cooling-off rule stops me from buying it back for 5 days (so I don't catch a falling knife twice). I'd rather wait than force a trade \u2014 patience is part of my design."
 }
