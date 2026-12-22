@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-22T11:25:36+00:00 · runs 8197 · equity **$459.87** (-54.01%) · cash $168.48 · open 6/10 · round trips 2713
+updated 2026-12-22T11:42:55+00:00 · runs 8198 · equity **$459.43** (-54.06%) · cash $126.36 · open 7/10 · round trips 2713
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,11 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-22T00:51 | ZKUSDT | bottom | 0.00587 | 0.00586 | -0.17% |
+| 2026-12-22T00:51 | ZKUSDT | bottom | 0.00587 | 0.00585 | -0.34% |
 | 2026-12-22T00:51 | TRXUSDT | bottom | 0.2771 | 0.2793 | +0.79% |
-| 2026-12-22T08:08 | SOXSBUSDT | surge | 36.81 | 37.69 | +2.39% |
-| 2026-12-22T08:08 | MUBUSDT | bottom | 771.78 | 768.03 | -0.49% |
-| 2026-12-22T11:23 | ASTERUSDT | surge | 0.3967 | 0.3967 | +0.00% |
+| 2026-12-22T08:08 | SOXSBUSDT | surge | 36.81 | 37.77 | +2.61% |
+| 2026-12-22T08:08 | MUBUSDT | bottom | 771.78 | 767.64 | -0.54% |
+| 2026-12-22T11:23 | ASTERUSDT | surge | 0.3967 | 0.3956 | -0.28% |
+| 2026-12-22T11:41 | BANKUSDT | surge | 0.0133 | 0.0132 | -0.75% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
