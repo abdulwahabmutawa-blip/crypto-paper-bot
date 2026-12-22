@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-22T14:13:36+00:00 · runs 8207 · equity **$459.09** (-54.09%) · cash $166.60 · open 6/10 · round trips 2716
+updated 2026-12-22T14:30:19+00:00 · runs 8208 · equity **$457.98** (-54.20%) · cash $124.95 · open 7/10 · round trips 2716
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,11 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-22T00:51 | TRXUSDT | bottom | 0.2771 | 0.2786 | +0.54% |
-| 2026-12-22T08:08 | MUBUSDT | bottom | 771.78 | 761.13 | -1.38% |
-| 2026-12-22T11:23 | ASTERUSDT | surge | 0.3967 | 0.3919 | -1.21% |
-| 2026-12-22T13:05 | ALGOUSDT | surge | 0.103 | 0.103 | +0.00% |
-| 2026-12-22T14:12 | ENAUSDT | bottom | 0.1162 | 0.1166 | +0.34% |
+| 2026-12-22T00:51 | TRXUSDT | bottom | 0.2771 | 0.279 | +0.69% |
+| 2026-12-22T08:08 | MUBUSDT | bottom | 771.78 | 757.21 | -1.89% |
+| 2026-12-22T11:23 | ASTERUSDT | surge | 0.3967 | 0.3909 | -1.46% |
+| 2026-12-22T13:05 | ALGOUSDT | surge | 0.103 | 0.1023 | -0.68% |
+| 2026-12-22T14:12 | ENAUSDT | bottom | 0.1162 | 0.1176 | +1.20% |
+| 2026-12-22T14:28 | BARDUSDT | surge | 0.0806 | 0.0788 | -2.23% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
