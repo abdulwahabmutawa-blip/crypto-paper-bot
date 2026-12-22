@@ -1,9 +1,9 @@
 {
   "created": "2026-07-16",
   "starting_cash": 1000.0,
-  "holding": "CASH",
-  "units": 0.0,
-  "cash": 857.8755863104439,
+  "holding": "HD",
+  "units": 2.616432768295319,
+  "cash": 0.0,
   "bench_units": 1.3319835726361926,
   "trades": [
     {
@@ -321,6 +321,16 @@
       "units": 0,
       "value": 857.88,
       "reason": "Bounce harvested / nothing oversold \u2014 waiting in cash"
+    },
+    {
+      "date": "2026-12-22",
+      "action": "BUY",
+      "ticker": "HD",
+      "price": 327.47000122,
+      "units": 2.6164,
+      "value": 856.8,
+      "fee": 1.07,
+      "reason": "Most oversold mega-cap (z < -1.5) \u2014 buying the dip"
     }
   ],
   "history": [
@@ -993,18 +1003,12 @@
     },
     {
       "date": "2026-12-22",
-      "value": 857.88,
-      "bench": 969.06,
-      "holding": "CASH"
+      "value": 856.8,
+      "bench": 967.77,
+      "holding": "HD"
     }
   ],
   "intraday": [
-    {
-      "ts": "2026-11-21T09:04:50+00:00",
-      "value": 851.86,
-      "bench": 920.28,
-      "holding": "JPM"
-    },
     {
       "ts": "2026-11-21T09:21:50+00:00",
       "value": 851.86,
@@ -9998,14 +10002,21 @@
       "value": 857.88,
       "bench": 969.06,
       "holding": "CASH"
+    },
+    {
+      "ts": "2026-12-22T15:02:07+00:00",
+      "value": 856.8,
+      "bench": 967.77,
+      "holding": "HD"
     }
   ],
-  "last_updated_utc": "2026-12-22T14:45:25+00:00",
+  "last_updated_utc": "2026-12-22T15:02:07+00:00",
   "feed_delayed": false,
   "data_asof": "2026-12-22",
-  "costs_paid": 23.6715,
+  "costs_paid": 24.7438,
   "stopped": {
     "ticker": "JPM",
     "date": "2026-12-16"
-  }
+  },
+  "hwm": 327.4700012207031
 }
