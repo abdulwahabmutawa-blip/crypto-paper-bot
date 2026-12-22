@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-22T22:02:49+00:00 · runs 8232 · equity **$468.35** (-53.16%) · cash $0.00 · open 10/10 · round trips 2731
+updated 2026-12-22T22:19:36+00:00 · runs 8233 · equity **$470.97** (-52.90%) · cash $0.00 · open 10/10 · round trips 2731
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-22T00:51 | TRXUSDT | bottom | 0.2771 | 0.2821 | +1.80% |
-| 2026-12-22T08:08 | MUBUSDT | bottom | 771.78 | 777.79 | +0.78% |
-| 2026-12-22T11:23 | ASTERUSDT | surge | 0.3967 | 0.3999 | +0.81% |
-| 2026-12-22T20:54 | PEPEUSDT | surge | 4.01e-06 | 4.07e-06 | +1.50% |
-| 2026-12-22T21:10 | FLUXUSDT | surge | 0.039 | 0.0391 | +0.26% |
-| 2026-12-22T21:27 | CHZUSDT | surge | 0.00648 | 0.00661 | +2.01% |
-| 2026-12-22T21:27 | APTUSDT | surge | 0.3486 | 0.3539 | +1.52% |
-| 2026-12-22T21:44 | SHIBUSDT | surge | 3.23e-06 | 3.25e-06 | +0.62% |
-| 2026-12-22T22:01 | AEROUSDT | surge | 0.3952 | 0.3947 | -0.13% |
+| 2026-12-22T00:51 | TRXUSDT | bottom | 0.2771 | 0.2827 | +2.02% |
+| 2026-12-22T08:08 | MUBUSDT | bottom | 771.78 | 778.71 | +0.90% |
+| 2026-12-22T11:23 | ASTERUSDT | surge | 0.3967 | 0.4027 | +1.51% |
+| 2026-12-22T20:54 | PEPEUSDT | surge | 4.01e-06 | 4.09e-06 | +2.00% |
+| 2026-12-22T21:10 | FLUXUSDT | surge | 0.039 | 0.0397 | +1.79% |
+| 2026-12-22T21:27 | CHZUSDT | surge | 0.00648 | 0.00657 | +1.39% |
+| 2026-12-22T21:27 | APTUSDT | surge | 0.3486 | 0.3566 | +2.29% |
+| 2026-12-22T21:44 | SHIBUSDT | surge | 3.23e-06 | 3.28e-06 | +1.55% |
+| 2026-12-22T22:01 | AEROUSDT | surge | 0.3952 | 0.4028 | +1.92% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
