@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-23T11:59:57+00:00 · runs 8285 · equity **$459.06** (-54.09%) · cash $0.00 · open 10/10 · round trips 2760
+updated 2026-12-23T12:17:12+00:00 · runs 8286 · equity **$459.48** (-54.05%) · cash $0.00 · open 10/10 · round trips 2760
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -38,12 +38,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-22T21:44 | SHIBUSDT | surge | 3.23e-06 | 3.2e-06 | -0.93% |
 | 2026-12-22T23:46 | BNCBUSDT | surge | 2.97 | 2.94 | -1.01% |
-| 2026-12-23T06:51 | RWUSDUSDT | bottom | 0.9996 | 0.9998 | +0.02% |
-| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.0338 | -1.17% |
-| 2026-12-23T08:31 | FORMUSDT | surge | 0.1244 | 0.1264 | +1.61% |
-| 2026-12-23T08:31 | MUBARAKUSDT | surge | 0.02672 | 0.02648 | -0.90% |
-| 2026-12-23T10:28 | MINIMAXBUSDT | surge | 31.12 | 30.97 | -0.48% |
-| 2026-12-23T11:23 | JTOUSDT | surge | 0.1519 | 0.1514 | -0.33% |
-| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.87e-06 | +0.26% |
+| 2026-12-23T06:51 | RWUSDUSDT | bottom | 0.9996 | 0.9996 | +0.00% |
+| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.0337 | -1.46% |
+| 2026-12-23T08:31 | FORMUSDT | surge | 0.1244 | 0.1268 | +1.93% |
+| 2026-12-23T08:31 | MUBARAKUSDT | surge | 0.02672 | 0.02634 | -1.42% |
+| 2026-12-23T10:28 | MINIMAXBUSDT | surge | 31.12 | 30.92 | -0.64% |
+| 2026-12-23T11:23 | JTOUSDT | surge | 0.1519 | 0.1537 | +1.18% |
+| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.88e-06 | +0.52% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
