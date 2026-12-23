@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-23T19:29:46+00:00 · runs 8310 · equity **$461.48** (-53.85%) · cash $0.00 · open 10/10 · round trips 2767
+updated 2026-12-23T19:45:41+00:00 · runs 8311 · equity **$462.02** (-53.80%) · cash $0.00 · open 10/10 · round trips 2767
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-23T06:51 | RWUSDUSDT | bottom | 0.9996 | 0.9998 | +0.02% |
-| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.0337 | -1.46% |
-| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.89e-06 | +0.78% |
-| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4023 | -0.96% |
-| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.867 | +0.99% |
-| 2026-12-23T14:49 | 币安人生USDT | surge | 0.5479 | 0.5413 | -1.20% |
-| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 156.2 | -0.84% |
-| 2026-12-23T15:41 | MINIMAXBUSDT | surge | 32.04 | 31.96 | -0.25% |
+| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.0339 | -0.88% |
+| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.91e-06 | +1.30% |
+| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4019 | -1.06% |
+| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.87 | +1.07% |
+| 2026-12-23T14:49 | 币安人生USDT | surge | 0.5479 | 0.5425 | -0.99% |
+| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 155.96 | -1.00% |
+| 2026-12-23T15:41 | MINIMAXBUSDT | surge | 32.04 | 32 | -0.12% |
 | 2026-12-23T18:09 | ZILUSDT | surge | 0.000969 | 0.000958 | -1.14% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
