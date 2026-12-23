@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-23T16:00:17+00:00 · runs 8299 · equity **$461.57** (-53.84%) · cash $0.00 · open 10/10 · round trips 2766
+updated 2026-12-23T16:17:27+00:00 · runs 8300 · equity **$462.29** (-53.77%) · cash $0.00 · open 10/10 · round trips 2766
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-23T06:51 | RWUSDUSDT | bottom | 0.9996 | 0.9997 | +0.01% |
-| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.0338 | -1.17% |
+| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.034 | -0.58% |
 | 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.87e-06 | +0.26% |
-| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4031 | -0.76% |
-| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.827 | -0.05% |
-| 2026-12-23T14:49 | 币安人生USDT | surge | 0.5479 | 0.5481 | +0.04% |
-| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 158.41 | +0.56% |
-| 2026-12-23T15:24 | CUSDT | surge | 0.0501 | 0.0504 | +0.60% |
-| 2026-12-23T15:41 | MINIMAXBUSDT | surge | 32.04 | 31.79 | -0.78% |
+| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4018 | -1.08% |
+| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.85 | +0.55% |
+| 2026-12-23T14:49 | 币安人生USDT | surge | 0.5479 | 0.5454 | -0.46% |
+| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 158.74 | +0.77% |
+| 2026-12-23T15:24 | CUSDT | surge | 0.0501 | 0.0509 | +1.60% |
+| 2026-12-23T15:41 | MINIMAXBUSDT | surge | 32.04 | 31.85 | -0.59% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
