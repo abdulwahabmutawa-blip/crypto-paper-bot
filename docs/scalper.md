@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-24T01:49:05+00:00 · runs 8334 · equity **$463.09** (-53.69%) · cash $0.00 · open 10/10 · round trips 2770
+updated 2026-12-24T02:06:05+00:00 · runs 8335 · equity **$462.77** (-53.72%) · cash $0.00 · open 10/10 · round trips 2770
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-23T06:51 | RWUSDUSDT | bottom | 0.9996 | 0.9998 | +0.02% |
-| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.034 | -0.58% |
-| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.91e-06 | +1.30% |
-| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4008 | -1.33% |
-| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.838 | +0.24% |
-| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 155.76 | -1.12% |
-| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 95.11 | +0.13% |
-| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.71 | -0.68% |
-| 2026-12-24T01:47 | PLUMEUSDT | surge | 0.00833 | 0.00829 | -0.48% |
+| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.0341 | -0.29% |
+| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.9e-06 | +1.04% |
+| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4003 | -1.45% |
+| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.833 | +0.10% |
+| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 155.79 | -1.10% |
+| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 94.86 | -0.14% |
+| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.49 | -1.22% |
+| 2026-12-24T01:47 | PLUMEUSDT | surge | 0.00833 | 0.00831 | -0.24% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
