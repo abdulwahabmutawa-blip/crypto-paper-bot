@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-24T08:07:46+00:00 · runs 8358 · equity **$466.01** (-53.40%) · cash $0.00 · open 10/10 · round trips 2772
+updated 2026-12-24T08:23:22+00:00 · runs 8359 · equity **$467.30** (-53.27%) · cash $-0.00 · open 10/10 · round trips 2772
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.92e-06 | +1.55% |
-| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.403 | -0.79% |
-| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.858 | +0.76% |
-| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 156.24 | -0.82% |
-| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 95.45 | +0.48% |
-| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.56 | -1.05% |
-| 2026-12-24T01:47 | PLUMEUSDT | surge | 0.00833 | 0.00847 | +1.68% |
-| 2026-12-24T07:04 | 牛来USDT | surge | 0.03655 | 0.03678 | +0.63% |
-| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1123 | +0.72% |
+| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.93e-06 | +1.81% |
+| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4039 | -0.57% |
+| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.908 | +2.06% |
+| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 156.59 | -0.60% |
+| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 95.75 | +0.80% |
+| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.58 | -1.00% |
+| 2026-12-24T01:47 | PLUMEUSDT | surge | 0.00833 | 0.00855 | +2.64% |
+| 2026-12-24T07:04 | 牛来USDT | surge | 0.03655 | 0.0366 | +0.14% |
+| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1126 | +0.99% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
