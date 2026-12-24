@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-24T17:24:30+00:00 · runs 8390 · equity **$467.39** (-53.26%) · cash $0.00 · open 10/10 · round trips 2782
+updated 2026-12-24T17:41:09+00:00 · runs 8391 · equity **$467.71** (-53.23%) · cash $0.00 · open 10/10 · round trips 2782
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 96.51 | +1.60% |
-| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.8 | -0.46% |
-| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1105 | -0.90% |
-| 2026-12-24T11:54 | INJUSDT | surge | 5.325 | 5.251 | -1.39% |
-| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 101.74 | +0.74% |
-| 2026-12-24T13:02 | PROMUSDT | surge | 3.952 | 4.042 | +2.28% |
-| 2026-12-24T15:18 | CRVUSDT | surge | 0.1404 | 0.1369 | -2.49% |
+| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 96.24 | +1.32% |
+| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.68 | -0.76% |
+| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1106 | -0.81% |
+| 2026-12-24T11:54 | INJUSDT | surge | 5.325 | 5.259 | -1.24% |
+| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 101.78 | +0.78% |
+| 2026-12-24T13:02 | PROMUSDT | surge | 3.952 | 4.071 | +3.01% |
+| 2026-12-24T15:18 | CRVUSDT | surge | 0.1404 | 0.1372 | -2.28% |
 | 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.007 | +0.00% |
-| 2026-12-24T17:23 | BMNRBUSDT | surge | 13.85 | 13.86 | +0.07% |
+| 2026-12-24T17:23 | BMNRBUSDT | surge | 13.85 | 13.88 | +0.22% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
