@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-24T07:52:08+00:00 · runs 8357 · equity **$465.96** (-53.40%) · cash $0.00 · open 10/10 · round trips 2771
+updated 2026-12-24T08:07:46+00:00 · runs 8358 · equity **$466.01** (-53.40%) · cash $0.00 · open 10/10 · round trips 2772
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-535.93 · worst day $-50.94 · trades/day 25.2
+- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-535.31 · worst day $-50.94 · trades/day 25.2
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
 | surge | 2366 | 49% | -0.27% | 46% | 46% | 8% |
-| bottom | 405 | 46% | -0.30% | 41% | 41% | 18% |
+| bottom | 406 | 46% | -0.29% | 41% | 41% | 18% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-24T08:06 | LAYERUSDT | bottom | TIME | 24.0 | +1.50% | $+0.63 |
 | 2026-12-24T07:04 | RWUSDUSDT | bottom | TIME | 24.0 | -0.24% | $-0.10 |
 | 2026-12-24T01:47 | MINIMAXBUSDT | surge | TARGET | 10.0 | +2.75% | $+1.16 |
 | 2026-12-23T21:35 | ZILUSDT | surge | TARGET | 3.2 | +2.75% | $+1.17 |
@@ -30,20 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-23T11:40 | ASTERUSDT | surge | TIME | 24.0 | +0.53% | $+0.22 |
 | 2026-12-23T11:23 | BANKUSDT | bottom | STOP | 2.5 | -3.25% | $-1.32 |
 | 2026-12-23T10:28 | WLFIUSDT | surge | TARGET | 2.2 | +2.75% | $+1.14 |
-| 2026-12-23T08:31 | MIRAUSDT | bottom | TARGET | 0.2 | +2.75% | $+1.10 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-23T07:57 | LAYERUSDT | bottom | 0.0342 | 0.0349 | +2.05% |
-| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.91e-06 | +1.30% |
-| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4027 | -0.86% |
-| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.868 | +1.02% |
-| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 156.32 | -0.77% |
-| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 95.53 | +0.57% |
-| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.53 | -1.12% |
-| 2026-12-24T01:47 | PLUMEUSDT | surge | 0.00833 | 0.0085 | +2.04% |
-| 2026-12-24T07:04 | 牛来USDT | surge | 0.03655 | 0.03668 | +0.36% |
+| 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.92e-06 | +1.55% |
+| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.403 | -0.79% |
+| 2026-12-23T13:58 | PROMUSDT | surge | 3.829 | 3.858 | +0.76% |
+| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 156.24 | -0.82% |
+| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 95.45 | +0.48% |
+| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.56 | -1.05% |
+| 2026-12-24T01:47 | PLUMEUSDT | surge | 0.00833 | 0.00847 | +1.68% |
+| 2026-12-24T07:04 | 牛来USDT | surge | 0.03655 | 0.03678 | +0.63% |
+| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1123 | +0.72% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
