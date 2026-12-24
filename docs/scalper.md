@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-24T19:18:05+00:00 · runs 8397 · equity **$460.48** (-53.95%) · cash $-0.00 · open 10/10 · round trips 2788
+updated 2026-12-24T19:34:16+00:00 · runs 8398 · equity **$459.22** (-54.08%) · cash $-0.00 · open 10/10 · round trips 2788
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 94.92 | -0.07% |
+| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 94.86 | -0.14% |
 | 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.23 | -1.85% |
-| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 100.55 | -0.44% |
-| 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.0069 | -1.43% |
-| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 64.69 | -2.18% |
-| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1178 | -1.42% |
-| 2026-12-24T18:44 | STRKUSDT | surge | 0.06524 | 0.06527 | +0.05% |
-| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8003 | -1.22% |
-| 2026-12-24T19:00 | FRAXUSDT | surge | 0.3674 | 0.3648 | -0.71% |
+| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 100.51 | -0.48% |
+| 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.0068 | -2.86% |
+| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 64.9 | -1.86% |
+| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1175 | -1.67% |
+| 2026-12-24T18:44 | STRKUSDT | surge | 0.06524 | 0.06456 | -1.04% |
+| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.7975 | -1.57% |
+| 2026-12-24T19:00 | FRAXUSDT | surge | 0.3674 | 0.3645 | -0.79% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
