@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-24T15:36:38+00:00 · runs 8386 · equity **$469.64** (-53.04%) · cash $-0.00 · open 10/10 · round trips 2781
+updated 2026-12-24T15:53:36+00:00 · runs 8387 · equity **$469.90** (-53.01%) · cash $-0.00 · open 10/10 · round trips 2781
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 97.21 | +2.34% |
-| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.94 | -0.12% |
-| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1112 | -0.27% |
-| 2026-12-24T08:37 | BEAMXUSDT | surge | 0.003544 | 0.003501 | -1.21% |
+| 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 97.18 | +2.31% |
+| 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.9 | -0.22% |
+| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1108 | -0.63% |
+| 2026-12-24T08:37 | BEAMXUSDT | surge | 0.003544 | 0.003485 | -1.66% |
 | 2026-12-24T11:54 | INJUSDT | surge | 5.325 | 5.323 | -0.04% |
-| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 101.73 | +0.73% |
-| 2026-12-24T13:02 | PROMUSDT | surge | 3.952 | 4.038 | +2.18% |
-| 2026-12-24T15:18 | CRVUSDT | surge | 0.1404 | 0.1393 | -0.78% |
-| 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.0069 | -1.43% |
+| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 102.42 | +1.42% |
+| 2026-12-24T13:02 | PROMUSDT | surge | 3.952 | 4.046 | +2.38% |
+| 2026-12-24T15:18 | CRVUSDT | surge | 0.1404 | 0.1383 | -1.50% |
+| 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.007 | +0.00% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
