@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-24T10:44:18+00:00 · runs 8368 · equity **$468.21** (-53.18%) · cash $0.00 · open 10/10 · round trips 2775
+updated 2026-12-24T10:48:12+00:00 · runs 8369 · equity **$467.91** (-53.21%) · cash $0.00 · open 10/10 · round trips 2775
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,13 +37,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-23T11:40 | PEPEUSDT | bottom | 3.86e-06 | 3.93e-06 | +1.81% |
-| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4066 | +0.10% |
-| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 156.83 | -0.44% |
+| 2026-12-23T12:49 | ASTERUSDT | surge | 0.4062 | 0.4064 | +0.05% |
+| 2026-12-23T15:06 | SPCXBUSDT | surge | 157.53 | 156.88 | -0.41% |
 | 2026-12-23T20:16 | NBISBUSDT | surge | 94.99 | 95.83 | +0.88% |
 | 2026-12-23T21:35 | DRAMBUSDT | surge | 40.99 | 40.54 | -1.10% |
-| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.1125 | +0.90% |
-| 2026-12-24T08:37 | BEAMXUSDT | surge | 0.003544 | 0.003479 | -1.83% |
-| 2026-12-24T09:24 | SENTUSDT | surge | 0.02812 | 0.02855 | +1.53% |
-| 2026-12-24T10:27 | 牛来USDT | surge | 0.03735 | 0.03685 | -1.34% |
+| 2026-12-24T08:06 | ARBUSDT | surge | 0.1115 | 0.112 | +0.45% |
+| 2026-12-24T08:37 | BEAMXUSDT | surge | 0.003544 | 0.00348 | -1.81% |
+| 2026-12-24T09:24 | SENTUSDT | surge | 0.02812 | 0.02854 | +1.49% |
+| 2026-12-24T10:27 | 牛来USDT | surge | 0.03735 | 0.03676 | -1.58% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
