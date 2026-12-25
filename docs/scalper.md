@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-25T20:45:08+00:00 · runs 8491 · equity **$458.00** (-54.20%) · cash $41.16 · open 9/10 · round trips 2808
+updated 2026-12-25T21:01:32+00:00 · runs 8492 · equity **$457.24** (-54.28%) · cash $41.16 · open 9/10 · round trips 2808
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.267 | -1.65% |
-| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.357 | +0.68% |
-| 2026-12-25T10:58 | GIGGLEUSDT | surge | 19.76 | 19.47 | -1.47% |
-| 2026-12-25T14:57 | SOXLBUSDT | bottom | 37.97 | 38.15 | +0.47% |
-| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 139.9 | +0.51% |
-| 2026-12-25T18:32 | ONDOUSDT | bottom | 0.1573 | 0.1577 | +0.25% |
+| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.259 | -2.00% |
+| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.348 | +0.01% |
+| 2026-12-25T10:58 | GIGGLEUSDT | surge | 19.76 | 19.48 | -1.42% |
+| 2026-12-25T14:57 | SOXLBUSDT | bottom | 37.97 | 38.16 | +0.50% |
+| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 140 | +0.58% |
+| 2026-12-25T18:32 | ONDOUSDT | bottom | 0.1573 | 0.158 | +0.45% |
 | 2026-12-25T20:27 | BATUSDT | surge | 0.0696 | 0.07 | +0.57% |
-| 2026-12-25T20:43 | ATUSDT | surge | 0.0511 | 0.0516 | +0.98% |
+| 2026-12-25T20:43 | ATUSDT | surge | 0.0511 | 0.051 | -0.20% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
