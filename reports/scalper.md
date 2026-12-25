@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-25T02:19:20+00:00 · runs 8424 · equity **$464.18** (-53.58%) · cash $0.00 · open 10/10 · round trips 2792
+updated 2026-12-25T02:35:11+00:00 · runs 8425 · equity **$464.17** (-53.58%) · cash $0.00 · open 10/10 · round trips 2792
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 102.16 | +1.16% |
+| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 102.14 | +1.14% |
 | 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.007 | +0.00% |
 | 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 66.14 | +0.02% |
-| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1204 | +0.75% |
-| 2026-12-24T18:44 | STRKUSDT | surge | 0.06524 | 0.06546 | +0.34% |
-| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8163 | +0.75% |
-| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.08 | -1.07% |
-| 2026-12-25T01:30 | PUMPUSDT | surge | 0.003183 | 0.003221 | +1.19% |
-| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.3 | -0.22% |
+| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1201 | +0.50% |
+| 2026-12-24T18:44 | STRKUSDT | surge | 0.06524 | 0.06548 | +0.37% |
+| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.816 | +0.72% |
+| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.1 | -1.01% |
+| 2026-12-25T01:30 | PUMPUSDT | surge | 0.003183 | 0.003218 | +1.10% |
+| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.306 | +0.04% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
