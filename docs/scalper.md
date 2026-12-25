@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-25T14:10:41+00:00 · runs 8469 · equity **$462.06** (-53.79%) · cash $0.00 · open 10/10 · round trips 2800
+updated 2026-12-25T14:26:31+00:00 · runs 8470 · equity **$461.47** (-53.85%) · cash $0.00 · open 10/10 · round trips 2800
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 66.35 | +0.33% |
-| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1191 | -0.33% |
-| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8213 | +1.37% |
-| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.47 | -0.03% |
-| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.279 | -1.13% |
-| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.3559 | +0.59% |
-| 2026-12-25T10:58 | GIGGLEUSDT | surge | 19.76 | 19.81 | +0.25% |
-| 2026-12-25T13:53 | ALLOUSDT | surge | 0.1785 | 0.1774 | -0.62% |
-| 2026-12-25T14:09 | HOMEUSDT | surge | 0.00913 | 0.0091 | -0.33% |
+| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 66.06 | -0.11% |
+| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1189 | -0.50% |
+| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8219 | +1.44% |
+| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.61 | +0.35% |
+| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.269 | -1.56% |
+| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.362 | +1.05% |
+| 2026-12-25T10:58 | GIGGLEUSDT | surge | 19.76 | 19.69 | -0.35% |
+| 2026-12-25T13:53 | ALLOUSDT | surge | 0.1785 | 0.1773 | -0.67% |
+| 2026-12-25T14:09 | HOMEUSDT | surge | 0.00913 | 0.00905 | -0.88% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
