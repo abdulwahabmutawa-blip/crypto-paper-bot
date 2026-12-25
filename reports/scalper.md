@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-25T19:06:36+00:00 · runs 8485 · equity **$456.64** (-54.34%) · cash $81.64 · open 8/10 · round trips 2807
+updated 2026-12-25T19:23:01+00:00 · runs 8486 · equity **$456.96** (-54.30%) · cash $81.64 · open 8/10 · round trips 2807
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.49 | +0.03% |
-| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.262 | -1.87% |
-| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.3351 | -0.95% |
-| 2026-12-25T10:58 | GIGGLEUSDT | surge | 19.76 | 19.54 | -1.11% |
-| 2026-12-25T14:57 | SOXLBUSDT | bottom | 37.97 | 38.16 | +0.50% |
-| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 139.95 | +0.55% |
-| 2026-12-25T18:32 | ONDOUSDT | bottom | 0.1573 | 0.1571 | -0.13% |
+| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.56 | +0.21% |
+| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.265 | -1.74% |
+| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.3344 | -1.00% |
+| 2026-12-25T10:58 | GIGGLEUSDT | surge | 19.76 | 19.6 | -0.81% |
+| 2026-12-25T14:57 | SOXLBUSDT | bottom | 37.97 | 38.17 | +0.53% |
+| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 139.97 | +0.56% |
+| 2026-12-25T18:32 | ONDOUSDT | bottom | 0.1573 | 0.1573 | +0.00% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
