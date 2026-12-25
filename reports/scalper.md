@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-25T04:45:47+00:00 · runs 8434 · equity **$461.15** (-53.89%) · cash $0.00 · open 10/10 · round trips 2792
+updated 2026-12-25T05:03:08+00:00 · runs 8435 · equity **$462.04** (-53.80%) · cash $0.00 · open 10/10 · round trips 2792
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 102.01 | +1.01% |
+| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 102.13 | +1.13% |
 | 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.0069 | -1.43% |
-| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 65.76 | -0.56% |
-| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1203 | +0.67% |
-| 2026-12-24T18:44 | STRKUSDT | surge | 0.06524 | 0.06502 | -0.34% |
-| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8111 | +0.11% |
-| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.21 | -0.72% |
-| 2026-12-25T01:30 | PUMPUSDT | surge | 0.003183 | 0.003118 | -2.04% |
-| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.281 | -1.04% |
+| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 65.91 | -0.33% |
+| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.12 | +0.42% |
+| 2026-12-24T18:44 | STRKUSDT | surge | 0.06524 | 0.06598 | +1.13% |
+| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8113 | +0.14% |
+| 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.2 | -0.75% |
+| 2026-12-25T01:30 | PUMPUSDT | surge | 0.003183 | 0.00313 | -1.67% |
+| 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.286 | -0.82% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
