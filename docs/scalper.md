@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-25T07:51:47+00:00 · runs 8445 · equity **$463.68** (-53.63%) · cash $0.00 · open 10/10 · round trips 2794
+updated 2026-12-25T08:08:39+00:00 · runs 8446 · equity **$464.44** (-53.56%) · cash $0.00 · open 10/10 · round trips 2794
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 103.15 | +2.14% |
+| 2026-12-24T11:54 | COINBUSDT | surge | 100.99 | 103.03 | +2.02% |
 | 2026-12-24T15:18 | WLFIUSDT | surge | 0.007 | 0.0071 | +1.43% |
-| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 66.36 | +0.35% |
-| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.1209 | +1.17% |
-| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8155 | +0.65% |
+| 2026-12-24T17:55 | MSTRBUSDT | surge | 66.13 | 66.75 | +0.94% |
+| 2026-12-24T18:28 | XLMUSDT | surge | 0.1195 | 0.121 | +1.26% |
+| 2026-12-24T18:44 | XRPUSDT | surge | 0.8102 | 0.8203 | +1.25% |
 | 2026-12-24T20:37 | SOXSBUSDT | surge | 37.48 | 37.38 | -0.27% |
 | 2026-12-25T02:02 | ORDIUSDT | surge | 2.305 | 2.306 | +0.04% |
-| 2026-12-25T06:42 | NIGHTUSDT | surge | 0.03852 | 0.03907 | +1.43% |
-| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.3643 | +1.22% |
+| 2026-12-25T06:42 | NIGHTUSDT | surge | 0.03852 | 0.039 | +1.25% |
+| 2026-12-25T07:33 | RAYUSDT | surge | 1.3479 | 1.3766 | +2.13% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
