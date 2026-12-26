@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-26T06:45:55+00:00 · runs 8529 · equity **$451.48** (-54.85%) · cash $119.78 · open 7/10 · round trips 2818
+updated 2026-12-26T07:01:42+00:00 · runs 8530 · equity **$451.24** (-54.88%) · cash $79.85 · open 8/10 · round trips 2818
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,11 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-25T14:57 | SOXLBUSDT | bottom | 37.97 | 37.93 | -0.11% |
-| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 140.06 | +0.63% |
-| 2026-12-25T18:32 | ONDOUSDT | bottom | 0.1573 | 0.1557 | -1.02% |
-| 2026-12-25T21:32 | MAGICUSDT | surge | 0.0796 | 0.0792 | -0.50% |
-| 2026-12-25T23:17 | TIAUSDT | surge | 0.2507 | 0.2469 | -1.52% |
-| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.02803 | +0.11% |
+| 2026-12-25T14:57 | SOXLBUSDT | bottom | 37.97 | 37.88 | -0.24% |
+| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 140.17 | +0.70% |
+| 2026-12-25T18:32 | ONDOUSDT | bottom | 0.1573 | 0.1556 | -1.08% |
+| 2026-12-25T21:32 | MAGICUSDT | surge | 0.0796 | 0.0788 | -1.01% |
+| 2026-12-25T23:17 | TIAUSDT | surge | 0.2507 | 0.2468 | -1.56% |
+| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.02808 | +0.29% |
+| 2026-12-26T07:00 | ZKCUSDT | surge | 0.01973 | 0.01971 | -0.10% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
