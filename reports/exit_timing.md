@@ -1,6 +1,6 @@
 # Exit timing — the bot grading its own exits
 
-updated 2026-12-26T16:29:19+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
+updated 2026-12-26T16:45:18+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
 
 | verdict | n |
 |---|---|
@@ -28,7 +28,7 @@ updated 2026-12-26T16:29:19+00:00 · 47 exits audited · early/late line ±3% ·
 - book since inception (08-15, $40 stake): **-66.4%** — trading P&L only (-$26.55 over 47 closed trades), deposits excluded
 - account balance: $33.15 (of which **+$19.70 is deposited capital, not profit** — inferred as balance minus stake minus P&L; deposits are not tracked anywhere yet)
 - BTC since inception: -21.8% (book gap **-44.6pp**) · last 24h -1.1%
-- ETH since inception: -16.3% (book gap **-50.1pp**) · last 24h -0.8%
+- ETH since inception: -16.2% (book gap **-50.1pp**) · last 24h -0.8%
 
 ## Alpha by regime (book minus BTC, daily, paired)
 
