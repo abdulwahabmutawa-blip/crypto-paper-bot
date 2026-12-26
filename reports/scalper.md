@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-26T04:39:48+00:00 · runs 8521 · equity **$453.47** (-54.65%) · cash $81.61 · open 8/10 · round trips 2816
+updated 2026-12-26T04:55:34+00:00 · runs 8522 · equity **$453.11** (-54.69%) · cash $81.61 · open 8/10 · round trips 2816
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,11 +37,11 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-25T14:57 | SOXLBUSDT | bottom | 37.97 | 37.85 | -0.32% |
-| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 139.6 | +0.29% |
+| 2026-12-25T15:44 | NVDABUSDT | bottom | 139.19 | 139.68 | +0.35% |
 | 2026-12-25T18:32 | ONDOUSDT | bottom | 0.1573 | 0.1555 | -1.14% |
-| 2026-12-25T21:32 | MAGICUSDT | surge | 0.0796 | 0.0787 | -1.13% |
-| 2026-12-25T23:17 | TIAUSDT | surge | 0.2507 | 0.246 | -1.87% |
-| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.02805 | +0.18% |
-| 2026-12-26T04:38 | TOWNSUSDT | surge | 0.000683 | 0.000683 | +0.00% |
+| 2026-12-25T21:32 | MAGICUSDT | surge | 0.0796 | 0.0785 | -1.38% |
+| 2026-12-25T23:17 | TIAUSDT | surge | 0.2507 | 0.2459 | -1.91% |
+| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.028 | +0.00% |
+| 2026-12-26T04:38 | TOWNSUSDT | surge | 0.000683 | 0.00068 | -0.44% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
