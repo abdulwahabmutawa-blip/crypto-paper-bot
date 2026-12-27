@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-27T06:34:40+00:00 · runs 8620 · equity **$443.51** (-55.65%) · cash $160.18 · open 6/10 · round trips 2843
+updated 2026-12-27T06:49:56+00:00 · runs 8621 · equity **$443.30** (-55.67%) · cash $160.18 · open 6/10 · round trips 2843
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,9 +37,9 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-26T11:22 | CAKEUSDT | surge | 1.535 | 1.525 | -0.65% |
-| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5699 | +0.02% |
-| 2026-12-27T00:47 | COWUSDT | bottom | 0.1105 | 0.1103 | -0.18% |
-| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01851 | +1.04% |
-| 2026-12-27T04:31 | NIGHTUSDT | surge | 0.03936 | 0.03893 | -1.09% |
+| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5701 | +0.05% |
+| 2026-12-27T00:47 | COWUSDT | bottom | 0.1105 | 0.1097 | -0.72% |
+| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01848 | +0.87% |
+| 2026-12-27T04:31 | NIGHTUSDT | surge | 0.03936 | 0.03898 | -0.97% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
