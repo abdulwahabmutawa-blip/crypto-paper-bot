@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-27T14:21:26+00:00 · runs 8648 · equity **$442.76** (-55.72%) · cash $-0.00 · open 10/10 · round trips 2848
+updated 2026-12-27T14:36:40+00:00 · runs 8649 · equity **$443.24** (-55.68%) · cash $-0.00 · open 10/10 · round trips 2848
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5743 | +0.79% |
-| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01841 | +0.49% |
-| 2026-12-27T04:31 | NIGHTUSDT | surge | 0.03936 | 0.03897 | -0.99% |
-| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003473 | +0.67% |
-| 2026-12-27T08:05 | BARDUSDT | surge | 0.0863 | 0.0855 | -0.93% |
-| 2026-12-27T09:29 | CRCLBUSDT | surge | 48.29 | 48.16 | -0.27% |
-| 2026-12-27T12:03 | ALLOUSDT | surge | 0.1815 | 0.1798 | -0.94% |
-| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 42.76 | +0.26% |
-| 2026-12-27T13:50 | ZILUSDT | surge | 0.001034 | 0.001038 | +0.39% |
+| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5758 | +1.05% |
+| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01846 | +0.76% |
+| 2026-12-27T04:31 | NIGHTUSDT | surge | 0.03936 | 0.0393 | -0.15% |
+| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003479 | +0.84% |
+| 2026-12-27T08:05 | BARDUSDT | surge | 0.0863 | 0.0852 | -1.27% |
+| 2026-12-27T09:29 | CRCLBUSDT | surge | 48.29 | 48.18 | -0.23% |
+| 2026-12-27T12:03 | ALLOUSDT | surge | 0.1815 | 0.1807 | -0.44% |
+| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 42.71 | +0.14% |
+| 2026-12-27T13:50 | ZILUSDT | surge | 0.001034 | 0.001034 | +0.00% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
