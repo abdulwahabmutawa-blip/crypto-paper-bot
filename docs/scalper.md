@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-27T01:52:23+00:00 · runs 8601 · equity **$443.30** (-55.67%) · cash $156.41 · open 6/10 · round trips 2841
+updated 2026-12-27T02:08:22+00:00 · runs 8602 · equity **$442.89** (-55.71%) · cash $156.41 · open 6/10 · round trips 2841
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.02794 | -0.21% |
-| 2026-12-26T11:22 | CAKEUSDT | surge | 1.535 | 1.524 | -0.72% |
-| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5666 | -0.56% |
-| 2026-12-26T18:51 | GUNUSDT | bottom | 0.001062 | 0.001092 | +2.82% |
-| 2026-12-27T00:47 | COWUSDT | bottom | 0.1105 | 0.1102 | -0.27% |
+| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.02792 | -0.29% |
+| 2026-12-26T11:22 | CAKEUSDT | surge | 1.535 | 1.523 | -0.78% |
+| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5657 | -0.72% |
+| 2026-12-26T18:51 | GUNUSDT | bottom | 0.001062 | 0.00109 | +2.64% |
+| 2026-12-27T00:47 | COWUSDT | bottom | 0.1105 | 0.1096 | -0.81% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
