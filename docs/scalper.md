@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-27T00:00:17+00:00 · runs 8594 · equity **$441.18** (-55.88%) · cash $115.77 · open 7/10 · round trips 2838
+updated 2026-12-27T00:16:19+00:00 · runs 8595 · equity **$440.96** (-55.90%) · cash $154.22 · open 6/10 · round trips 2839
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-557.99 · worst day $-50.94 · trades/day 25.3
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-559.28 · worst day $-50.94 · trades/day 25.1
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2428 | 49% | -0.29% | 46% | 47% | 8% |
+| surge | 2429 | 48% | -0.29% | 46% | 47% | 8% |
 | bottom | 410 | 46% | -0.29% | 40% | 41% | 19% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-27T00:15 | BEAMXUSDT | surge | STOP | 6.5 | -3.25% | $-1.29 |
 | 2026-12-26T22:22 | TAOUSDT | surge | STOP | 2.5 | -3.25% | $-1.29 |
 | 2026-12-26T21:34 | GRAMUSDT | surge | STOP | 2.0 | -3.25% | $-1.29 |
 | 2026-12-26T21:34 | CRVUSDT | surge | STOP | 8.0 | -3.25% | $-1.31 |
@@ -30,17 +31,15 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-26T15:00 | SOXLBUSDT | bottom | TIME | 24.0 | -0.14% | $-0.06 |
 | 2026-12-26T14:27 | IOUSDT | surge | STOP | 0.2 | -3.25% | $-1.31 |
 | 2026-12-26T11:22 | VANAUSDT | surge | TARGET | 0.0 | +2.75% | $+1.08 |
-| 2026-12-26T11:22 | MAGICUSDT | surge | TARGET | 13.5 | +2.75% | $+1.15 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.0278 | -0.71% |
-| 2026-12-26T11:22 | CAKEUSDT | surge | 1.535 | 1.517 | -1.17% |
-| 2026-12-26T15:56 | AIGENSYNUSDT | bottom | 0.01192 | 0.01214 | +1.85% |
-| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5706 | +0.14% |
-| 2026-12-26T17:31 | BEAMXUSDT | surge | 0.003453 | 0.003361 | -2.66% |
-| 2026-12-26T18:51 | GUNUSDT | bottom | 0.001062 | 0.001068 | +0.56% |
+| 2026-12-26T03:28 | KAVAUSDT | surge | 0.028 | 0.02788 | -0.43% |
+| 2026-12-26T11:22 | CAKEUSDT | surge | 1.535 | 1.52 | -0.98% |
+| 2026-12-26T15:56 | AIGENSYNUSDT | bottom | 0.01192 | 0.01208 | +1.34% |
+| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.569 | -0.14% |
+| 2026-12-26T18:51 | GUNUSDT | bottom | 0.001062 | 0.001071 | +0.85% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
