@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-27T08:06:30+00:00 · runs 8626 · equity **$444.54** (-55.55%) · cash $40.05 · open 9/10 · round trips 2843
+updated 2026-12-27T08:21:48+00:00 · runs 8627 · equity **$443.49** (-55.65%) · cash $40.05 · open 9/10 · round trips 2843
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,12 +37,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-26T11:22 | CAKEUSDT | surge | 1.535 | 1.525 | -0.65% |
-| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5735 | +0.65% |
-| 2026-12-27T00:47 | COWUSDT | bottom | 0.1105 | 0.1104 | -0.09% |
-| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01871 | +2.13% |
-| 2026-12-27T04:31 | NIGHTUSDT | surge | 0.03936 | 0.03888 | -1.22% |
-| 2026-12-27T07:19 | PIXELUSDT | surge | 0.00263 | 0.00266 | +1.14% |
-| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.00345 | +0.00% |
-| 2026-12-27T08:05 | BARDUSDT | surge | 0.0863 | 0.0861 | -0.23% |
+| 2026-12-26T15:56 | SUIUSDT | bottom | 0.5698 | 0.5744 | +0.81% |
+| 2026-12-27T00:47 | COWUSDT | bottom | 0.1105 | 0.1105 | +0.00% |
+| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01874 | +2.29% |
+| 2026-12-27T04:31 | NIGHTUSDT | surge | 0.03936 | 0.03881 | -1.40% |
+| 2026-12-27T07:19 | PIXELUSDT | surge | 0.00263 | 0.00263 | +0.00% |
+| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003407 | -1.25% |
+| 2026-12-27T08:05 | BARDUSDT | surge | 0.0863 | 0.0857 | -0.70% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
