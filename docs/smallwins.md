@@ -1,6 +1,6 @@
 # Small-wins lab — paper study (owner request 2026-09-04)
 
-updated 2026-12-27T19:47:51+00:00 · runs 8734 · open 492 · resolved 20000 · cost 0.25%/RT
+updated 2026-12-27T20:03:16+00:00 · runs 8735 · open 491 · resolved 20000 · cost 0.25%/RT
 
 PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst day > -3 units.
 
@@ -47,8 +47,8 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | dip_large|t4|s2|h24 | 483 | 9 | 53.7 | 31% | 38% | -0.40% | 30% | 68% | 2% | -57.0% | fail |
 | calm_dip|t1.5|s1.5|h8 | 46 | 5 | 9.2 | 39% | 58% | -0.40% | 37% | 43% | 20% | -24.7% | fail |
 | dip_large|t3|s3|h24 | 430 | 9 | 47.8 | 47% | 54% | -0.40% | 46% | 50% | 3% | -64.1% | fail |
-| dip_large|t3|s2|h12 | 502 | 9 | 55.8 | 37% | 45% | -0.40% | 35% | 61% | 5% | -65.2% | fail |
 | dip_large|t1.5|s1|h8 | 660 | 9 | 73.3 | 34% | 50% | -0.41% | 33% | 66% | 0% | -63.7% | fail |
+| dip_large|t3|s2|h12 | 501 | 9 | 55.7 | 37% | 45% | -0.41% | 35% | 61% | 5% | -65.2% | fail |
 | ignition|t3|s4|h48 | 50 | 8 | 6.2 | 50% | 61% | -0.41% | 40% | 34% | 26% | -27.0% | fail |
 | ignition|t1.5|s1.5|h8 | 104 | 8 | 13.0 | 40% | 58% | -0.41% | 37% | 47% | 16% | -27.8% | fail |
 | dip_large|t1|s1|h6 | 689 | 9 | 76.6 | 42% | 62% | -0.42% | 41% | 58% | 0% | -70.5% | fail |
@@ -57,7 +57,7 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | momentum|t2|s2|h8 | 451 | 8 | 56.4 | 44% | 56% | -0.43% | 42% | 50% | 8% | -51.7% | fail |
 | dip_large|t1.5|s1.5|h8 | 597 | 9 | 66.3 | 44% | 58% | -0.44% | 43% | 56% | 2% | -63.8% | fail |
 | calm_dip|t3|s3|h24 | 41 | 6 | 6.8 | 49% | 54% | -0.44% | 39% | 46% | 15% | -38.1% | fail |
-| dip_large|t2|s2|h8 | 534 | 9 | 59.3 | 45% | 56% | -0.46% | 43% | 54% | 4% | -64.0% | fail |
+| dip_large|t2|s2|h8 | 535 | 9 | 59.4 | 45% | 56% | -0.46% | 43% | 53% | 4% | -64.0% | fail |
 | ignition|t4|s2|h24 | 73 | 8 | 9.1 | 29% | 38% | -0.50% | 22% | 60% | 18% | -41.3% | fail |
 | momentum|t4|s2|h24 | 377 | 8 | 47.1 | 30% | 38% | -0.51% | 26% | 66% | 7% | -58.0% | fail |
 | ignition|t3|s2|h12 | 84 | 7 | 12.0 | 31% | 45% | -0.53% | 25% | 50% | 25% | -44.3% | fail |
