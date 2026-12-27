@@ -1,25 +1,26 @@
-# Fleet Status — 2026-12-26 UTC
+# Fleet Status — 2026-12-27 UTC
 
 | Bot | Holds | Window change | Value |
 |---|---|---|---|
 | crypto (BTC tide gauge v4) | CASH | No trade, unchanged | $1,027.21 |
-| meanrev | HD | No trade, value flat | $870.20 |
+| meanrev | HD | No trade; price pinned to last trading day (market closed for weekend) | $870.20 |
 | sentiment (Watcher + sentinel_trader) | CASH | Unchanged, R1-frozen since 10-12 | $726.83 |
-| scalper | 8/10 seats | 6 seats rotated; 2 seats sit in cash; equity down | $453.11 (vs $458.06) |
-| smallwins lab (research sim, no capital) | — | Open observations 461→740; runs 8,543→8,592 | n/a |
+| scalper | 6/10 seats | 8→6 seats filled; more cash parked; equity down | $442.93 (vs $453.11) |
+| smallwins lab (research sim, no capital) | — | Open observations 740→569; runs 8,592→8,684 | n/a |
 | Watcher (sentinel, no capital) | — | Grok risk scan unchanged, still stale | n/a |
 
 ## Changed
-- **scalper**: 6 of 10 seats turned over (new: NVDABUSDT, ONDOUSDT, MAGICUSDT, TIAUSDT, KAVAUSDT, TOWNSUSDT). Only 8/10 seats are filled — 2 sit in cash ($81.61 of the $453.11 total), down from the usual 10/10. **TVKUSDT** still the same stuck entry, open since 09-12. Equity $458.06 → $453.11 (-$4.95).
-- **smallwins**: open observations 461 → 740 (+279); runs 8,543 → 8,592 (+49); resolved stays capped at 20,000.
-- **crypto, meanrev, sentiment**: no position changes — crypto/sentiment flat CASH, meanrev still holding HD with no new trade.
-- Cycle cadence: 50 cycle commits, ~16-17 min apart. One gap of **~53 min** (12-25 16:02→16:56 UTC, ~3 missed cycles). No error/exception/skip terms in any commit message.
+- **scalper**: seat count dropped from 8/10 to 6/10 (cash up $81.61 → $160.18). Open names now TVKUSDT, CAKEUSDT, SUIUSDT, COWUSDT, ZKCUSDT, NIGHTUSDT — full turnover except TVKUSDT. Equity $453.11 → $442.93 (-$10.18).
+- **TVKUSDT** still the same stuck entry, open since 09-12 (now 3.5+ months).
+- **smallwins**: open observations 740 → 569 (-171, normal resolve/cap churn); runs 8,592 → 8,684 (+92); resolved capped at 20,000.
+- **crypto, meanrev, sentiment**: no position changes.
+- Cycle cadence: 50 commits reachable, ~15 min apart, no gaps >20 min. No error/fail/skip/exception terms in any commit message.
+- `btc_execution_watch`: still NO_TRADE/observation-only, latest sample 05:04 UTC, nothing qualified.
 
 ## Needs a look
-- **This checkout's git history only reaches back to 2026-12-25 15:15 UTC** (shallow clone, 50-commit depth) — about 13.8h, not the full 24h this digest is supposed to cover. All "window change" figures above compare against that earliest available commit, not a true 24h-ago baseline.
-- **scalper is at 8/10 seats**, not the usual 10/10, with $81.61 sitting in cash — unclear from the data alone whether that's just no qualifying setups right now or a logic issue; worth a look.
-- **scalper's TVKUSDT position** (shape "surge") still open since **2026-09-12** — over 3.5 months — against the bot's stated +3%/-3%/24h protocol. Still stuck, not resolved.
-- **scalper equity** ($453.11) remains below the R1 hard-stop reference floor ($750 per kill_criteria.md) — no retirement action taken (known open item, human call).
+- **This checkout's git history only reaches back to 2026-12-26 16:30 UTC** (shallow clone, 50-commit depth) — ~12.5h, not the full 24h this digest covers. Window-change figures above are vs yesterday's STATUS.md baseline, not a verified 24h-ago commit.
+- **scalper dropped to 6/10 seats** (was 8/10 yesterday) with $160.18 now in cash — unclear from data alone whether this is lack of qualifying setups or a logic issue; worth a look.
+- **scalper equity** ($442.93) remains below the R1 hard-stop reference floor ($750 per kill_criteria.md) — no retirement action taken (known open item, human call).
 - **sentiment** remains R1-frozen in CASH at $726.83 since 10-12; un-freeze or formal retirement still undecided.
-- **Watcher's Grok risk scan** (`data/sentinel_verdict.json`) and `data/social_radar_state.json`: both still last-dated 2026-10-20 — ~67 days stale, unchanged.
+- **Watcher's Grok risk scan** (`data/sentinel_verdict.json`) and `data/social_radar_state.json`: both still last-dated 2026-10-20 — ~68 days stale, unchanged.
 - **Scheduled-task roster mismatch** (recurring, unresolved from prior digests): this digest's stored prompt describes a 9-bot fleet (trend, regime, congress, meanrev, commodity, allweather, hype, Hunter, Watcher). Per CLAUDE.md and actual cycle commits, the live paper fleet is 4 books — crypto, meanrev, sentiment, scalper — plus non-capital utilities. Worth updating the scheduled task's prompt to match.
