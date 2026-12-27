@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-27T22:23:55+00:00 · runs 8675 · equity **$439.46** (-56.05%) · cash $0.00 · open 10/10 · round trips 2853
+updated 2026-12-27T22:40:22+00:00 · runs 8676 · equity **$436.27** (-56.37%) · cash $0.00 · open 10/10 · round trips 2853
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01818 | -0.76% |
-| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003428 | -0.64% |
-| 2026-12-27T09:29 | CRCLBUSDT | surge | 48.29 | 48.05 | -0.50% |
-| 2026-12-27T12:03 | ALLOUSDT | surge | 0.1815 | 0.1779 | -1.98% |
-| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 42.13 | -1.22% |
-| 2026-12-27T16:40 | 牛来USDT | surge | 0.03716 | 0.03674 | -1.13% |
-| 2026-12-27T19:14 | BCHUSDT | surge | 189.2 | 187.3 | -1.00% |
-| 2026-12-27T20:47 | PUMPUSDT | surge | 0.003417 | 0.003394 | -0.67% |
-| 2026-12-27T21:48 | SOXLBUSDT | surge | 39.21 | 39.07 | -0.36% |
+| 2026-12-27T02:23 | ZKCUSDT | bottom | 0.01832 | 0.01793 | -2.13% |
+| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003395 | -1.59% |
+| 2026-12-27T09:29 | CRCLBUSDT | surge | 48.29 | 47.71 | -1.20% |
+| 2026-12-27T12:03 | ALLOUSDT | surge | 0.1815 | 0.177 | -2.48% |
+| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.71 | -2.20% |
+| 2026-12-27T16:40 | 牛来USDT | surge | 0.03716 | 0.03606 | -2.96% |
+| 2026-12-27T19:14 | BCHUSDT | surge | 189.2 | 185.6 | -1.90% |
+| 2026-12-27T20:47 | PUMPUSDT | surge | 0.003417 | 0.003378 | -1.14% |
+| 2026-12-27T21:48 | SOXLBUSDT | surge | 39.21 | 38.94 | -0.69% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
