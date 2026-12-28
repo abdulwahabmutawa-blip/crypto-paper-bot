@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-28T03:45:55+00:00 · runs 8695 · equity **$432.55** (-56.74%) · cash $115.48 · open 7/10 · round trips 2865
+updated 2026-12-28T04:02:04+00:00 · runs 8696 · equity **$433.21** (-56.68%) · cash $76.99 · open 8/10 · round trips 2865
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,11 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003404 | -1.33% |
-| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.72 | -2.18% |
-| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1025 | +0.99% |
-| 2026-12-28T01:19 | MIRAUSDT | bottom | 0.0252 | 0.02485 | -1.39% |
-| 2026-12-28T02:07 | SOXSBUSDT | surge | 39.1 | 38.8 | -0.77% |
-| 2026-12-28T03:44 | EULUSDT | bottom | 0.68 | 0.681 | +0.15% |
+| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.00341 | -1.16% |
+| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.7 | -2.23% |
+| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1031 | +1.58% |
+| 2026-12-28T01:19 | MIRAUSDT | bottom | 0.0252 | 0.02512 | -0.32% |
+| 2026-12-28T02:07 | SOXSBUSDT | surge | 39.1 | 38.66 | -1.13% |
+| 2026-12-28T03:44 | EULUSDT | bottom | 0.68 | 0.683 | +0.44% |
+| 2026-12-28T04:00 | BANKUSDT | surge | 0.0139 | 0.0139 | +0.00% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
