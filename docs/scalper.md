@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-28T13:55:53+00:00 · runs 8734 · equity **$436.47** (-56.35%) · cash $156.21 · open 6/10 · round trips 2873
+updated 2026-12-28T14:11:31+00:00 · runs 8735 · equity **$436.56** (-56.34%) · cash $156.21 · open 6/10 · round trips 2873
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-28T03:44 | EULUSDT | bottom | 0.68 | 0.683 | +0.44% |
-| 2026-12-28T05:11 | SKYUSDT | surge | 0.04472 | 0.04522 | +1.12% |
-| 2026-12-28T05:11 | MSTRBUSDT | bottom | 63.08 | 63.45 | +0.59% |
-| 2026-12-28T13:39 | BARDUSDT | surge | 0.0886 | 0.0882 | -0.45% |
-| 2026-12-28T13:39 | RWUSDUSDT | bottom | 0.9996 | 0.9997 | +0.01% |
+| 2026-12-28T03:44 | EULUSDT | bottom | 0.68 | 0.685 | +0.74% |
+| 2026-12-28T05:11 | SKYUSDT | surge | 0.04472 | 0.04525 | +1.19% |
+| 2026-12-28T05:11 | MSTRBUSDT | bottom | 63.08 | 63.43 | +0.55% |
+| 2026-12-28T13:39 | BARDUSDT | surge | 0.0886 | 0.0881 | -0.56% |
+| 2026-12-28T13:39 | RWUSDUSDT | bottom | 0.9996 | 0.9998 | +0.02% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
