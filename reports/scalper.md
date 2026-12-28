@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-28T07:43:30+00:00 · runs 8710 · equity **$434.89** (-56.51%) · cash $234.31 · open 4/10 · round trips 2873
+updated 2026-12-28T08:00:21+00:00 · runs 8711 · equity **$435.40** (-56.46%) · cash $234.31 · open 4/10 · round trips 2873
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -37,7 +37,7 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
 | 2026-12-28T03:44 | EULUSDT | bottom | 0.68 | 0.679 | -0.15% |
-| 2026-12-28T05:11 | SKYUSDT | surge | 0.04472 | 0.04433 | -0.87% |
-| 2026-12-28T05:11 | MSTRBUSDT | bottom | 63.08 | 62.19 | -1.41% |
+| 2026-12-28T05:11 | SKYUSDT | surge | 0.04472 | 0.04472 | +0.00% |
+| 2026-12-28T05:11 | MSTRBUSDT | bottom | 63.08 | 62.48 | -0.95% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
