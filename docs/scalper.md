@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-28T03:13:34+00:00 · runs 8693 · equity **$434.13** (-56.59%) · cash $79.62 · open 8/10 · round trips 2863
+updated 2026-12-28T03:29:42+00:00 · runs 8694 · equity **$432.59** (-56.74%) · cash $79.62 · open 8/10 · round trips 2863
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003406 | -1.28% |
-| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.74 | -2.13% |
-| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1025 | +0.99% |
-| 2026-12-27T23:59 | STRKUSDT | bottom | 0.05856 | 0.05749 | -1.83% |
-| 2026-12-28T01:19 | MIRAUSDT | bottom | 0.0252 | 0.02487 | -1.31% |
-| 2026-12-28T02:07 | SOXSBUSDT | surge | 39.1 | 38.66 | -1.13% |
-| 2026-12-28T02:23 | ZILUSDT | surge | 0.001109 | 0.001106 | -0.27% |
+| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003403 | -1.36% |
+| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.83 | -1.92% |
+| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1024 | +0.89% |
+| 2026-12-27T23:59 | STRKUSDT | bottom | 0.05856 | 0.05686 | -2.90% |
+| 2026-12-28T01:19 | MIRAUSDT | bottom | 0.0252 | 0.02486 | -1.35% |
+| 2026-12-28T02:07 | SOXSBUSDT | surge | 39.1 | 38.94 | -0.41% |
+| 2026-12-28T02:23 | ZILUSDT | surge | 0.001109 | 0.001066 | -3.88% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
