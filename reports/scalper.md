@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-28T00:32:33+00:00 · runs 8683 · equity **$434.27** (-56.57%) · cash $37.16 · open 9/10 · round trips 2858
+updated 2026-12-28T00:48:34+00:00 · runs 8684 · equity **$434.89** (-56.51%) · cash $37.16 · open 9/10 · round trips 2858
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003446 | -0.12% |
-| 2026-12-27T09:29 | CRCLBUSDT | surge | 48.29 | 47.76 | -1.10% |
-| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.7 | -2.23% |
+| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.00344 | -0.29% |
+| 2026-12-27T09:29 | CRCLBUSDT | surge | 48.29 | 47.68 | -1.26% |
+| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.67 | -2.30% |
 | 2026-12-27T19:14 | BCHUSDT | surge | 189.2 | 185.4 | -2.01% |
-| 2026-12-27T22:55 | HOMEUSDT | surge | 0.00916 | 0.00912 | -0.44% |
-| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1022 | +0.69% |
-| 2026-12-27T23:59 | STRKUSDT | bottom | 0.05856 | 0.05764 | -1.57% |
-| 2026-12-27T23:59 | MONUSDT | bottom | 0.00867 | 0.008802 | +1.52% |
+| 2026-12-27T22:55 | HOMEUSDT | surge | 0.00916 | 0.00922 | +0.66% |
+| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1024 | +0.89% |
+| 2026-12-27T23:59 | STRKUSDT | bottom | 0.05856 | 0.05738 | -2.02% |
+| 2026-12-27T23:59 | MONUSDT | bottom | 0.00867 | 0.008909 | +2.76% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
