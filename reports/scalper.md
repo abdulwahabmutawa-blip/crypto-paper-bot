@@ -2,20 +2,22 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-28T03:29:42+00:00 · runs 8694 · equity **$432.59** (-56.74%) · cash $79.62 · open 8/10 · round trips 2863
+updated 2026-12-28T03:45:55+00:00 · runs 8695 · equity **$432.55** (-56.74%) · cash $115.48 · open 7/10 · round trips 2865
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-563.14 · worst day $-50.94 · trades/day 25.1
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-565.64 · worst day $-50.94 · trades/day 25.1
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2447 | 48% | -0.30% | 46% | 47% | 8% |
-| bottom | 416 | 47% | -0.26% | 41% | 41% | 19% |
+| surge | 2448 | 48% | -0.30% | 46% | 47% | 8% |
+| bottom | 417 | 47% | -0.27% | 41% | 41% | 19% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-28T03:44 | ZILUSDT | surge | STOP | 1.0 | -3.25% | $-1.27 |
+| 2026-12-28T03:44 | STRKUSDT | bottom | STOP | 3.5 | -3.25% | $-1.23 |
 | 2026-12-28T03:12 | BCHUSDT | surge | STOP | 7.8 | -3.25% | $-1.34 |
 | 2026-12-28T02:40 | CRCLBUSDT | surge | STOP | 17.0 | -3.25% | $-1.34 |
 | 2026-12-28T01:51 | SOXSBUSDT | surge | TARGET | 0.2 | +2.75% | $+1.05 |
@@ -29,19 +31,16 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-27T21:48 | BARDUSDT | surge | STOP | 13.5 | -3.25% | $-1.30 |
 | 2026-12-27T20:47 | INITUSDT | surge | STOP | 1.8 | -3.25% | $-1.29 |
 | 2026-12-27T19:14 | NIGHTUSDT | surge | TARGET | 14.5 | +2.75% | $+1.10 |
-| 2026-12-27T18:59 | ZILUSDT | surge | TARGET | 4.8 | +2.75% | $+1.07 |
-| 2026-12-27T16:40 | SUIUSDT | bottom | TIME | 24.0 | +0.45% | $+0.18 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003403 | -1.36% |
-| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.83 | -1.92% |
-| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1024 | +0.89% |
-| 2026-12-27T23:59 | STRKUSDT | bottom | 0.05856 | 0.05686 | -2.90% |
-| 2026-12-28T01:19 | MIRAUSDT | bottom | 0.0252 | 0.02486 | -1.35% |
-| 2026-12-28T02:07 | SOXSBUSDT | surge | 39.1 | 38.94 | -0.41% |
-| 2026-12-28T02:23 | ZILUSDT | surge | 0.001109 | 0.001066 | -3.88% |
+| 2026-12-27T07:19 | BEAMXUSDT | surge | 0.00345 | 0.003404 | -1.33% |
+| 2026-12-27T12:33 | LTCUSDT | surge | 42.65 | 41.72 | -2.18% |
+| 2026-12-27T23:43 | ALGOUSDT | bottom | 0.1015 | 0.1025 | +0.99% |
+| 2026-12-28T01:19 | MIRAUSDT | bottom | 0.0252 | 0.02485 | -1.39% |
+| 2026-12-28T02:07 | SOXSBUSDT | surge | 39.1 | 38.8 | -0.77% |
+| 2026-12-28T03:44 | EULUSDT | bottom | 0.68 | 0.681 | +0.15% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
