@@ -1,6 +1,6 @@
 # Exit timing — the bot grading its own exits
 
-updated 2026-12-29T18:43:17+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
+updated 2026-12-29T18:58:56+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
 
 | verdict | n |
 |---|---|
@@ -27,8 +27,8 @@ updated 2026-12-29T18:43:17+00:00 · 47 exits audited · early/late line ±3% ·
 
 - book since inception (08-15, $40 stake): **-66.4%** — trading P&L only (-$26.55 over 47 closed trades), deposits excluded
 - account balance: $33.15 (of which **+$19.70 is deposited capital, not profit** — inferred as balance minus stake minus P&L; deposits are not tracked anywhere yet)
-- BTC since inception: -24.1% (book gap **-42.2pp**) · last 24h -2.4%
-- ETH since inception: -18.7% (book gap **-47.7pp**) · last 24h -2.8%
+- BTC since inception: -23.9% (book gap **-42.4pp**) · last 24h -2.2%
+- ETH since inception: -18.5% (book gap **-47.8pp**) · last 24h -2.6%
 
 ## Alpha by regime (book minus BTC, daily, paired)
 
@@ -36,7 +36,7 @@ updated 2026-12-29T18:43:17+00:00 · 47 exits audited · early/late line ±3% ·
 
 | regime (BTC day) | days | avg book | avg gap vs BTC |
 |---|---|---|---|
-| red | 25 | -1.10% | **+3.12pp** |
+| red | 25 | -1.10% | **+3.11pp** |
 | flat | 95 | -0.54% | **-0.57pp** |
 | green | 17 | -1.05% | **-5.80pp** |
 
@@ -51,7 +51,7 @@ updated 2026-12-29T18:43:17+00:00 · 47 exits audited · early/late line ±3% ·
 | 2026-12-26 | flat | +0.00% | -1.12% | +1.12pp |
 | 2026-12-27 | flat | +0.00% | -0.13% | +0.13pp |
 | 2026-12-28 | flat | +0.00% | -0.52% | +0.52pp |
-| 2026-12-29 | red | +0.00% | -2.45% | +2.45pp |
+| 2026-12-29 | red | +0.00% | -2.18% | +2.18pp |
 
 
 _giveback = in-hold peak the exit surrendered; post-24h run = what the coin did after we sold. High post-run with low giveback = selling too early; high giveback = selling too late._
