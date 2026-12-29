@@ -1,6 +1,6 @@
 # Exit timing — the bot grading its own exits
 
-updated 2026-12-28T23:56:35+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
+updated 2026-12-29T00:12:19+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
 
 | verdict | n |
 |---|---|
@@ -27,8 +27,8 @@ updated 2026-12-28T23:56:35+00:00 · 47 exits audited · early/late line ±3% ·
 
 - book since inception (08-15, $40 stake): **-66.4%** — trading P&L only (-$26.55 over 47 closed trades), deposits excluded
 - account balance: $33.15 (of which **+$19.70 is deposited capital, not profit** — inferred as balance minus stake minus P&L; deposits are not tracked anywhere yet)
-- BTC since inception: -22.3% (book gap **-44.1pp**) · last 24h -0.6%
-- ETH since inception: -16.4% (book gap **-50.0pp**) · last 24h -0.4%
+- BTC since inception: -22.3% (book gap **-44.1pp**) · last 24h -0.1%
+- ETH since inception: -16.4% (book gap **-49.9pp**) · last 24h -0.1%
 
 ## Alpha by regime (book minus BTC, daily, paired)
 
@@ -37,12 +37,11 @@ updated 2026-12-28T23:56:35+00:00 · 47 exits audited · early/late line ±3% ·
 | regime (BTC day) | days | avg book | avg gap vs BTC |
 |---|---|---|---|
 | red | 24 | -1.14% | **+3.15pp** |
-| flat | 95 | -0.54% | **-0.57pp** |
+| flat | 96 | -0.53% | **-0.57pp** |
 | green | 17 | -1.05% | **-5.80pp** |
 
 | date | regime | book | BTC | gap |
 |---|---|---|---|---|
-| 2026-12-19 | green | +0.00% | +2.92% | -2.92pp |
 | 2026-12-20 | flat | +0.00% | -1.35% | +1.35pp |
 | 2026-12-21 | red | +0.00% | -3.00% | +3.00pp |
 | 2026-12-22 | green | +0.00% | +6.63% | -6.63pp |
@@ -51,7 +50,8 @@ updated 2026-12-28T23:56:35+00:00 · 47 exits audited · early/late line ±3% ·
 | 2026-12-25 | flat | +0.00% | +1.41% | -1.41pp |
 | 2026-12-26 | flat | +0.00% | -1.12% | +1.12pp |
 | 2026-12-27 | flat | +0.00% | -0.13% | +0.13pp |
-| 2026-12-28 | flat | +0.00% | -0.59% | +0.59pp |
+| 2026-12-28 | flat | +0.00% | -0.52% | +0.52pp |
+| 2026-12-29 | flat | +0.00% | -0.08% | +0.08pp |
 
 
 _giveback = in-hold peak the exit surrendered; post-24h run = what the coin did after we sold. High post-run with low giveback = selling too early; high giveback = selling too late._
