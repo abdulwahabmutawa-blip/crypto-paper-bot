@@ -1,6 +1,6 @@
 # Small-wins lab — paper study (owner request 2026-09-04)
 
-updated 2026-12-29T21:37:33+00:00 · runs 8889 · open 489 · resolved 20000 · cost 0.25%/RT
+updated 2026-12-29T21:53:13+00:00 · runs 8890 · open 503 · resolved 20000 · cost 0.25%/RT
 
 PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst day > -3 units.
 
@@ -30,18 +30,18 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | calm_dip|t2|s2|h8 | 29 | 4 | 7.2 | 41% | 56% | -0.19% | 24% | 24% | 52% | -2.5% | fail |
 | range_bottom|t3|s4|h48 | 320 | 8 | 40.0 | 55% | 61% | -0.20% | 52% | 35% | 13% | -128.7% | fail |
 | btc_lag|t3|s2|h12 | 149 | 7 | 21.3 | 40% | 45% | -0.21% | 29% | 44% | 27% | -37.0% | fail |
+| range_bottom|t2|s2|h8 | 610 | 8 | 76.2 | 48% | 56% | -0.21% | 35% | 35% | 30% | -109.0% | fail |
 | btc_lag|t2|s2|h8 | 153 | 6 | 25.5 | 44% | 56% | -0.21% | 35% | 33% | 33% | -16.3% | fail |
 | btc_lag|t1.5|s1|h8 | 174 | 6 | 29.0 | 40% | 50% | -0.22% | 36% | 52% | 12% | -16.7% | fail |
-| range_bottom|t2|s2|h8 | 609 | 8 | 76.1 | 48% | 56% | -0.22% | 35% | 35% | 30% | -109.0% | fail |
 | ignition|t3|s2|h12 | 79 | 7 | 11.3 | 37% | 45% | -0.22% | 29% | 43% | 28% | -23.3% | fail |
 | range_bottom|t3|s2|h12 | 537 | 8 | 67.1 | 42% | 45% | -0.23% | 25% | 42% | 34% | -130.7% | fail |
 | btc_lag|t1|s1|h6 | 188 | 6 | 31.3 | 48% | 62% | -0.24% | 46% | 45% | 10% | -19.8% | fail |
-| range_bottom|t1.5|s1|h8 | 964 | 8 | 120.5 | 40% | 50% | -0.24% | 36% | 55% | 9% | -113.3% | fail |
+| range_bottom|t1.5|s1|h8 | 965 | 8 | 120.6 | 40% | 50% | -0.24% | 36% | 55% | 9% | -113.3% | fail |
 | ignition|t1.5|s1.5|h8 | 100 | 8 | 12.5 | 45% | 58% | -0.25% | 40% | 41% | 19% | -11.1% | fail |
 | dip_mid|t1.5|s1.5|h8 | 358 | 8 | 44.8 | 50% | 58% | -0.25% | 49% | 49% | 2% | -22.3% | fail |
-| range_bottom|t1.5|s1.5|h8 | 772 | 8 | 96.5 | 48% | 58% | -0.26% | 41% | 42% | 17% | -107.8% | fail |
+| range_bottom|t1.5|s1.5|h8 | 773 | 8 | 96.6 | 48% | 58% | -0.26% | 41% | 42% | 17% | -107.8% | fail |
 | dip_mid|t1.5|s1|h8 | 383 | 8 | 47.9 | 39% | 50% | -0.27% | 39% | 60% | 1% | -22.5% | fail |
-| range_bottom|t1|s1|h6 | 1120 | 8 | 140.0 | 47% | 62% | -0.28% | 45% | 48% | 7% | -125.2% | fail |
+| range_bottom|t1|s1|h6 | 1119 | 8 | 139.9 | 47% | 62% | -0.28% | 45% | 48% | 7% | -125.2% | fail |
 | ignition|t4|s2|h24 | 68 | 8 | 8.5 | 32% | 38% | -0.31% | 22% | 53% | 25% | -31.0% | fail |
 | ignition|t1.5|s1|h8 | 122 | 8 | 15.2 | 34% | 50% | -0.32% | 30% | 55% | 15% | -12.3% | fail |
 | dip_mid|t1|s1|h6 | 400 | 8 | 50.0 | 46% | 62% | -0.32% | 46% | 54% | 0% | -28.5% | fail |
@@ -49,7 +49,7 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | calm_dip|t1.5|s1|h8 | 32 | 4 | 8.0 | 34% | 50% | -0.33% | 31% | 56% | 12% | -5.2% | fail |
 | momentum|t1.5|s1|h8 | 631 | 8 | 78.9 | 35% | 50% | -0.36% | 35% | 64% | 1% | -71.8% | fail |
 | momentum|t1|s1|h6 | 726 | 8 | 90.8 | 44% | 62% | -0.37% | 44% | 55% | 1% | -76.2% | fail |
-| momentum|t3|s2|h12 | 414 | 8 | 51.8 | 37% | 45% | -0.38% | 34% | 57% | 9% | -55.3% | fail |
+| momentum|t3|s2|h12 | 413 | 8 | 51.6 | 37% | 45% | -0.38% | 34% | 58% | 9% | -55.3% | fail |
 | momentum|t1.5|s1.5|h8 | 551 | 8 | 68.9 | 45% | 58% | -0.40% | 44% | 54% | 2% | -66.5% | fail |
 | dip_large|t5|s3|h48 | 417 | 8 | 52.1 | 36% | 41% | -0.40% | 34% | 62% | 4% | -64.7% | fail |
 | ignition|t3|s3|h24 | 63 | 8 | 7.9 | 40% | 54% | -0.40% | 32% | 35% | 33% | -23.9% | fail |
@@ -68,6 +68,6 @@ PASS needs: >=5 UTC days, >=60 trades, hit >= break-even + 5pts, mean > 0, worst
 | momentum|t3|s3|h24 | 389 | 8 | 48.6 | 43% | 54% | -0.58% | 42% | 51% | 7% | -69.2% | fail |
 | momentum|t3|s4|h48 | 372 | 8 | 46.5 | 51% | 61% | -0.59% | 50% | 45% | 5% | -73.5% | fail |
 | ignition|t5|s3|h48 | 52 | 8 | 6.5 | 33% | 41% | -0.61% | 25% | 56% | 19% | -34.5% | fail |
-| momentum|t5|s3|h48 | 325 | 8 | 40.6 | 33% | 41% | -0.68% | 29% | 63% | 8% | -72.5% | fail |
+| momentum|t5|s3|h48 | 324 | 8 | 40.5 | 33% | 41% | -0.67% | 29% | 63% | 8% | -72.5% | fail |
 
 _hit = share of trades with positive net return; break-even = (stop+cost)/(target+stop); worst day = sum of unit returns on the worst UTC day. Paper only, one unit per trade, no keys, no orders._
