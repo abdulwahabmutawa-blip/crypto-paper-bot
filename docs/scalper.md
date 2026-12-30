@@ -2,20 +2,28 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-30T16:56:20+00:00 · runs 8892 · equity **$440.96** (-55.90%) · cash $0.00 · open 10/10 · round trips 2933
+updated 2026-12-30T23:12:50+00:00 · runs 8893 · equity **$439.69** (-56.03%) · cash $118.32 · open 7/10 · round trips 2941
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-555.42 · worst day $-50.94 · trades/day 25.3
+- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-560.89 · worst day $-50.94 · trades/day 25.4
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2508 | 49% | -0.28% | 46% | 46% | 8% |
-| bottom | 425 | 47% | -0.27% | 40% | 40% | 20% |
+| surge | 2515 | 49% | -0.28% | 46% | 46% | 8% |
+| bottom | 426 | 47% | -0.27% | 40% | 41% | 19% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-30T23:11 | WLFIUSDT | surge | STOP | 4.5 | -3.25% | $-1.28 |
+| 2026-12-30T23:11 | DASHUSDT | surge | TARGET | 6.5 | +2.75% | $+1.14 |
+| 2026-12-30T23:11 | UNIUSDT | surge | STOP | 2.0 | -3.25% | $-1.36 |
+| 2026-12-30T23:11 | ARUSDT | surge | STOP | 3.5 | -3.25% | $-1.36 |
+| 2026-12-30T23:11 | OPUSDT | surge | STOP | 5.0 | -3.25% | $-1.26 |
+| 2026-12-30T23:11 | LINEAUSDT | surge | TARGET | 9.2 | +2.75% | $+1.14 |
+| 2026-12-30T23:11 | TIAUSDT | surge | STOP | 11.8 | -3.25% | $-1.31 |
+| 2026-12-30T23:11 | KORUBUSDT | bottom | STOP | 22.5 | -3.25% | $-1.18 |
 | 2026-12-30T16:37 | MAVUSDT | surge | STOP | 0.5 | -3.25% | $-1.32 |
 | 2026-12-30T16:21 | XPLUSDT | surge | STOP | 1.5 | -3.25% | $-1.39 |
 | 2026-12-30T16:04 | WLFIUSDT | surge | TARGET | 0.0 | +2.75% | $+1.12 |
@@ -23,27 +31,16 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-30T15:47 | SPCXBUSDT | surge | STOP | 21.8 | -3.25% | $-1.26 |
 | 2026-12-30T14:41 | ZENUSDT | surge | TARGET | 0.0 | +2.75% | $+1.15 |
 | 2026-12-30T14:41 | XPLUSDT | surge | TARGET | 1.2 | +2.75% | $+1.14 |
-| 2026-12-30T14:24 | BIOUSDT | surge | TARGET | 0.0 | +2.75% | $+1.07 |
-| 2026-12-30T14:24 | WLFIUSDT | surge | TARGET | 0.8 | +2.75% | $+1.17 |
-| 2026-12-30T14:07 | XRPUSDT | bottom | TIME | 24.0 | +0.26% | $+0.10 |
-| 2026-12-30T14:07 | BTCUSDT | bottom | TIME | 24.0 | +1.10% | $+0.42 |
-| 2026-12-30T13:17 | CHIPUSDT | surge | TARGET | 4.2 | +2.75% | $+1.14 |
-| 2026-12-30T13:01 | WLFIUSDT | surge | TARGET | 0.2 | +2.75% | $+1.11 |
-| 2026-12-30T13:01 | SOMIUSDT | surge | TARGET | 0.0 | +2.75% | $+1.11 |
-| 2026-12-30T12:44 | WLFIUSDT | surge | TARGET | 4.0 | +2.75% | $+1.09 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 5.86 | -2.01% |
-| 2026-12-30T07:24 | TIAUSDT | surge | 0.2448 | 0.2438 | -0.41% |
-| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.04 | -1.37% |
-| 2026-12-30T13:01 | LINEAUSDT | surge | 0.001722 | 0.001721 | -0.06% |
-| 2026-12-30T14:07 | OPUSDT | surge | 0.0649 | 0.0643 | -0.92% |
-| 2026-12-30T14:24 | ARUSDT | surge | 2.174 | 2.129 | -2.07% |
-| 2026-12-30T16:04 | UNIUSDT | surge | 4.838 | 4.774 | -1.32% |
-| 2026-12-30T16:21 | DASHUSDT | surge | 33.4 | 33.06 | -1.02% |
-| 2026-12-30T16:37 | WLFIUSDT | surge | 0.0067 | 0.0067 | +0.00% |
+| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.2 | -0.49% |
+| 2026-12-30T23:11 | POLUSDT | surge | 0.05686 | 0.05701 | +0.26% |
+| 2026-12-30T23:11 | MUBARAKUSDT | surge | 0.02711 | 0.02739 | +1.03% |
+| 2026-12-30T23:11 | EDENUSDT | bottom | 0.04832 | 0.04883 | +1.06% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 85.35 | -0.28% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 136.07 | -0.13% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
