@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-30T03:56:11+00:00 · runs 8844 · equity **$427.47** (-57.25%) · cash $36.65 · open 9/10 · round trips 2906
+updated 2026-12-30T04:11:50+00:00 · runs 8845 · equity **$427.64** (-57.24%) · cash $36.65 · open 9/10 · round trips 2906
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 47905.4 | -0.53% |
-| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.748 | -0.47% |
+| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 47863.9 | -0.62% |
+| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.7476 | -0.52% |
 | 2026-12-29T17:54 | SPCXBUSDT | surge | 158.04 | 154.89 | -1.99% |
-| 2026-12-29T18:10 | ZECUSDT | surge | 862.1 | 871 | +1.03% |
-| 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 5.98 | +0.00% |
-| 2026-12-29T21:50 | BOMEUSDT | surge | 0.0004502 | 0.0004491 | -0.24% |
-| 2026-12-30T00:16 | BMTUSDT | surge | 0.01491 | 0.01489 | -0.13% |
-| 2026-12-30T03:08 | TAOUSDT | surge | 180 | 178.6 | -0.78% |
+| 2026-12-29T18:10 | ZECUSDT | surge | 862.1 | 871.3 | +1.07% |
+| 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 5.99 | +0.17% |
+| 2026-12-29T21:50 | BOMEUSDT | surge | 0.0004502 | 0.0004515 | +0.29% |
+| 2026-12-30T00:16 | BMTUSDT | surge | 0.01491 | 0.01485 | -0.40% |
+| 2026-12-30T03:08 | TAOUSDT | surge | 180 | 178.8 | -0.67% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
