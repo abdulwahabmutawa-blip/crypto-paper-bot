@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-30T10:56:12+00:00 · runs 8871 · equity **$436.48** (-56.35%) · cash $0.00 · open 10/10 · round trips 2917
+updated 2026-12-30T11:22:46+00:00 · runs 8872 · equity **$437.44** (-56.26%) · cash $0.00 · open 10/10 · round trips 2917
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 48818 | +1.36% |
-| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.7575 | +0.80% |
-| 2026-12-29T17:54 | SPCXBUSDT | surge | 158.04 | 155.53 | -1.59% |
-| 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 6.09 | +1.84% |
-| 2026-12-30T05:16 | WIFUSDT | surge | 0.1206 | 0.1211 | +0.41% |
-| 2026-12-30T07:24 | TIAUSDT | surge | 0.2448 | 0.2466 | +0.74% |
-| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.02 | -1.48% |
+| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 48882.6 | +1.49% |
+| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.7578 | +0.84% |
+| 2026-12-29T17:54 | SPCXBUSDT | surge | 158.04 | 155.6 | -1.54% |
+| 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 6.1 | +2.01% |
+| 2026-12-30T05:16 | WIFUSDT | surge | 0.1206 | 0.1213 | +0.58% |
+| 2026-12-30T07:24 | TIAUSDT | surge | 0.2448 | 0.2485 | +1.51% |
+| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.2 | -0.49% |
 | 2026-12-30T08:15 | WLFIUSDT | surge | 0.0063 | 0.0063 | +0.00% |
-| 2026-12-30T08:47 | CHIPUSDT | surge | 0.02141 | 0.0214 | -0.05% |
+| 2026-12-30T08:47 | CHIPUSDT | surge | 0.02141 | 0.02144 | +0.14% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
