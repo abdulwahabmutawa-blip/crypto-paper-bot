@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-30T13:02:51+00:00 · runs 8878 · equity **$441.08** (-55.89%) · cash $0.00 · open 10/10 · round trips 2921
+updated 2026-12-30T13:19:24+00:00 · runs 8879 · equity **$443.45** (-55.65%) · cash $0.00 · open 10/10 · round trips 2922
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-559.92 · worst day $-50.94 · trades/day 25.2
+- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-558.78 · worst day $-50.94 · trades/day 25.2
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2498 | 49% | -0.28% | 46% | 46% | 8% |
+| surge | 2499 | 49% | -0.28% | 46% | 46% | 8% |
 | bottom | 423 | 47% | -0.27% | 40% | 41% | 19% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-30T13:17 | CHIPUSDT | surge | TARGET | 4.2 | +2.75% | $+1.14 |
 | 2026-12-30T13:01 | WLFIUSDT | surge | TARGET | 0.2 | +2.75% | $+1.11 |
 | 2026-12-30T13:01 | SOMIUSDT | surge | TARGET | 0.0 | +2.75% | $+1.11 |
 | 2026-12-30T12:44 | WLFIUSDT | surge | TARGET | 4.0 | +2.75% | $+1.09 |
@@ -30,20 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-30T05:16 | HAEDALUSDT | surge | TARGET | 0.0 | +2.75% | $+1.01 |
 | 2026-12-30T05:16 | BMTUSDT | surge | TARGET | 4.8 | +2.75% | $+1.06 |
 | 2026-12-30T05:16 | ZECUSDT | surge | TARGET | 11.0 | +2.75% | $+1.07 |
-| 2026-12-30T05:13 | TAOUSDT | surge | STOP | 1.8 | -3.25% | $-1.23 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 48588 | +0.88% |
-| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.7549 | +0.45% |
-| 2026-12-29T17:54 | SPCXBUSDT | surge | 158.04 | 155.27 | -1.75% |
+| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 48600.7 | +0.91% |
+| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.7547 | +0.43% |
+| 2026-12-29T17:54 | SPCXBUSDT | surge | 158.04 | 155.55 | -1.58% |
 | 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 6.13 | +2.51% |
-| 2026-12-30T07:24 | TIAUSDT | surge | 0.2448 | 0.2477 | +1.18% |
-| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.21 | -0.44% |
-| 2026-12-30T08:47 | CHIPUSDT | surge | 0.02141 | 0.02127 | -0.65% |
-| 2026-12-30T13:01 | XPLUSDT | surge | 0.02532 | 0.0253 | -0.08% |
-| 2026-12-30T13:01 | LINEAUSDT | surge | 0.001722 | 0.001732 | +0.58% |
+| 2026-12-30T07:24 | TIAUSDT | surge | 0.2448 | 0.2486 | +1.55% |
+| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.2 | -0.49% |
+| 2026-12-30T13:01 | XPLUSDT | surge | 0.02532 | 0.02546 | +0.55% |
+| 2026-12-30T13:01 | LINEAUSDT | surge | 0.001722 | 0.001726 | +0.23% |
+| 2026-12-30T13:17 | WLFIUSDT | surge | 0.0065 | 0.0066 | +1.54% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
