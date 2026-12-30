@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-30T06:22:11+00:00 · runs 8854 · equity **$434.51** (-56.55%) · cash $0.00 · open 10/10 · round trips 2912
+updated 2026-12-30T06:38:03+00:00 · runs 8855 · equity **$433.87** (-56.61%) · cash $0.00 · open 10/10 · round trips 2912
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 48784.7 | +1.29% |
-| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.7581 | +0.88% |
-| 2026-12-29T17:54 | SPCXBUSDT | surge | 158.04 | 155.59 | -1.55% |
-| 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 6.14 | +2.68% |
-| 2026-12-30T05:16 | 币安人生USDT | surge | 0.6178 | 0.6149 | -0.47% |
-| 2026-12-30T05:16 | JSTUSDT | surge | 0.18622 | 0.18733 | +0.60% |
-| 2026-12-30T05:16 | WIFUSDT | surge | 0.1206 | 0.1224 | +1.49% |
-| 2026-12-30T05:16 | NIGHTUSDT | surge | 0.04266 | 0.04293 | +0.63% |
-| 2026-12-30T05:33 | CHIPUSDT | surge | 0.02108 | 0.02097 | -0.52% |
+| 2026-12-29T13:58 | BTCUSDT | bottom | 48162.8 | 48626.8 | +0.96% |
+| 2026-12-29T13:58 | XRPUSDT | bottom | 0.7515 | 0.7549 | +0.45% |
+| 2026-12-29T17:54 | SPCXBUSDT | surge | 158.04 | 155.14 | -1.83% |
+| 2026-12-29T21:03 | KORUBUSDT | bottom | 5.98 | 6.08 | +1.67% |
+| 2026-12-30T05:16 | 币安人生USDT | surge | 0.6178 | 0.6199 | +0.34% |
+| 2026-12-30T05:16 | JSTUSDT | surge | 0.18622 | 0.18952 | +1.77% |
+| 2026-12-30T05:16 | WIFUSDT | surge | 0.1206 | 0.12 | -0.50% |
+| 2026-12-30T05:16 | NIGHTUSDT | surge | 0.04266 | 0.04305 | +0.91% |
+| 2026-12-30T05:33 | CHIPUSDT | surge | 0.02108 | 0.02098 | -0.47% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
