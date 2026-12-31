@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-31T15:00:38+00:00 · runs 8951 · equity **$435.76** (-56.42%) · cash $38.29 · open 9/10 · round trips 2957
+updated 2026-12-31T15:17:06+00:00 · runs 8952 · equity **$434.47** (-56.55%) · cash $0.00 · open 10/10 · round trips 2957
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 86.01 | +0.49% |
-| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 136.34 | +0.07% |
-| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.14 | -0.08% |
-| 2026-12-31T07:01 | ZKUSDT | surge | 0.00677 | 0.00669 | -1.18% |
-| 2026-12-31T11:07 | WINUSDT | surge | 8.177e-05 | 8.077e-05 | -1.22% |
-| 2026-12-31T14:59 | KMNOUSDT | surge | 0.0206 | 0.02063 | +0.15% |
-| 2026-12-31T14:59 | SOLUSDT | surge | 62.32 | 61.58 | -1.19% |
-| 2026-12-31T14:59 | ALGOUSDT | bottom | 0.1136 | 0.1136 | +0.00% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 86.21 | +0.72% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 136.49 | +0.18% |
+| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.02 | -0.99% |
+| 2026-12-31T07:01 | ZKUSDT | surge | 0.00677 | 0.00665 | -1.77% |
+| 2026-12-31T11:07 | WINUSDT | surge | 8.177e-05 | 8.059e-05 | -1.44% |
+| 2026-12-31T14:59 | KMNOUSDT | surge | 0.0206 | 0.0206 | +0.00% |
+| 2026-12-31T14:59 | SOLUSDT | surge | 62.32 | 60.83 | -2.39% |
+| 2026-12-31T14:59 | ALGOUSDT | bottom | 0.1136 | 0.1135 | -0.09% |
+| 2026-12-31T15:15 | COWUSDT | surge | 0.1414 | 0.1407 | -0.50% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
