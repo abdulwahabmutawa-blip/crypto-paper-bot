@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-30T23:46:20+00:00 · runs 8895 · equity **$439.74** (-56.03%) · cash $0.00 · open 10/10 · round trips 2941
+updated 2026-12-31T00:02:42+00:00 · runs 8896 · equity **$441.54** (-55.85%) · cash $0.00 · open 10/10 · round trips 2941
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.21 | -0.44% |
-| 2026-12-30T23:11 | POLUSDT | surge | 0.05686 | 0.05734 | +0.84% |
-| 2026-12-30T23:11 | MUBARAKUSDT | surge | 0.02711 | 0.02747 | +1.33% |
-| 2026-12-30T23:11 | EDENUSDT | bottom | 0.04832 | 0.0485 | +0.37% |
-| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 85.5 | -0.11% |
-| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 136.11 | -0.10% |
-| 2026-12-30T23:28 | PORTALUSDT | surge | 0.01584 | 0.01581 | -0.19% |
-| 2026-12-30T23:28 | EIGENUSDT | surge | 0.0675 | 0.0672 | -0.44% |
-| 2026-12-30T23:28 | MSTRBUSDT | surge | 64.48 | 64.67 | +0.29% |
+| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.3 | +0.05% |
+| 2026-12-30T23:11 | POLUSDT | surge | 0.05686 | 0.05776 | +1.58% |
+| 2026-12-30T23:11 | MUBARAKUSDT | surge | 0.02711 | 0.02761 | +1.84% |
+| 2026-12-30T23:11 | EDENUSDT | bottom | 0.04832 | 0.04866 | +0.70% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 85.44 | -0.18% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 136.06 | -0.14% |
+| 2026-12-30T23:28 | PORTALUSDT | surge | 0.01584 | 0.01605 | +1.33% |
+| 2026-12-30T23:28 | EIGENUSDT | surge | 0.0675 | 0.0678 | +0.44% |
+| 2026-12-30T23:28 | MSTRBUSDT | surge | 64.48 | 64.82 | +0.53% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
