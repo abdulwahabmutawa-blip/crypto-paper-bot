@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-31T02:46:23+00:00 · runs 8906 · equity **$446.61** (-55.34%) · cash $0.00 · open 10/10 · round trips 2946
+updated 2026-12-31T03:02:43+00:00 · runs 8907 · equity **$447.36** (-55.26%) · cash $0.00 · open 10/10 · round trips 2947
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-555.47 · worst day $-50.94 · trades/day 25.2
+- hit 48% (break-even 54%) · mean -0.27%/trade · realized $-554.38 · worst day $-50.94 · trades/day 25.2
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
-| surge | 2519 | 49% | -0.28% | 46% | 46% | 8% |
+| surge | 2520 | 49% | -0.28% | 46% | 46% | 8% |
 | bottom | 427 | 47% | -0.27% | 40% | 41% | 19% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2026-12-31T03:01 | EIGENUSDT | surge | TARGET | 3.5 | +2.75% | $+1.08 |
 | 2026-12-31T02:28 | EDENUSDT | bottom | TARGET | 3.2 | +2.75% | $+1.08 |
 | 2026-12-31T01:23 | PORTALUSDT | surge | TARGET | 1.8 | +2.75% | $+1.08 |
 | 2026-12-31T01:06 | POLUSDT | surge | TARGET | 1.8 | +2.75% | $+1.08 |
@@ -30,20 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-30T23:11 | TIAUSDT | surge | STOP | 11.8 | -3.25% | $-1.31 |
 | 2026-12-30T23:11 | KORUBUSDT | bottom | STOP | 22.5 | -3.25% | $-1.18 |
 | 2026-12-30T16:37 | MAVUSDT | surge | STOP | 0.5 | -3.25% | $-1.32 |
-| 2026-12-30T16:21 | XPLUSDT | surge | STOP | 1.5 | -3.25% | $-1.39 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.57 | +1.53% |
-| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 86.23 | +0.75% |
-| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 137.13 | +0.65% |
-| 2026-12-30T23:28 | EIGENUSDT | surge | 0.0675 | 0.0691 | +2.37% |
-| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.32 | +1.29% |
-| 2026-12-31T00:50 | PEPEUSDT | surge | 4.05e-06 | 4.01e-06 | -0.99% |
-| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.753 | -0.57% |
-| 2026-12-31T01:23 | PORTALUSDT | surge | 0.01626 | 0.01631 | +0.31% |
-| 2026-12-31T02:28 | WLFIUSDT | surge | 0.0068 | 0.0068 | +0.00% |
+| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.58 | +1.59% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 86.32 | +0.85% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 137.43 | +0.87% |
+| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.34 | +1.44% |
+| 2026-12-31T00:50 | PEPEUSDT | surge | 4.05e-06 | 4.02e-06 | -0.74% |
+| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.75 | -0.62% |
+| 2026-12-31T01:23 | PORTALUSDT | surge | 0.01626 | 0.01616 | -0.62% |
+| 2026-12-31T02:28 | WLFIUSDT | surge | 0.0068 | 0.0069 | +1.47% |
+| 2026-12-31T03:01 | MUBARAKUSDT | surge | 0.02792 | 0.02798 | +0.21% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
