@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-31T19:26:29+00:00 · runs 8967 · equity **$428.89** (-57.11%) · cash $150.93 · open 6/10 · round trips 2964
+updated 2026-12-31T19:44:10+00:00 · runs 8968 · equity **$432.88** (-56.71%) · cash $75.46 · open 8/10 · round trips 2964
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,10 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 83.19 | -2.80% |
-| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 134.4 | -1.36% |
-| 2026-12-31T11:07 | WINUSDT | surge | 8.177e-05 | 8.253e-05 | +0.93% |
-| 2026-12-31T16:27 | ANTBUSDT | bottom | 144.13 | 144.37 | +0.17% |
-| 2026-12-31T17:55 | SOXSBUSDT | surge | 42.95 | 42.64 | -0.72% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 83.29 | -2.69% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 134.25 | -1.47% |
+| 2026-12-31T11:07 | WINUSDT | surge | 8.177e-05 | 8.246e-05 | +0.84% |
+| 2026-12-31T16:27 | ANTBUSDT | bottom | 144.13 | 144.46 | +0.23% |
+| 2026-12-31T17:55 | SOXSBUSDT | surge | 42.95 | 42.78 | -0.40% |
+| 2026-12-31T19:42 | TSTUSDT | surge | 0.01024 | 0.01132 | +10.55% |
+| 2026-12-31T19:42 | CHIPUSDT | surge | 0.02184 | 0.02178 | -0.27% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
