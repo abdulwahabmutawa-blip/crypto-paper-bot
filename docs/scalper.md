@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-31T03:02:43+00:00 · runs 8907 · equity **$447.36** (-55.26%) · cash $0.00 · open 10/10 · round trips 2947
+updated 2026-12-31T03:19:04+00:00 · runs 8908 · equity **$446.51** (-55.35%) · cash $0.00 · open 10/10 · round trips 2947
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,13 +36,13 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.58 | +1.59% |
-| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 86.32 | +0.85% |
-| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 137.43 | +0.87% |
-| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.34 | +1.44% |
-| 2026-12-31T00:50 | PEPEUSDT | surge | 4.05e-06 | 4.02e-06 | -0.74% |
-| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.75 | -0.62% |
-| 2026-12-31T01:23 | PORTALUSDT | surge | 0.01626 | 0.01616 | -0.62% |
+| 2026-12-30T07:42 | GIGGLEUSDT | surge | 18.29 | 18.53 | +1.31% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 86.12 | +0.62% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 137.12 | +0.64% |
+| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.25 | +0.76% |
+| 2026-12-31T00:50 | PEPEUSDT | surge | 4.05e-06 | 3.98e-06 | -1.73% |
+| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.742 | -0.76% |
+| 2026-12-31T01:23 | PORTALUSDT | surge | 0.01626 | 0.01623 | -0.18% |
 | 2026-12-31T02:28 | WLFIUSDT | surge | 0.0068 | 0.0069 | +1.47% |
 | 2026-12-31T03:01 | MUBARAKUSDT | surge | 0.02792 | 0.02798 | +0.21% |
 
