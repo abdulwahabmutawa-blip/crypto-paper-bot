@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-31T11:09:17+00:00 · runs 8937 · equity **$438.97** (-56.10%) · cash $0.00 · open 10/10 · round trips 2953
+updated 2026-12-31T11:25:47+00:00 · runs 8938 · equity **$439.83** (-56.02%) · cash $0.00 · open 10/10 · round trips 2953
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 85.59 | +0.00% |
-| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 135.93 | -0.23% |
-| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.22 | +0.53% |
-| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.657 | -2.23% |
-| 2026-12-31T03:01 | MUBARAKUSDT | surge | 0.02792 | 0.0273 | -2.22% |
-| 2026-12-31T07:01 | ZKUSDT | surge | 0.00677 | 0.0067 | -1.03% |
-| 2026-12-31T07:53 | SEIUSDT | surge | 0.03107 | 0.03112 | +0.16% |
-| 2026-12-31T08:28 | ATOMUSDT | surge | 1.002 | 0.976 | -2.59% |
-| 2026-12-31T11:07 | WINUSDT | surge | 8.177e-05 | 8.168e-05 | -0.11% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 85.47 | -0.14% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 136.04 | -0.15% |
+| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.25 | +0.76% |
+| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.667 | -2.06% |
+| 2026-12-31T03:01 | MUBARAKUSDT | surge | 0.02792 | 0.02722 | -2.51% |
+| 2026-12-31T07:01 | ZKUSDT | surge | 0.00677 | 0.00679 | +0.30% |
+| 2026-12-31T07:53 | SEIUSDT | surge | 0.03107 | 0.03118 | +0.35% |
+| 2026-12-31T08:28 | ATOMUSDT | surge | 1.002 | 0.98 | -2.20% |
+| 2026-12-31T11:07 | WINUSDT | surge | 8.177e-05 | 8.185e-05 | +0.10% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
