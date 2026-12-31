@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2026-12-31T10:31:14+00:00 · runs 8934 · equity **$440.23** (-55.98%) · cash $0.00 · open 10/10 · round trips 2952
+updated 2026-12-31T10:35:43+00:00 · runs 8935 · equity **$439.95** (-56.01%) · cash $0.00 · open 10/10 · round trips 2952
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 85.33 | -0.30% |
-| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 135.73 | -0.38% |
-| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.15 | +0.00% |
-| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.656 | -2.25% |
-| 2026-12-31T03:01 | MUBARAKUSDT | surge | 0.02792 | 0.02737 | -1.97% |
-| 2026-12-31T07:01 | ZKUSDT | surge | 0.00677 | 0.00671 | -0.89% |
-| 2026-12-31T07:53 | SEIUSDT | surge | 0.03107 | 0.03103 | -0.13% |
-| 2026-12-31T08:28 | ATOMUSDT | surge | 1.002 | 0.996 | -0.60% |
-| 2026-12-31T08:45 | BANANAS31USDT | surge | 0.005906 | 0.005829 | -1.30% |
+| 2026-12-30T23:11 | SNDKBUSDT | bottom | 85.59 | 85.34 | -0.29% |
+| 2026-12-30T23:11 | NVDABUSDT | bottom | 136.25 | 135.81 | -0.32% |
+| 2026-12-31T00:33 | BMNRBUSDT | surge | 13.15 | 13.14 | -0.08% |
+| 2026-12-31T01:06 | AVAXUSDT | surge | 5.786 | 5.654 | -2.28% |
+| 2026-12-31T03:01 | MUBARAKUSDT | surge | 0.02792 | 0.02732 | -2.15% |
+| 2026-12-31T07:01 | ZKUSDT | surge | 0.00677 | 0.0067 | -1.03% |
+| 2026-12-31T07:53 | SEIUSDT | surge | 0.03107 | 0.03102 | -0.16% |
+| 2026-12-31T08:28 | ATOMUSDT | surge | 1.002 | 0.993 | -0.90% |
+| 2026-12-31T08:45 | BANANAS31USDT | surge | 0.005906 | 0.005828 | -1.32% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
