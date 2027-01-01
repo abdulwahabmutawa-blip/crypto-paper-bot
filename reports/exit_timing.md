@@ -1,6 +1,6 @@
 # Exit timing — the bot grading its own exits
 
-updated 2027-01-01T23:07:47+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
+updated 2027-01-01T23:24:30+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
 
 | verdict | n |
 |---|---|
@@ -36,7 +36,7 @@ updated 2027-01-01T23:07:47+00:00 · 47 exits audited · early/late line ±3% ·
 
 | regime (BTC day) | days | avg book | avg gap vs BTC |
 |---|---|---|---|
-| red | 25 | -1.10% | **+3.18pp** |
+| red | 25 | -1.10% | **+3.19pp** |
 | flat | 97 | -0.53% | **-0.53pp** |
 | green | 18 | -0.99% | **-5.70pp** |
 
@@ -51,7 +51,7 @@ updated 2027-01-01T23:07:47+00:00 · 47 exits audited · early/late line ±3% ·
 | 2026-12-29 | flat | +0.00% | -1.94% | +1.94pp |
 | 2026-12-30 | green | +0.00% | +4.00% | -4.00pp |
 | 2026-12-31 | flat | +0.00% | -1.23% | +1.23pp |
-| 2027-01-01 | red | +0.00% | -3.98% | +3.98pp |
+| 2027-01-01 | red | +0.00% | -4.05% | +4.05pp |
 
 
 _giveback = in-hold peak the exit surrendered; post-24h run = what the coin did after we sold. High post-run with low giveback = selling too early; high giveback = selling too late._
