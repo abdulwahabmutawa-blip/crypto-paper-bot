@@ -2,20 +2,22 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2027-01-01T15:17:17+00:00 · runs 9036 · equity **$433.54** (-56.65%) · cash $194.18 · open 5/10 · round trips 2974
+updated 2027-01-01T17:47:35+00:00 · runs 9037 · equity **$434.16** (-56.58%) · cash $0.00 · open 10/10 · round trips 2976
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-567.22 · worst day $-50.94 · trades/day 25.2
+- hit 48% (break-even 54%) · mean -0.28%/trade · realized $-566.63 · worst day $-50.94 · trades/day 25.2
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
 | surge | 2543 | 49% | -0.28% | 46% | 47% | 8% |
-| bottom | 431 | 47% | -0.27% | 40% | 40% | 20% |
+| bottom | 433 | 47% | -0.27% | 40% | 40% | 20% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2027-01-01T17:46 | DASHUSDT | bottom | TARGET | 17.0 | +2.75% | $+1.06 |
+| 2027-01-01T17:46 | ANTBUSDT | bottom | TIME | 24.0 | -1.25% | $-0.47 |
 | 2027-01-01T13:51 | HYPEUSDT | surge | TARGET | 17.2 | +2.75% | $+1.05 |
 | 2027-01-01T10:46 | AEROUSDT | bottom | TARGET | 11.2 | +2.75% | $+1.06 |
 | 2027-01-01T07:14 | WINUSDT | surge | STOP | 7.8 | -3.25% | $-1.25 |
@@ -29,16 +31,19 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2026-12-31T17:55 | SOXSBUSDT | surge | TARGET | 1.8 | +2.75% | $+1.03 |
 | 2026-12-31T16:45 | KMNOUSDT | surge | STOP | 1.8 | -3.25% | $-1.24 |
 | 2026-12-31T16:27 | ALGOUSDT | bottom | STOP | 1.2 | -3.25% | $-1.24 |
-| 2026-12-31T16:27 | BMNRBUSDT | surge | STOP | 15.5 | -3.25% | $-1.32 |
-| 2026-12-31T16:05 | COWUSDT | surge | STOP | 0.5 | -3.25% | $-1.24 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-31T16:27 | ANTBUSDT | bottom | 144.13 | 142.66 | -1.02% |
-| 2026-12-31T19:59 | SPCXBUSDT | surge | 151.62 | 153.32 | +1.12% |
-| 2026-12-31T20:17 | TSLABUSDT | surge | 390.45 | 394.2 | +0.96% |
-| 2026-12-31T23:19 | DASHUSDT | bottom | 33.34 | 33.65 | +0.93% |
+| 2026-12-31T19:59 | SPCXBUSDT | surge | 151.62 | 153.65 | +1.34% |
+| 2026-12-31T20:17 | TSLABUSDT | surge | 390.45 | 394.8 | +1.11% |
+| 2027-01-01T17:46 | FOGOUSDT | surge | 0.0013 | 0.0013 | +0.00% |
+| 2027-01-01T17:46 | 牛来USDT | surge | 0.03593 | 0.03593 | +0.00% |
+| 2027-01-01T17:46 | QNTUSDT | surge | 121.11 | 121.17 | +0.05% |
+| 2027-01-01T17:46 | 1000CHEEMSUSDT | surge | 0.00027 | 0.00027 | +0.00% |
+| 2027-01-01T17:46 | PENGUUSDT | surge | 0.003844 | 0.003823 | -0.55% |
+| 2027-01-01T17:46 | HYPEUSDT | surge | 73.35 | 73.44 | +0.12% |
+| 2027-01-01T17:46 | ENAUSDT | surge | 0.1307 | 0.1307 | +0.00% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
