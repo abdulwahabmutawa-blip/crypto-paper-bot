@@ -1,11 +1,11 @@
 # BTC execution observations
 
-Updated: 2027-01-01T07:52:58.910+00:00
+Updated: 2027-01-01T08:09:59.295+00:00
 Quote status: ACCEPTED
 Decision: NO_TRADE — no strategy has qualified for a forward trading trial
 
 Estimated immediate round-trip cost on $200: 24.97 basis points.
-Request latency: 1051 ms.
+Request latency: 633 ms.
 
 Fees assume 0.10% per side plus 0.025% adverse slippage per side; spread and displayed depth are measured.
 These are hypothetical cost probes, not executed trades or realized profits. No account credentials or order endpoints are used.
