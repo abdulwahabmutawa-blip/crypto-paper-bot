@@ -5016,29 +5016,6 @@
    }
   },
   {
-   "symbol": "MINAUSDT",
-   "tactic": "range_bottom|t5|s3|h48",
-   "shape": "range_bottom",
-   "target": 0.05,
-   "stop": 0.03,
-   "max_h": 48,
-   "entry": 0.04104,
-   "entry_ms": 1798785899999,
-   "entry_ts": "2027-01-01T06:59:38+00:00",
-   "feat": {
-    "r1h": 0.01358,
-    "r4h": 0.0022,
-    "r24": -0.05,
-    "v4h": 0.37774,
-    "tbs4h": 0.48464,
-    "rp24": 0.09394,
-    "rng24": 0.33166,
-    "btc1": 0.00488,
-    "btc4": 0.00134,
-    "btc24": -0.03105
-   }
-  },
-  {
    "symbol": "WLFIUSDT",
    "tactic": "momentum|t3|s3|h24",
    "shape": "momentum",
@@ -7317,29 +7294,6 @@
   },
   {
    "symbol": "WLDUSDT",
-   "tactic": "dip_large|t1|s1|h6",
-   "shape": "dip_large",
-   "target": 0.01,
-   "stop": 0.01,
-   "max_h": 6,
-   "entry": 0.2275,
-   "entry_ms": 1798827299999,
-   "entry_ts": "2027-01-01T18:22:11+00:00",
-   "feat": {
-    "r1h": -0.02024,
-    "r4h": -0.03315,
-    "r24": -0.00176,
-    "v4h": 1.59404,
-    "tbs4h": 0.64002,
-    "rp24": 0.26733,
-    "rng24": 0.09095,
-    "btc1": -0.00483,
-    "btc4": -0.00251,
-    "btc24": -0.00105
-   }
-  },
-  {
-   "symbol": "WLDUSDT",
    "tactic": "dip_large|t1.5|s1.5|h8",
    "shape": "dip_large",
    "target": 0.015,
@@ -8858,60 +8812,6 @@
   }
  ],
  "resolved": [
-  {
-   "symbol": "PENGUUSDT",
-   "tactic": "momentum|t4|s2|h24",
-   "shape": "momentum",
-   "target": 0.04,
-   "stop": 0.02,
-   "max_h": 24,
-   "entry": 0.003456,
-   "entry_ms": 1798127999999,
-   "entry_ts": "2026-12-24T16:10:48+00:00",
-   "feat": {
-    "r1h": 0.00994,
-    "r4h": 0.024,
-    "r24": 0.09298,
-    "v4h": 3.49756,
-    "tbs4h": 0.48699,
-    "rp24": 0.88636,
-    "rng24": 0.11196,
-    "btc1": -0.00466,
-    "btc4": 0.02818,
-    "btc24": 0.0629
-   },
-   "ret": -0.0225,
-   "how": "STOP",
-   "hours": 2.0,
-   "exit_ts": "2026-12-24T18:29:35+00:00"
-  },
-  {
-   "symbol": "ADAUSDT",
-   "tactic": "momentum|t1.5|s1.5|h8",
-   "shape": "momentum",
-   "target": 0.015,
-   "stop": 0.015,
-   "max_h": 8,
-   "entry": 0.1335,
-   "entry_ms": 1798128899999,
-   "entry_ts": "2026-12-24T16:27:47+00:00",
-   "feat": {
-    "r1h": -0.00522,
-    "r4h": 0.02299,
-    "r24": 0.06544,
-    "v4h": 3.77022,
-    "tbs4h": 0.5695,
-    "rp24": 0.9,
-    "rng24": 0.08032,
-    "btc1": 0.0031,
-    "btc4": 0.02757,
-    "btc24": 0.06125
-   },
-   "ret": -0.0175,
-   "how": "STOP",
-   "hours": 1.75,
-   "exit_ts": "2026-12-24T18:29:35+00:00"
-  },
   {
    "symbol": "SUIUSDT",
    "tactic": "momentum|t1.5|s1.5|h8",
@@ -548857,8 +548757,62 @@
    "how": "TARGET",
    "hours": 0.0,
    "exit_ts": "2027-01-01T19:46:21+00:00"
+  },
+  {
+   "symbol": "MINAUSDT",
+   "tactic": "range_bottom|t5|s3|h48",
+   "shape": "range_bottom",
+   "target": 0.05,
+   "stop": 0.03,
+   "max_h": 48,
+   "entry": 0.04104,
+   "entry_ms": 1798785899999,
+   "entry_ts": "2027-01-01T06:59:38+00:00",
+   "feat": {
+    "r1h": 0.01358,
+    "r4h": 0.0022,
+    "r24": -0.05,
+    "v4h": 0.37774,
+    "tbs4h": 0.48464,
+    "rp24": 0.09394,
+    "rng24": 0.33166,
+    "btc1": 0.00488,
+    "btc4": 0.00134,
+    "btc24": -0.03105
+   },
+   "ret": 0.0475,
+   "how": "TARGET",
+   "hours": 13.0,
+   "exit_ts": "2027-01-01T20:03:10+00:00"
+  },
+  {
+   "symbol": "WLDUSDT",
+   "tactic": "dip_large|t1|s1|h6",
+   "shape": "dip_large",
+   "target": 0.01,
+   "stop": 0.01,
+   "max_h": 6,
+   "entry": 0.2275,
+   "entry_ms": 1798827299999,
+   "entry_ts": "2027-01-01T18:22:11+00:00",
+   "feat": {
+    "r1h": -0.02024,
+    "r4h": -0.03315,
+    "r24": -0.00176,
+    "v4h": 1.59404,
+    "tbs4h": 0.64002,
+    "rp24": 0.26733,
+    "rng24": 0.09095,
+    "btc1": -0.00483,
+    "btc4": -0.00251,
+    "btc24": -0.00105
+   },
+   "ret": 0.0075,
+   "how": "TARGET",
+   "hours": 1.5,
+   "exit_ts": "2027-01-01T20:03:10+00:00"
   }
  ],
- "runs": 9114,
- "updated": "2027-01-01T19:46:21+00:00"
+ "runs": 9115,
+ "updated": "2027-01-01T20:03:10+00:00"
 }
