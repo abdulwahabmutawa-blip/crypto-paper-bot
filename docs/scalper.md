@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2027-01-01T17:47:35+00:00 · runs 9037 · equity **$434.16** (-56.58%) · cash $0.00 · open 10/10 · round trips 2976
+updated 2027-01-01T18:05:07+00:00 · runs 9038 · equity **$433.48** (-56.65%) · cash $0.00 · open 10/10 · round trips 2976
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,14 +36,14 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-31T19:59 | SPCXBUSDT | surge | 151.62 | 153.65 | +1.34% |
-| 2026-12-31T20:17 | TSLABUSDT | surge | 390.45 | 394.8 | +1.11% |
-| 2027-01-01T17:46 | FOGOUSDT | surge | 0.0013 | 0.0013 | +0.00% |
-| 2027-01-01T17:46 | 牛来USDT | surge | 0.03593 | 0.03593 | +0.00% |
-| 2027-01-01T17:46 | QNTUSDT | surge | 121.11 | 121.17 | +0.05% |
-| 2027-01-01T17:46 | 1000CHEEMSUSDT | surge | 0.00027 | 0.00027 | +0.00% |
-| 2027-01-01T17:46 | PENGUUSDT | surge | 0.003844 | 0.003823 | -0.55% |
-| 2027-01-01T17:46 | HYPEUSDT | surge | 73.35 | 73.44 | +0.12% |
-| 2027-01-01T17:46 | ENAUSDT | surge | 0.1307 | 0.1307 | +0.00% |
+| 2026-12-31T19:59 | SPCXBUSDT | surge | 151.62 | 153.71 | +1.38% |
+| 2026-12-31T20:17 | TSLABUSDT | surge | 390.45 | 394.56 | +1.05% |
+| 2027-01-01T17:46 | FOGOUSDT | surge | 0.0013 | 0.00131 | +0.77% |
+| 2027-01-01T17:46 | 牛来USDT | surge | 0.03593 | 0.03592 | -0.03% |
+| 2027-01-01T17:46 | QNTUSDT | surge | 121.11 | 120.73 | -0.31% |
+| 2027-01-01T17:46 | 1000CHEEMSUSDT | surge | 0.00027 | 0.000269 | -0.37% |
+| 2027-01-01T17:46 | PENGUUSDT | surge | 0.003844 | 0.003745 | -2.58% |
+| 2027-01-01T17:46 | HYPEUSDT | surge | 73.35 | 73.37 | +0.03% |
+| 2027-01-01T17:46 | ENAUSDT | surge | 0.1307 | 0.1312 | +0.38% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
