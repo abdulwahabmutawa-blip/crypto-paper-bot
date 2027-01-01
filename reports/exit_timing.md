@@ -1,6 +1,6 @@
 # Exit timing — the bot grading its own exits
 
-updated 2027-01-01T01:41:49+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
+updated 2027-01-01T01:59:18+00:00 · 47 exits audited · early/late line ±3% · MEASUREMENT ONLY
 
 | verdict | n |
 |---|---|
