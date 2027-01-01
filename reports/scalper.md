@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2027-01-01T22:17:22+00:00 · runs 9053 · equity **$425.69** (-57.43%) · cash $264.14 · open 3/10 · round trips 2989
+updated 2027-01-01T22:34:06+00:00 · runs 9054 · equity **$425.88** (-57.41%) · cash $264.14 · open 3/10 · round trips 2989
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,7 +36,7 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2027-01-01T20:01 | ZAMAUSDT | bottom | 0.03714 | 0.03627 | -2.34% |
+| 2027-01-01T20:01 | ZAMAUSDT | bottom | 0.03714 | 0.03645 | -1.86% |
 | 2027-01-01T20:35 | TRUMPUSDT | bottom | 0.726 | 0.714 | -1.65% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
