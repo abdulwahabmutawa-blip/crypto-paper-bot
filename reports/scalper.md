@@ -2,7 +2,7 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2027-01-01T05:50:25+00:00 · runs 9004 · equity **$432.23** (-56.78%) · cash $78.08 · open 8/10 · round trips 2971
+updated 2027-01-01T06:07:44+00:00 · runs 9005 · equity **$432.10** (-56.79%) · cash $78.08 · open 8/10 · round trips 2971
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
@@ -36,12 +36,12 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2026-12-31T16:27 | ANTBUSDT | bottom | 144.13 | 144.01 | -0.08% |
-| 2026-12-31T19:59 | SPCXBUSDT | surge | 151.62 | 153.63 | +1.33% |
-| 2026-12-31T20:17 | TSLABUSDT | surge | 390.45 | 393.17 | +0.70% |
-| 2026-12-31T20:17 | HYPEUSDT | surge | 70.72 | 70.21 | -0.72% |
-| 2026-12-31T23:19 | WINUSDT | surge | 8.327e-05 | 8.202e-05 | -1.50% |
-| 2026-12-31T23:19 | DASHUSDT | bottom | 33.34 | 33.9 | +1.68% |
-| 2026-12-31T23:19 | AEROUSDT | bottom | 0.3951 | 0.3928 | -0.58% |
+| 2026-12-31T16:27 | ANTBUSDT | bottom | 144.13 | 143.71 | -0.29% |
+| 2026-12-31T19:59 | SPCXBUSDT | surge | 151.62 | 153.34 | +1.13% |
+| 2026-12-31T20:17 | TSLABUSDT | surge | 390.45 | 392.9 | +0.63% |
+| 2026-12-31T20:17 | HYPEUSDT | surge | 70.72 | 70.32 | -0.57% |
+| 2026-12-31T23:19 | WINUSDT | surge | 8.327e-05 | 8.231e-05 | -1.15% |
+| 2026-12-31T23:19 | DASHUSDT | bottom | 33.34 | 33.62 | +0.84% |
+| 2026-12-31T23:19 | AEROUSDT | bottom | 0.3951 | 0.3946 | -0.13% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
