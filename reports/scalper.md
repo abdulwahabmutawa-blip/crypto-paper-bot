@@ -2,20 +2,21 @@
 
 **Execution caveat:** retrospective candle-close entries, observed later by a polling bot. This is a signal simulation, not an executable forward-fill record. Do not promote it on the trade count alone.
 
-updated 2027-01-01T23:28:34+00:00 · runs 9058 · equity **$425.01** (-57.50%) · cash $301.27 · open 2/10 · round trips 2990
+updated 2027-01-01T23:45:47+00:00 · runs 9059 · equity **$424.73** (-57.53%) · cash $338.56 · open 1/10 · round trips 2991
 
 Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + bottom on 15m candles. Judge on >= 100 round trips.
 
-- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-574.02 · worst day $-50.94 · trades/day 25.3
+- hit 48% (break-even 54%) · mean -0.29%/trade · realized $-575.27 · worst day $-50.94 · trades/day 25.3
 
 | shape | n | hit | mean | target% | stop% | time% |
 |---|---|---|---|---|---|---|
 | surge | 2555 | 49% | -0.29% | 46% | 47% | 8% |
-| bottom | 435 | 46% | -0.28% | 40% | 40% | 20% |
+| bottom | 436 | 46% | -0.29% | 40% | 41% | 20% |
 
 ## Last 15 round trips
 | exit (UTC) | coin | shape | how | hours | net | P&L |
 |---|---|---|---|---|---|---|
+| 2027-01-01T23:44 | ZAMAUSDT | bottom | STOP | 3.5 | -3.25% | $-1.25 |
 | 2027-01-01T22:49 | TRUMPUSDT | bottom | STOP | 2.0 | -3.25% | $-1.25 |
 | 2027-01-01T21:59 | HYPEUSDT | surge | STOP | 3.8 | -3.25% | $-1.26 |
 | 2027-01-01T21:59 | FOGOUSDT | surge | STOP | 4.0 | -3.25% | $-1.26 |
@@ -30,12 +31,10 @@ Rule: 10 seats, +3% target / -3% stop / 24h, cost 0.25%/RT, shapes surge + botto
 | 2027-01-01T19:44 | 1000CHEEMSUSDT | surge | TARGET | 1.5 | +2.75% | $+1.06 |
 | 2027-01-01T19:27 | QNTUSDT | surge | TARGET | 1.2 | +2.75% | $+1.06 |
 | 2027-01-01T18:20 | PENGUUSDT | surge | STOP | 0.2 | -3.25% | $-1.26 |
-| 2027-01-01T17:46 | DASHUSDT | bottom | TARGET | 17.0 | +2.75% | $+1.06 |
 
 ## Open seats
 | entry (UTC) | coin | shape | entry | mark | unrealized |
 |---|---|---|---|---|---|
 | 2026-09-12T17:16 | TVKUSDT | surge | 0.05405 | 0.05405 | +0.00% |
-| 2027-01-01T20:01 | ZAMAUSDT | bottom | 0.03714 | 0.03621 | -2.50% |
 
 _Paper only. $1,000 start, equal stakes = cash / free seats at entry. Entries at the close of the 15m candle that fired; exits on the first later candle touching target or stop (stop first if both), else the 24h close._
