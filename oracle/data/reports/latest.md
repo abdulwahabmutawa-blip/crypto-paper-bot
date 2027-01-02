@@ -1,8 +1,8 @@
 # Oracle scoreboard
 
-generation `gen-000-baserate` · forecaster `baserate_v1` · 2027-01-01T07:28:54+00:00
+generation `gen-000-baserate` · forecaster `baserate_v1` · 2027-01-02T06:54:31+00:00
 
-- predictions written: **48926**
+- predictions written: **49255**
 - resolved and scored: **38777**
 - annulled: **172** (rate 0.4% — OK)
 
